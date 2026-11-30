@@ -64,7 +64,7 @@ export const DayByDayGuide: React.FC<DayByDayGuideProps> = ({ trip }) => {
                   DAY {day.dayNumber}
                 </span>
                 <span className={`text-[11px] ${isSelected ? 'text-slate-300' : 'text-slate-400'}`}>
-                  ({day.dayOfWeek})
+                  {day.dayOfWeek && `(${day.dayOfWeek})`}
                 </span>
               </div>
               <p
@@ -86,7 +86,7 @@ export const DayByDayGuide: React.FC<DayByDayGuideProps> = ({ trip }) => {
           <div className="p-4 rounded-xl bg-gradient-to-r from-slate-100 to-indigo-50/50 border border-slate-200/80">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="text-xs font-extrabold text-indigo-700 tracking-wider uppercase">
-                DAY {activeDay.dayNumber} · {activeDay.date} ({activeDay.dayOfWeek}) · {activeDay.city}
+                DAY {activeDay.dayNumber} · {activeDay.date}{activeDay.dayOfWeek && ` (${activeDay.dayOfWeek})`} · {activeDay.city}
               </span>
             </div>
             <h4 className="text-base sm:text-lg font-black text-slate-900 mt-1">

@@ -53,7 +53,7 @@ export const TodayScreen: React.FC<TodayScreenProps> = ({
       <header className="md:hidden px-5 pt-4 pb-3 flex items-center justify-between border-b border-slate-100 bg-white">
         <div>
           <div className="text-xs font-semibold text-slate-500">
-            DAY {activeDay.dayNumber} · {activeDay.date} ({activeDay.dayOfWeek}) · {activeDay.city}
+            DAY {activeDay.dayNumber} · {activeDay.date}{activeDay.dayOfWeek && ` (${activeDay.dayOfWeek})`} · {activeDay.city}
           </div>
           <KeepTripLogo size="md" className="mt-0.5" />
         </div>
@@ -92,7 +92,7 @@ export const TodayScreen: React.FC<TodayScreenProps> = ({
                 </h1>
               </div>
               <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600">
-                {activeDay.date} ({activeDay.dayOfWeek})
+                {activeDay.date}{activeDay.dayOfWeek && ` (${activeDay.dayOfWeek})`}
               </span>
             </div>
 
@@ -190,7 +190,7 @@ export const TodayScreen: React.FC<TodayScreenProps> = ({
                         : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
                     }`}
                   >
-                    DAY {d.dayNumber} ({d.dayOfWeek})
+                    DAY {d.dayNumber}{d.dayOfWeek && ` (${d.dayOfWeek})`}
                   </button>
                 ))}
               </div>

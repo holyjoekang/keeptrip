@@ -56,9 +56,15 @@ interface TripHomeProps {
   onOpenCustomModal: () => void;
 }
 
-export const TripHome: React.FC<TripHomeProps> = ({ trips, lastTripId, onEnterTrip, onOpenCustomModal }) => {
+const TripList: React.FC<TripHomeProps & { section?: string }> = ({ trips, lastTripId, onEnterTrip, onOpenCustomModal, section }) => {
   return (
-    <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 md:pt-8 pb-16">
+    <div className={`w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 ${section ? 'pt-2 pb-16 border-t border-slate-200' : 'pt-5 md:pt-8 pb-10'}`}>
+      {section ? (
+        <div className="pt-6 mb-5">
+          <h2 className="text-lg md:text-2xl font-extrabold text-[#1E2856]">{section}</h2>
+          <p className="text-xs md:text-sm text-slate-500 mt-1">하나투어·모두투어 등 인기 패키지 동선 기준 · {trips.length}개 · 일정·준비·장소 해설까지 그대로 볼 수 있어요</p>
+        </div>
+      ) : (<>
       {/* Header */}
       <div className="flex flex-col md:flex-row items-start md:items-end justify-between gap-3 mb-5 md:mb-7">
         <div>
@@ -86,6 +92,8 @@ export const TripHome: React.FC<TripHomeProps> = ({ trips, lastTripId, onEnterTr
         </div>
       </div>
 
+      </>)}
+
       {/* Mobile: 아이콘 그리드 */}
       <div className="md:hidden grid grid-cols-3 gap-x-3 gap-y-5">
         {trips.map((trip) => (
@@ -104,12 +112,14 @@ export const TripHome: React.FC<TripHomeProps> = ({ trips, lastTripId, onEnterTr
             <span className="mt-0.5 text-[10.5px] text-slate-500">{trip.durationText}</span>
           </button>
         ))}
+        {!section && (
         <button onClick={onOpenCustomModal} className="flex flex-col items-center text-center">
           <span className="w-[72px] h-[72px] rounded-[22px] border-2 border-dashed border-slate-300 flex items-center justify-center text-slate-400">
             <Plus className="w-7 h-7" />
           </span>
           <span className="mt-2 text-[12px] font-bold text-slate-500">새 일정</span>
         </button>
+        )}
       </div>
 
       {/* PC: 상세 카드 */}
@@ -202,5 +212,16 @@ export const TripHome: React.FC<TripHomeProps> = ({ trips, lastTripId, onEnterTr
         })}
       </div>
     </div>
+  );
+};
+
+export const TripHome: React.FC<TripHomeProps> = (props) => {
+  const isPkg = (t: TripData) => t.id.startsWith('pkg-');
+  const pkgs = props.trips.filter(isPkg);
+  return (
+    <>
+      <TripList {...props} trips={props.trips.filter((t) => !isPkg(t))} />
+      {pkgs.length > 0 && <TripList {...props} trips={pkgs} section="국내외 베스트셀러 패키지" />}
+    </>
   );
 };

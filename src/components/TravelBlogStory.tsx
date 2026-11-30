@@ -324,7 +324,7 @@ ${window.location.href}`;
                 <div key={day.dayNumber} className="p-4 rounded-xl border border-slate-200 bg-white">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="text-xs font-black text-indigo-600 uppercase tracking-wider">
-                      DAY {day.dayNumber} · {day.date} ({day.dayOfWeek})
+                      DAY {day.dayNumber} · {day.date}{day.dayOfWeek && ` (${day.dayOfWeek})`}
                     </span>
                     <span className="text-xs font-semibold text-slate-500">{day.city}</span>
                   </div>
