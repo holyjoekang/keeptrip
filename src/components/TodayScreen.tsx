@@ -3,6 +3,7 @@ import { Menu, Navigation, Car, AlertCircle, CheckCircle, Volume2, Sparkles, Map
 import { TripData, ItineraryStop } from '../types/travel';
 import { KeepTripLogo } from './KeepTripLogo';
 import { getTripClock } from '../utils/tripClock';
+import { getTaxiAddress } from '../utils/spotGuide';
 
 interface TodayScreenProps {
   trip: TripData;
@@ -119,6 +120,9 @@ export const TodayScreen: React.FC<TodayScreenProps> = ({
                   <h2 className="text-2xl lg:text-3xl font-extrabold tracking-tight text-white leading-tight">
                     {featuredStop.title.replace(/\(.*\)/, '').trim()}
                   </h2>
+                  {getTaxiAddress(featuredStop).localName && (
+                    <div className="text-sm font-bold text-[#EFA03D] mt-1 break-words">{getTaxiAddress(featuredStop).localName}</div>
+                  )}
                   <div className="text-base font-semibold text-slate-300 mt-0.5 tracking-wide font-sans">
                     {featuredStop.docent?.spotName && featuredStop.docent.spotName !== featuredStop.title ? featuredStop.docent.spotName : featuredStop.description}
                   </div>
@@ -233,6 +237,7 @@ export const TodayScreen: React.FC<TodayScreenProps> = ({
                           }`}
                         >
                           {stop.title}
+                          {(() => { const l = getTaxiAddress(stop).localName; return l && l !== stop.title ? <span className="block text-[11px] font-medium text-slate-400 truncate">{l}</span> : null; })()}
                         </span>
                       </div>
 

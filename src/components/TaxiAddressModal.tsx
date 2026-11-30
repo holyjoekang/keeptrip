@@ -2,6 +2,7 @@ import React from 'react';
 import { X, Car, Copy, Check } from 'lucide-react';
 import { ItineraryStop, DestinationType } from '../types/travel';
 import { getTaxiAddress } from '../utils/spotGuide';
+import { driverPhrase, copyLabel } from '../utils/localLang';
 
 interface TaxiAddressModalProps {
   isOpen: boolean;
@@ -83,17 +84,20 @@ export const TaxiAddressModal: React.FC<TaxiAddressModalProps> = ({
 
         {/* Big Text Card for Driver */}
         <div className="p-5 rounded-2xl bg-[#1E2856] text-white text-center space-y-3 shadow-md">
-          <div className="text-xs font-bold text-[#EFA03D] uppercase tracking-wider">
-            {isChina ? '师傅，您好！请带我去：' : 'Driver, please take me to:'}
+          <div className="text-sm font-bold text-[#EFA03D]">
+            {driverPhrase(localName, addressDetails)}
           </div>
 
           <div className="text-2xl sm:text-3xl font-black text-white leading-tight font-sans">
             {localName}
           </div>
 
-          <div className="text-xs text-slate-300 font-mono pt-2 border-t border-white/10 break-words">
+          {addressDetails !== localName && (
+          <div className="text-sm text-slate-200 pt-2 border-t border-white/10 break-words">
             {addressDetails}
           </div>
+          )}
+          <div className="text-[11px] text-slate-400">{spot.title}</div>
         </div>
 
         {/* Helper Action Buttons */}
@@ -105,7 +109,7 @@ export const TaxiAddressModal: React.FC<TaxiAddressModalProps> = ({
             className="py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs flex items-center justify-center gap-1.5 transition-colors"
           >
             {copied ? <Check className="w-4 h-4 text-[#27AE60]" /> : <Copy className="w-4 h-4 text-slate-500" />}
-            <span>{copied ? '주소 복사됨' : '주소 복사'}</span>
+            <span>{copied ? '주소 복사됨' : copyLabel(localName, addressDetails)}</span>
           </button>
         </div>
       </div>
