@@ -1,0 +1,4836 @@
+[
+ {
+  "id": "pkg-danang",
+  "title": "다낭·호이안 3박 5일",
+  "subtitle": "바나힐 · 호이안 야경 · 미케비치 휴양 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "3박 5일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "VN",
+  "heroImage": "packages/pkg-danang.jpg",
+  "defaultBudgetKrw": 500000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "결제",
+    "title": "동(VND) 현금 + 트래블카드",
+    "description": "시장·마사지·팁은 현금. 큰 금액은 수수료 없는 트래블카드로 결제하세요. 0이 많으니 1만 동 ≈ 550원으로 계산."
+   },
+   {
+    "tag": "이동",
+    "title": "그랩(Grab) 앱 필수",
+    "description": "자유시간 이동은 그랩으로 요금 확정 후 탑승. 길거리 호객 택시는 피하세요."
+   },
+   {
+    "tag": "옵션",
+    "title": "선택관광은 미리 정하기",
+    "description": "패키지 현장 옵션(마사지·투어)은 출발 전 목록을 받아 꼭 할 것만 고르세요."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-danang-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "여권 유효기간 6개월 이상 · 45일 무비자",
+    "description": "베트남은 한국인 45일 무비자. 여권 잔여 6개월 이상 필요합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-danang-c1",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "환전은 달러 → 현지 동 환전 또는 트래블카드 ATM",
+    "description": "공항 환전소보다 시내 금은방·트래블카드 ATM 인출이 유리합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-danang-c2",
+    "tier": "SAVINGS",
+    "category": "data",
+    "title": "eSIM 5일권 미리 구매",
+    "description": "현지 공항 유심보다 출발 전 eSIM이 저렴하고 줄을 서지 않습니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-danang-c3",
+    "tier": "IGNORE",
+    "category": "prep",
+    "title": "가이드 팁 문제로 고민하지 않기",
+    "description": "상품 안내에 적힌 가이드·기사 경비만 준비하면 됩니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 다낭",
+    "theme": "다낭 도착 · 호텔 체크인",
+    "dayHighlights": [
+     "저녁 출발 직항 약 4시간 30분",
+     "다낭 도착 후 호텔 휴식"
+    ],
+    "stops": [
+     {
+      "id": "pkg-danang-1-0",
+      "time": "19:00",
+      "title": "인천 출발",
+      "description": "다낭 직항 약 4시간 30분",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-danang-1-1",
+      "time": "22:30",
+      "title": "다낭 국제공항 도착",
+      "description": "가이드 미팅 후 전용차량 이동",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-danang-1-2",
+      "time": "23:30",
+      "title": "다낭 시내 호텔 체크인",
+      "description": "미케비치 인근 4~5성급",
+      "category": "hotel"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "다낭",
+    "theme": "바나힐 골든브릿지 & 다낭 시내",
+    "dayHighlights": [
+     "바나힐 케이블카 · 골든브릿지",
+     "프렌치 빌리지",
+     "한시장 · 핑크 성당"
+    ],
+    "stops": [
+     {
+      "id": "pkg-danang-2-0",
+      "time": "08:30",
+      "title": "바나힐 이동",
+      "description": "시내에서 약 40분",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-danang-2-1",
+      "time": "09:30",
+      "title": "바나힐 · 골든브릿지",
+      "description": "케이블카로 정상 프랑스 마을까지",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "바나힐 (Bà Nà Hills)",
+       "summary": "해발 1,487m 산 정상의 프랑스 마을 테마파크와 거대한 손 모양의 골든브릿지",
+       "historyAndStory": "1919년 프랑스인들이 더위를 피해 지은 산악 휴양지였던 곳을 복원해 테마파크로 만들었습니다. 2018년 개장한 골든브릿지는 두 개의 거대한 돌 손이 다리를 받치고 있는 모습으로 다낭의 상징이 되었습니다.",
+       "mustSeePoints": [
+        "세계 최장급 케이블카로 정상까지 약 20분",
+        "골든브릿지는 오전 이른 시간이 덜 붐빔",
+        "프렌치 빌리지 · 르 자르뎅 꽃정원"
+       ],
+       "photoSpotTip": "골든브릿지 손바닥 끝 쪽에서 다리 곡선을 넣어 찍으세요.",
+       "recommendedDuration": "반나절"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-danang-2-2",
+      "time": "13:00",
+      "title": "바나힐 뷔페 점심",
+      "description": "정상 레스토랑 뷔페",
+      "category": "food"
+     },
+     {
+      "id": "pkg-danang-2-3",
+      "time": "16:30",
+      "title": "다낭 대성당(핑크 성당) · 한시장",
+      "description": "기념품·커피 쇼핑",
+      "category": "sightseeing",
+      "smartTip": "한시장은 흥정 필수, 처음 부른 값의 60~70%"
+     },
+     {
+      "id": "pkg-danang-2-4",
+      "time": "19:00",
+      "title": "해산물 BBQ 저녁",
+      "description": "미케비치 해산물 식당",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "호이안",
+    "theme": "오행산 · 호이안 구시가지 야경",
+    "dayHighlights": [
+     "오행산 마블마운틴",
+     "바구니배 체험",
+     "호이안 등불 야경 · 소원배"
+    ],
+    "stops": [
+     {
+      "id": "pkg-danang-3-0",
+      "time": "09:00",
+      "title": "오행산(마블마운틴)",
+      "description": "대리석 산 동굴 사원",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-danang-3-1",
+      "time": "11:00",
+      "title": "코코넛 바구니배",
+      "description": "투본강 바구니배 체험",
+      "category": "sightseeing",
+      "smartTip": "뱃사공 팁 1~2달러"
+     },
+     {
+      "id": "pkg-danang-3-2",
+      "time": "13:00",
+      "title": "호이안 반쎄오·까오러우 점심",
+      "description": "호이안 3대 명물 국수",
+      "category": "food"
+     },
+     {
+      "id": "pkg-danang-3-3",
+      "time": "16:00",
+      "title": "호이안 구시가지",
+      "description": "내원교 · 풍흥 고가 · 등불 거리",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-danang-3-4",
+      "time": "18:30",
+      "title": "투본강 소원배 & 등불 띄우기",
+      "description": "야경 하이라이트",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 4,
+    "date": "4일차",
+    "dayOfWeek": "",
+    "city": "다낭 → 인천",
+    "theme": "자유시간 · 마사지 후 공항",
+    "dayHighlights": [
+     "호텔 수영장 자유시간",
+     "전신 마사지",
+     "심야 출발"
+    ],
+    "stops": [
+     {
+      "id": "pkg-danang-4-0",
+      "time": "10:00",
+      "title": "호텔 자유시간",
+      "description": "미케비치 산책·수영장",
+      "category": "hotel"
+     },
+     {
+      "id": "pkg-danang-4-1",
+      "time": "14:00",
+      "title": "쌀국수 점심 · 롯데마트 쇼핑",
+      "description": "커피·말린 망고 쇼핑",
+      "category": "food"
+     },
+     {
+      "id": "pkg-danang-4-2",
+      "time": "18:00",
+      "title": "전신 마사지 90분",
+      "description": "공항 가기 전 피로 풀기",
+      "category": "sightseeing",
+      "smartTip": "팁 5~10만 동"
+     },
+     {
+      "id": "pkg-danang-4-3",
+      "time": "22:30",
+      "title": "다낭 공항 이동",
+      "description": "출국 수속",
+      "category": "transit"
+     }
+    ]
+   },
+   {
+    "dayNumber": 5,
+    "date": "5일차",
+    "dayOfWeek": "",
+    "city": "인천",
+    "theme": "인천 도착",
+    "dayHighlights": [
+     "새벽 인천 도착"
+    ],
+    "stops": [
+     {
+      "id": "pkg-danang-5-0",
+      "time": "00:50",
+      "title": "다낭 출발",
+      "description": "약 4시간 30분",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-danang-5-1",
+      "time": "07:30",
+      "title": "인천 도착",
+      "description": "입국 후 해산",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/H%E1%BB%99i_An%2C_Ancient_Town%2C_2020-01_CN-11.jpg/1280px-H%E1%BB%99i_An%2C_Ancient_Town%2C_2020-01_CN-11.jpg"
+ },
+ {
+  "id": "pkg-nhatrang",
+  "title": "나트랑(냐짱) 3박 5일",
+  "subtitle": "빈원더스 · 머드스파 · 호핑투어 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "3박 5일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "VN",
+  "heroImage": "packages/pkg-nhatrang.jpg",
+  "defaultBudgetKrw": 500000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "결제",
+    "title": "동(VND) 현금 + 트래블카드",
+    "description": "시장·마사지·팁은 현금. 큰 금액은 수수료 없는 트래블카드로 결제하세요. 0이 많으니 1만 동 ≈ 550원으로 계산."
+   },
+   {
+    "tag": "이동",
+    "title": "그랩(Grab) 앱 필수",
+    "description": "자유시간 이동은 그랩으로 요금 확정 후 탑승. 길거리 호객 택시는 피하세요."
+   },
+   {
+    "tag": "옵션",
+    "title": "선택관광은 미리 정하기",
+    "description": "패키지 현장 옵션(마사지·투어)은 출발 전 목록을 받아 꼭 할 것만 고르세요."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-nhatrang-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "여권 유효기간 6개월 이상 · 45일 무비자",
+    "description": "베트남은 한국인 45일 무비자. 여권 잔여 6개월 이상 필요합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-nhatrang-c1",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "환전은 달러 → 현지 동 환전 또는 트래블카드 ATM",
+    "description": "공항 환전소보다 시내 금은방·트래블카드 ATM 인출이 유리합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-nhatrang-c2",
+    "tier": "SAVINGS",
+    "category": "data",
+    "title": "eSIM 5일권 미리 구매",
+    "description": "현지 공항 유심보다 출발 전 eSIM이 저렴하고 줄을 서지 않습니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-nhatrang-c3",
+    "tier": "IGNORE",
+    "category": "prep",
+    "title": "가이드 팁 문제로 고민하지 않기",
+    "description": "상품 안내에 적힌 가이드·기사 경비만 준비하면 됩니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 나트랑",
+    "theme": "깜란 공항 도착",
+    "dayHighlights": [
+     "저녁 출발 직항 약 5시간"
+    ],
+    "stops": [
+     {
+      "id": "pkg-nhatrang-1-0",
+      "time": "19:30",
+      "title": "인천 출발",
+      "description": "깜란 국제공항 직항",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-nhatrang-1-1",
+      "time": "23:30",
+      "title": "깜란 공항 도착 · 호텔 이동",
+      "description": "시내까지 약 40분",
+      "category": "transit"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "나트랑",
+    "theme": "시내 관광 · 머드 스파",
+    "dayHighlights": [
+     "포나가르 참탑",
+     "롱선사 와불",
+     "아이리조트 머드스파"
+    ],
+    "stops": [
+     {
+      "id": "pkg-nhatrang-2-0",
+      "time": "09:00",
+      "title": "포나가르 참탑",
+      "description": "참파 왕국 힌두 사원",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "포나가르 참탑 (Tháp Bà Ponagar)",
+       "summary": "8~13세기 참파 왕국이 세운 힌두 사원 탑",
+       "historyAndStory": "베트남 중남부를 지배했던 참파 왕국이 여신 포나가르를 모시기 위해 지은 붉은 벽돌 탑입니다. 지금도 현지인들이 참배하는 살아 있는 성지입니다.",
+       "mustSeePoints": [
+        "가장 큰 북탑 안의 여신상",
+        "언덕 위에서 보는 까이강 어선 풍경",
+        "참족 전통 춤 공연(시간 확인)"
+       ],
+       "recommendedDuration": "40분"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-nhatrang-2-1",
+      "time": "10:30",
+      "title": "롱선사",
+      "description": "거대한 흰 좌불",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-nhatrang-2-2",
+      "time": "12:30",
+      "title": "분짜·반미 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-nhatrang-2-3",
+      "time": "14:30",
+      "title": "머드 스파",
+      "description": "온천 진흙 목욕 · 온천 수영장",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-nhatrang-2-4",
+      "time": "19:00",
+      "title": "나트랑 야시장 · 해산물 저녁",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "나트랑",
+    "theme": "호핑투어 & 빈원더스",
+    "dayHighlights": [
+     "4섬 호핑투어 스노클링",
+     "빈원더스 해상 케이블카"
+    ],
+    "stops": [
+     {
+      "id": "pkg-nhatrang-3-0",
+      "time": "08:30",
+      "title": "호핑투어 출발",
+      "description": "혼문섬 스노클링 · 선상 점심",
+      "category": "sightseeing",
+      "smartTip": "구명조끼 필수 착용"
+     },
+     {
+      "id": "pkg-nhatrang-3-1",
+      "time": "15:00",
+      "title": "빈원더스",
+      "description": "해상 케이블카로 섬 테마파크",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-nhatrang-3-2",
+      "time": "20:00",
+      "title": "빈원더스 분수쇼",
+      "description": "불꽃·분수 공연",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 4,
+    "date": "4일차",
+    "dayOfWeek": "",
+    "city": "나트랑 → 인천",
+    "theme": "자유시간 · 마사지",
+    "dayHighlights": [
+     "호텔 자유시간",
+     "마사지 후 공항"
+    ],
+    "stops": [
+     {
+      "id": "pkg-nhatrang-4-0",
+      "time": "11:00",
+      "title": "체크아웃 · 자유시간",
+      "description": "해변 카페",
+      "category": "hotel"
+     },
+     {
+      "id": "pkg-nhatrang-4-1",
+      "time": "15:00",
+      "title": "쇼핑 · 커피",
+      "description": "콩카페 코코넛 커피",
+      "category": "food"
+     },
+     {
+      "id": "pkg-nhatrang-4-2",
+      "time": "18:00",
+      "title": "마사지 90분",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-nhatrang-4-3",
+      "time": "22:00",
+      "title": "깜란 공항 이동",
+      "category": "transit"
+     }
+    ]
+   },
+   {
+    "dayNumber": 5,
+    "date": "5일차",
+    "dayOfWeek": "",
+    "city": "인천",
+    "theme": "인천 도착",
+    "dayHighlights": [
+     "아침 인천 도착"
+    ],
+    "stops": [
+     {
+      "id": "pkg-nhatrang-5-0",
+      "time": "01:00",
+      "title": "나트랑 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-nhatrang-5-1",
+      "time": "07:50",
+      "title": "인천 도착",
+      "description": "입국 후 해산",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Nha_Trang_Beach_10.jpg/1280px-Nha_Trang_Beach_10.jpg"
+ },
+ {
+  "id": "pkg-phuquoc",
+  "title": "푸꾸옥 3박 5일",
+  "subtitle": "선셋타운 · 혼텀 케이블카 · 리조트 휴양 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "3박 5일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "VN",
+  "heroImage": "packages/pkg-phuquoc.jpg",
+  "defaultBudgetKrw": 500000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "결제",
+    "title": "동(VND) 현금 + 트래블카드",
+    "description": "시장·마사지·팁은 현금. 큰 금액은 수수료 없는 트래블카드로 결제하세요. 0이 많으니 1만 동 ≈ 550원으로 계산."
+   },
+   {
+    "tag": "이동",
+    "title": "그랩(Grab) 앱 필수",
+    "description": "자유시간 이동은 그랩으로 요금 확정 후 탑승. 길거리 호객 택시는 피하세요."
+   },
+   {
+    "tag": "옵션",
+    "title": "선택관광은 미리 정하기",
+    "description": "패키지 현장 옵션(마사지·투어)은 출발 전 목록을 받아 꼭 할 것만 고르세요."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-phuquoc-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "여권 유효기간 6개월 이상 · 45일 무비자",
+    "description": "베트남은 한국인 45일 무비자. 여권 잔여 6개월 이상 필요합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-phuquoc-c1",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "환전은 달러 → 현지 동 환전 또는 트래블카드 ATM",
+    "description": "공항 환전소보다 시내 금은방·트래블카드 ATM 인출이 유리합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-phuquoc-c2",
+    "tier": "SAVINGS",
+    "category": "data",
+    "title": "eSIM 5일권 미리 구매",
+    "description": "현지 공항 유심보다 출발 전 eSIM이 저렴하고 줄을 서지 않습니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-phuquoc-c3",
+    "tier": "IGNORE",
+    "category": "prep",
+    "title": "가이드 팁 문제로 고민하지 않기",
+    "description": "상품 안내에 적힌 가이드·기사 경비만 준비하면 됩니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 푸꾸옥",
+    "theme": "푸꾸옥 도착",
+    "dayHighlights": [
+     "직항 약 5시간 30분"
+    ],
+    "stops": [
+     {
+      "id": "pkg-phuquoc-1-0",
+      "time": "18:30",
+      "title": "인천 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-phuquoc-1-1",
+      "time": "22:30",
+      "title": "푸꾸옥 공항 도착 · 리조트 체크인",
+      "category": "hotel"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "푸꾸옥 남부",
+    "theme": "혼텀 케이블카 · 선셋타운",
+    "dayHighlights": [
+     "혼텀섬 해상 케이블카",
+     "선셋타운 키스브릿지"
+    ],
+    "stops": [
+     {
+      "id": "pkg-phuquoc-2-0",
+      "time": "09:00",
+      "title": "혼텀 케이블카",
+      "description": "섬까지 바다 위 케이블카",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "혼텀 해상 케이블카",
+       "summary": "길이 약 7.9km, 세계 최장급 3선 해상 케이블카",
+       "historyAndStory": "푸꾸옥 남부 안터이 섬들을 잇는 케이블카로 2018년 개통했습니다. 에메랄드빛 바다와 어선들이 발아래로 펼쳐집니다.",
+       "mustSeePoints": [
+        "창가 쪽 자리로 15분 바다 풍경",
+        "혼텀섬 워터파크 · 해변",
+        "돌아오는 마지막 운행 시간 확인"
+       ],
+       "recommendedDuration": "반나절"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-phuquoc-2-1",
+      "time": "12:30",
+      "title": "해산물 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-phuquoc-2-2",
+      "time": "16:30",
+      "title": "선셋타운 · 키스 오브 더 씨",
+      "description": "일몰 · 키스브릿지 · 야간 공연",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-phuquoc-2-3",
+      "time": "19:30",
+      "title": "야시장 해산물",
+      "description": "즈엉동 야시장",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "푸꾸옥",
+    "theme": "리조트 자유 · 사파리",
+    "dayHighlights": [
+     "빈펄 사파리(선택)",
+     "리조트 휴양"
+    ],
+    "stops": [
+     {
+      "id": "pkg-phuquoc-3-0",
+      "time": "09:00",
+      "title": "빈펄 사파리 또는 리조트 휴식",
+      "description": "선택관광",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-phuquoc-3-1",
+      "time": "13:00",
+      "title": "후추 농장 · 느억맘 공장",
+      "description": "푸꾸옥 특산품",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-phuquoc-3-2",
+      "time": "18:00",
+      "title": "선셋 비치 바",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 4,
+    "date": "4일차",
+    "dayOfWeek": "",
+    "city": "푸꾸옥 → 인천",
+    "theme": "자유시간 후 출국",
+    "dayHighlights": [
+     "체크아웃 · 마사지"
+    ],
+    "stops": [
+     {
+      "id": "pkg-phuquoc-4-0",
+      "time": "11:00",
+      "title": "체크아웃",
+      "category": "hotel"
+     },
+     {
+      "id": "pkg-phuquoc-4-1",
+      "time": "15:00",
+      "title": "마사지",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-phuquoc-4-2",
+      "time": "21:00",
+      "title": "공항 이동",
+      "category": "transit"
+     }
+    ]
+   },
+   {
+    "dayNumber": 5,
+    "date": "5일차",
+    "dayOfWeek": "",
+    "city": "인천",
+    "theme": "인천 도착",
+    "dayHighlights": [
+     "아침 도착"
+    ],
+    "stops": [
+     {
+      "id": "pkg-phuquoc-5-0",
+      "time": "00:30",
+      "title": "푸꾸옥 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-phuquoc-5-1",
+      "time": "07:40",
+      "title": "인천 도착",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/1_Phu_Quoc_beach_Saigon_Phu_Quoc_Resort_and_Spa.jpg/1280px-1_Phu_Quoc_beach_Saigon_Phu_Quoc_Resort_and_Spa.jpg"
+ },
+ {
+  "id": "pkg-bangkok-pattaya",
+  "title": "방콕·파타야 3박 5일",
+  "subtitle": "왕궁 · 산호섬 · 수상시장 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "3박 5일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "GLOBAL",
+  "heroImage": "packages/pkg-bangkok-pattaya.jpg",
+  "defaultBudgetKrw": 500000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "결제",
+    "title": "바트(THB) 현금 + 트래블카드",
+    "description": "야시장·마사지·팁은 현금. 1바트 ≈ 40원."
+   },
+   {
+    "tag": "이동",
+    "title": "그랩·볼트 앱 사용",
+    "description": "툭툭은 타기 전 가격 흥정 필수. 자유시간엔 그랩이 편합니다."
+   },
+   {
+    "tag": "예절",
+    "title": "왕실·사원 예절",
+    "description": "사원 입장 시 어깨·무릎을 가리는 옷. 왕실 비하는 법으로 처벌됩니다."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-bangkok-pattaya-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "여권 유효기간 6개월 · 전자입국신고(TDAC)",
+    "description": "태국 디지털 입국카드(TDAC)를 입국 3일 전부터 온라인 작성하세요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-bangkok-pattaya-c1",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "사원용 긴바지·숄 챙기기",
+    "description": "왕궁·에메랄드 사원은 반바지·민소매 입장 불가.",
+    "completed": false
+   },
+   {
+    "id": "pkg-bangkok-pattaya-c2",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "공항 환전 최소화",
+    "description": "시내 슈퍼리치 환전소가 공항보다 훨씬 유리합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-bangkok-pattaya-c3",
+    "tier": "IGNORE",
+    "category": "prep",
+    "title": "현지 쇼핑센터 방문에 부담 갖지 않기",
+    "description": "패키지 쇼핑 일정은 구경만 해도 됩니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 방콕",
+    "theme": "방콕 도착",
+    "dayHighlights": [
+     "저녁 직항 약 6시간"
+    ],
+    "stops": [
+     {
+      "id": "pkg-bangkok-pattaya-1-0",
+      "time": "18:00",
+      "title": "인천 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-bangkok-pattaya-1-1",
+      "time": "22:00",
+      "title": "수완나품 공항 도착 · 호텔",
+      "category": "hotel"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "방콕",
+    "theme": "왕궁 · 왓아룬 · 짜오프라야",
+    "dayHighlights": [
+     "왕궁 · 에메랄드 사원",
+     "왓포 와불",
+     "짜오프라야 디너 크루즈"
+    ],
+    "stops": [
+     {
+      "id": "pkg-bangkok-pattaya-2-0",
+      "time": "08:30",
+      "title": "왕궁 · 에메랄드 사원",
+      "description": "복장 규정 엄격",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "방콕 왕궁 · 에메랄드 사원",
+       "summary": "1782년 짜끄리 왕조가 세운 왕궁과 태국에서 가장 신성한 에메랄드 불상 사원",
+       "historyAndStory": "라마 1세가 수도를 방콕으로 옮기며 지은 왕궁입니다. 에메랄드 사원(왓 프라깨우)의 비취 불상은 계절마다 국왕이 직접 옷을 갈아입힙니다.",
+       "mustSeePoints": [
+        "에메랄드 불상 · 계절 의상",
+        "금빛 체디와 약샤(수호신) 조각",
+        "짜끄리 마하 쁘라삿 궁전 외관"
+       ],
+       "photoSpotTip": "정오는 매우 더우니 오전 입장 추천.",
+       "recommendedDuration": "2시간"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-bangkok-pattaya-2-1",
+      "time": "11:00",
+      "title": "왓포 와불",
+      "description": "길이 46m 황금 와불",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-bangkok-pattaya-2-2",
+      "time": "12:30",
+      "title": "팟타이 · 똠얌꿍 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-bangkok-pattaya-2-3",
+      "time": "15:00",
+      "title": "왓아룬(새벽사원)",
+      "description": "강 건너 보트",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-bangkok-pattaya-2-4",
+      "time": "19:00",
+      "title": "짜오프라야 디너 크루즈",
+      "description": "야경 뷔페",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "파타야",
+    "theme": "산호섬 · 알카자쇼",
+    "dayHighlights": [
+     "산호섬 해양 스포츠",
+     "알카자쇼"
+    ],
+    "stops": [
+     {
+      "id": "pkg-bangkok-pattaya-3-0",
+      "time": "08:00",
+      "title": "파타야 이동",
+      "description": "약 2시간",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-bangkok-pattaya-3-1",
+      "time": "10:00",
+      "title": "산호섬(꼬란)",
+      "description": "스피드보트 · 해수욕",
+      "category": "sightseeing",
+      "smartTip": "패러세일링 등 옵션은 가격 확인"
+     },
+     {
+      "id": "pkg-bangkok-pattaya-3-2",
+      "time": "18:00",
+      "title": "해산물 저녁",
+      "category": "food"
+     },
+     {
+      "id": "pkg-bangkok-pattaya-3-3",
+      "time": "20:00",
+      "title": "알카자 쇼",
+      "description": "화려한 트랜스젠더 공연",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 4,
+    "date": "4일차",
+    "dayOfWeek": "",
+    "city": "방콕",
+    "theme": "수상시장 · 쇼핑",
+    "dayHighlights": [
+     "담넌사두악 수상시장",
+     "아이콘시암"
+    ],
+    "stops": [
+     {
+      "id": "pkg-bangkok-pattaya-4-0",
+      "time": "08:00",
+      "title": "담넌사두악 수상시장",
+      "description": "쪽배 타고 시장 구경",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-bangkok-pattaya-4-1",
+      "time": "14:00",
+      "title": "아이콘시암 쇼핑",
+      "description": "강변 대형 쇼핑몰",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-bangkok-pattaya-4-2",
+      "time": "18:00",
+      "title": "타이 마사지 2시간",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-bangkok-pattaya-4-3",
+      "time": "22:00",
+      "title": "공항 이동",
+      "category": "transit"
+     }
+    ]
+   },
+   {
+    "dayNumber": 5,
+    "date": "5일차",
+    "dayOfWeek": "",
+    "city": "인천",
+    "theme": "인천 도착",
+    "dayHighlights": [
+     "아침 도착"
+    ],
+    "stops": [
+     {
+      "id": "pkg-bangkok-pattaya-5-0",
+      "time": "01:00",
+      "title": "방콕 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-bangkok-pattaya-5-1",
+      "time": "08:30",
+      "title": "인천 도착",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/A_roof_of_a_building_at_the_Grand_Palace%2C_Bangkok%2C_sunrise%2C_2017.jpg/1280px-A_roof_of_a_building_at_the_Grand_Palace%2C_Bangkok%2C_sunrise%2C_2017.jpg"
+ },
+ {
+  "id": "pkg-cebu",
+  "title": "세부 3박 5일",
+  "subtitle": "호핑투어 · 시내 관광 · 리조트 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "3박 5일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "GLOBAL",
+  "heroImage": "packages/pkg-cebu.jpg",
+  "defaultBudgetKrw": 400000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "결제",
+    "title": "페소(PHP) 현금",
+    "description": "호핑투어 팁·마사지는 현금. 1페소 ≈ 24원."
+   },
+   {
+    "tag": "안전",
+    "title": "물놀이 안전",
+    "description": "호핑 시 구명조끼 착용, 산호 만지지 않기. 리프 세이프 선크림 사용."
+   },
+   {
+    "tag": "입국",
+    "title": "eTravel 등록",
+    "description": "입국 72시간 이내 필리핀 eTravel 온라인 등록 필수."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-cebu-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "eTravel 등록 · 여권 6개월",
+    "description": "필리핀 입국 전 eTravel QR을 발급받아 두세요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-cebu-c1",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "래시가드·아쿠아슈즈",
+    "description": "호핑투어·스노클링 필수 준비물입니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-cebu-c2",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "달러 소액권 준비",
+    "description": "100달러권을 현지에서 페소로 바꾸면 환율이 좋습니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-cebu-c3",
+    "tier": "IGNORE",
+    "category": "prep",
+    "title": "스노클 장비 따로 사지 않기",
+    "description": "호핑투어에 기본 포함됩니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 세부",
+    "theme": "막탄 도착",
+    "dayHighlights": [
+     "저녁 직항 약 4시간 30분"
+    ],
+    "stops": [
+     {
+      "id": "pkg-cebu-1-0",
+      "time": "20:00",
+      "title": "인천 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-cebu-1-1",
+      "time": "23:40",
+      "title": "막탄 세부 공항 도착 · 리조트",
+      "category": "hotel"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "세부",
+    "theme": "아일랜드 호핑",
+    "dayHighlights": [
+     "날루수안 · 힐룽뚱안 섬 스노클링",
+     "선상 BBQ"
+    ],
+    "stops": [
+     {
+      "id": "pkg-cebu-2-0",
+      "time": "08:30",
+      "title": "호핑투어",
+      "description": "섬 2곳 스노클링 · 열대어 먹이주기",
+      "category": "sightseeing",
+      "smartTip": "구명조끼 착용"
+     },
+     {
+      "id": "pkg-cebu-2-1",
+      "time": "12:00",
+      "title": "선상 해산물 BBQ",
+      "category": "food"
+     },
+     {
+      "id": "pkg-cebu-2-2",
+      "time": "16:00",
+      "title": "리조트 휴식",
+      "category": "hotel"
+     },
+     {
+      "id": "pkg-cebu-2-3",
+      "time": "19:00",
+      "title": "레촌(통돼지구이) 저녁",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "세부 시티",
+    "theme": "시내 관광 · 마사지",
+    "dayHighlights": [
+     "마젤란 십자가",
+     "산토니뇨 성당",
+     "SM 시사이드몰"
+    ],
+    "stops": [
+     {
+      "id": "pkg-cebu-3-0",
+      "time": "09:30",
+      "title": "마젤란 십자가 · 산토니뇨 성당",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "산토니뇨 성당 · 마젤란 십자가",
+       "summary": "1521년 마젤란이 세운 십자가와 필리핀에서 가장 오래된 성당",
+       "historyAndStory": "마젤란이 세부에 도착해 첫 세례를 주며 세운 십자가가 팔각 정자 안에 보존되어 있습니다. 바로 옆 산토니뇨 성당에는 그때 선물한 아기 예수상이 모셔져 있습니다.",
+       "mustSeePoints": [
+        "마젤란 십자가 천장화",
+        "산토니뇨(아기 예수)상",
+        "산 페드로 요새"
+       ],
+       "recommendedDuration": "1시간"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-cebu-3-1",
+      "time": "11:00",
+      "title": "산 페드로 요새",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-cebu-3-2",
+      "time": "13:00",
+      "title": "필리핀 요리 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-cebu-3-3",
+      "time": "15:00",
+      "title": "SM 시사이드몰 · 망고 쇼핑",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-cebu-3-4",
+      "time": "18:00",
+      "title": "전신 마사지",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 4,
+    "date": "4일차",
+    "dayOfWeek": "",
+    "city": "세부 → 인천",
+    "theme": "자유시간",
+    "dayHighlights": [
+     "리조트 자유"
+    ],
+    "stops": [
+     {
+      "id": "pkg-cebu-4-0",
+      "time": "11:00",
+      "title": "체크아웃 · 자유시간",
+      "category": "hotel"
+     },
+     {
+      "id": "pkg-cebu-4-1",
+      "time": "22:00",
+      "title": "공항 이동",
+      "category": "transit"
+     }
+    ]
+   },
+   {
+    "dayNumber": 5,
+    "date": "5일차",
+    "dayOfWeek": "",
+    "city": "인천",
+    "theme": "인천 도착",
+    "dayHighlights": [
+     "아침 도착"
+    ],
+    "stops": [
+     {
+      "id": "pkg-cebu-5-0",
+      "time": "01:00",
+      "title": "세부 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-cebu-5-1",
+      "time": "06:30",
+      "title": "인천 도착",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Moalboal_Cebu_4.JPG/1280px-Moalboal_Cebu_4.JPG"
+ },
+ {
+  "id": "pkg-osaka-kyoto",
+  "title": "오사카·교토·나라 3박 4일",
+  "subtitle": "도톤보리 · 기요미즈데라 · 나라 사슴공원 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "3박 4일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "JP",
+  "heroImage": "packages/pkg-osaka-kyoto.jpg",
+  "defaultBudgetKrw": 500000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "결제",
+    "title": "엔화 현금 + 트래블카드",
+    "description": "대부분 카드 가능하지만 작은 식당·신사는 현금만. 1,000엔 ≈ 9,000원."
+   },
+   {
+    "tag": "이동",
+    "title": "IC카드(스이카·이코카)",
+    "description": "모바일 스이카나 실물 IC카드로 버스·전철 탑승."
+   },
+   {
+    "tag": "면세",
+    "title": "5,000엔 이상 면세",
+    "description": "여권 지참 시 드럭스토어·백화점 5,000엔 이상 구매 면세."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-osaka-kyoto-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "Visit Japan Web 등록",
+    "description": "입국·세관 QR을 미리 만들어 두면 공항 대기가 크게 줄어듭니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-osaka-kyoto-c1",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "110V 돼지코 어댑터",
+    "description": "일본은 A타입 110V. 멀티 어댑터를 챙기세요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-osaka-kyoto-c2",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "트래블카드 엔화 충전",
+    "description": "환율 좋을 때 미리 충전하면 수수료 없이 결제됩니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-osaka-kyoto-c3",
+    "tier": "IGNORE",
+    "category": "data",
+    "title": "포켓 와이파이 대여 고민하지 않기",
+    "description": "eSIM 하나로 충분합니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 오사카",
+    "theme": "오사카 도착 · 도톤보리",
+    "dayHighlights": [
+     "간사이 공항 도착",
+     "오사카성",
+     "도톤보리 글리코상"
+    ],
+    "stops": [
+     {
+      "id": "pkg-osaka-kyoto-1-0",
+      "time": "08:30",
+      "title": "인천 출발",
+      "description": "약 1시간 50분",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-osaka-kyoto-1-1",
+      "time": "10:30",
+      "title": "간사이 공항 도착",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-osaka-kyoto-1-2",
+      "time": "13:00",
+      "title": "오사카성 공원",
+      "description": "천수각 외관",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-osaka-kyoto-1-3",
+      "time": "17:00",
+      "title": "도톤보리 · 신사이바시",
+      "description": "타코야키 · 쿠시카츠",
+      "category": "food",
+      "smartTip": "면세는 여권 지참"
+     },
+     {
+      "id": "pkg-osaka-kyoto-1-4",
+      "time": "20:00",
+      "title": "호텔 체크인",
+      "category": "hotel"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "교토",
+    "theme": "기요미즈데라 · 후시미이나리",
+    "dayHighlights": [
+     "후시미이나리 천 개의 도리이",
+     "기요미즈데라",
+     "기온 거리"
+    ],
+    "stops": [
+     {
+      "id": "pkg-osaka-kyoto-2-0",
+      "time": "08:30",
+      "title": "후시미이나리 신사",
+      "description": "붉은 도리이 터널",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-osaka-kyoto-2-1",
+      "time": "11:00",
+      "title": "기요미즈데라",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "기요미즈데라 (清水寺)",
+       "summary": "778년 창건, 못 하나 쓰지 않은 나무 무대로 유명한 교토 대표 사찰",
+       "historyAndStory": "오토와 폭포 위에 세운 절로 '맑은 물의 절'이라는 뜻입니다. 높이 13m의 본당 무대는 139개의 느티나무 기둥으로만 받치고 있으며 유네스코 세계유산입니다.",
+       "mustSeePoints": [
+        "본당 나무 무대에서 교토 시내 조망",
+        "오토와 폭포 세 줄기 물(학업·연애·장수)",
+        "산넨자카·니넨자카 돌계단 골목"
+       ],
+       "photoSpotTip": "본당 맞은편 오쿠노인 쪽에서 무대 전체가 보입니다.",
+       "recommendedDuration": "1시간 30분"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-osaka-kyoto-2-2",
+      "time": "12:30",
+      "title": "산넨자카 · 유도후 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-osaka-kyoto-2-3",
+      "time": "15:00",
+      "title": "기온 · 하나미코지",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-osaka-kyoto-2-4",
+      "time": "18:00",
+      "title": "오사카 복귀 · 저녁",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "나라 · 오사카",
+    "theme": "나라 사슴공원 · 쇼핑",
+    "dayHighlights": [
+     "도다이지 대불",
+     "사슴공원",
+     "우메다 쇼핑"
+    ],
+    "stops": [
+     {
+      "id": "pkg-osaka-kyoto-3-0",
+      "time": "09:00",
+      "title": "나라 도다이지",
+      "description": "세계 최대 목조건물 · 청동 대불",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-osaka-kyoto-3-1",
+      "time": "10:30",
+      "title": "나라 사슴공원",
+      "description": "사슴 센베이 주기",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-osaka-kyoto-3-2",
+      "time": "13:00",
+      "title": "오사카 복귀 · 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-osaka-kyoto-3-3",
+      "time": "15:00",
+      "title": "우메다 · 드럭스토어 쇼핑",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 4,
+    "date": "4일차",
+    "dayOfWeek": "",
+    "city": "오사카 → 인천",
+    "theme": "린쿠 아울렛 후 귀국",
+    "dayHighlights": [
+     "린쿠 프리미엄 아울렛"
+    ],
+    "stops": [
+     {
+      "id": "pkg-osaka-kyoto-4-0",
+      "time": "10:00",
+      "title": "린쿠 프리미엄 아울렛",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-osaka-kyoto-4-1",
+      "time": "15:00",
+      "title": "간사이 공항 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-osaka-kyoto-4-2",
+      "time": "17:00",
+      "title": "인천 도착",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Four_ladies_wearing_a_yukata_in_front_of_the_North_Gate_of_Kiyomizu-dera_temple_Kyoto_Japan.jpg/1280px-Four_ladies_wearing_a_yukata_in_front_of_the_North_Gate_of_Kiyomizu-dera_temple_Kyoto_Japan.jpg"
+ },
+ {
+  "id": "pkg-fukuoka",
+  "title": "후쿠오카·유후인·벳푸 2박 3일",
+  "subtitle": "료칸 온천 · 유후인 거리 · 벳푸 지옥온천 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "2박 3일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "JP",
+  "heroImage": "packages/pkg-fukuoka.jpg",
+  "defaultBudgetKrw": 500000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "결제",
+    "title": "엔화 현금 + 트래블카드",
+    "description": "대부분 카드 가능하지만 작은 식당·신사는 현금만. 1,000엔 ≈ 9,000원."
+   },
+   {
+    "tag": "이동",
+    "title": "IC카드(스이카·이코카)",
+    "description": "모바일 스이카나 실물 IC카드로 버스·전철 탑승."
+   },
+   {
+    "tag": "면세",
+    "title": "5,000엔 이상 면세",
+    "description": "여권 지참 시 드럭스토어·백화점 5,000엔 이상 구매 면세."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-fukuoka-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "Visit Japan Web 등록",
+    "description": "입국·세관 QR을 미리 만들어 두면 공항 대기가 크게 줄어듭니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-fukuoka-c1",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "110V 돼지코 어댑터",
+    "description": "일본은 A타입 110V. 멀티 어댑터를 챙기세요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-fukuoka-c2",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "트래블카드 엔화 충전",
+    "description": "환율 좋을 때 미리 충전하면 수수료 없이 결제됩니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-fukuoka-c3",
+    "tier": "IGNORE",
+    "category": "data",
+    "title": "포켓 와이파이 대여 고민하지 않기",
+    "description": "eSIM 하나로 충분합니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 후쿠오카 → 유후인",
+    "theme": "유후인 온천 마을",
+    "dayHighlights": [
+     "후쿠오카 도착",
+     "유후인 거리",
+     "료칸 가이세키 · 온천"
+    ],
+    "stops": [
+     {
+      "id": "pkg-fukuoka-1-0",
+      "time": "08:00",
+      "title": "인천 출발",
+      "description": "약 1시간 20분",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-fukuoka-1-1",
+      "time": "09:30",
+      "title": "후쿠오카 공항 도착 · 유후인 이동",
+      "description": "약 2시간",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-fukuoka-1-2",
+      "time": "12:30",
+      "title": "유후인 유노츠보 거리 · 긴린코",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "유후인 긴린코 호수",
+       "summary": "아침마다 물안개가 피어오르는 온천 마을의 작은 호수",
+       "historyAndStory": "호수 바닥에서 온천수가 솟아 겨울 아침이면 물안개가 핍니다. 해 질 녘 물고기 비늘이 금빛으로 빛난다 하여 '긴린(金鱗)'이라 불렸습니다.",
+       "mustSeePoints": [
+        "이른 아침 물안개",
+        "유노츠보 거리 롤케이크·고로케",
+        "유후다케 산 전경"
+       ],
+       "recommendedDuration": "2시간"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-fukuoka-1-3",
+      "time": "17:00",
+      "title": "료칸 체크인 · 가이세키",
+      "description": "온천 료칸 1박",
+      "category": "hotel"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "벳푸 · 후쿠오카",
+    "theme": "지옥온천 · 다자이후",
+    "dayHighlights": [
+     "벳푸 지옥 순례",
+     "다자이후 텐만구",
+     "나카스 야타이"
+    ],
+    "stops": [
+     {
+      "id": "pkg-fukuoka-2-0",
+      "time": "09:00",
+      "title": "벳푸 지옥온천(우미지고쿠)",
+      "description": "코발트빛 열탕",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-fukuoka-2-1",
+      "time": "12:00",
+      "title": "지옥찜 점심",
+      "description": "온천 증기로 찐 요리",
+      "category": "food"
+     },
+     {
+      "id": "pkg-fukuoka-2-2",
+      "time": "15:00",
+      "title": "다자이후 텐만구",
+      "description": "학문의 신 · 우메가에모치",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-fukuoka-2-3",
+      "time": "19:00",
+      "title": "나카스 포장마차(야타이)",
+      "description": "돈코츠 라멘",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "후쿠오카 → 인천",
+    "theme": "쇼핑 후 귀국",
+    "dayHighlights": [
+     "캐널시티 · 텐진"
+    ],
+    "stops": [
+     {
+      "id": "pkg-fukuoka-3-0",
+      "time": "10:00",
+      "title": "캐널시티 하카타",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-fukuoka-3-1",
+      "time": "14:00",
+      "title": "후쿠오카 공항 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-fukuoka-3-2",
+      "time": "15:30",
+      "title": "인천 도착",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Lake_Kinrin_in_Yufuin%2C_Oita_-_October_2026_%2802%29.jpg/1280px-Lake_Kinrin_in_Yufuin%2C_Oita_-_October_2026_%2802%29.jpg"
+ },
+ {
+  "id": "pkg-hokkaido",
+  "title": "홋카이도 삿포로·오타루·비에이 3박 4일",
+  "subtitle": "오타루 운하 · 비에이 청의 호수 · 노천온천 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "3박 4일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "JP",
+  "heroImage": "packages/pkg-hokkaido.jpg",
+  "defaultBudgetKrw": 500000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "결제",
+    "title": "엔화 현금 + 트래블카드",
+    "description": "대부분 카드 가능하지만 작은 식당·신사는 현금만. 1,000엔 ≈ 9,000원."
+   },
+   {
+    "tag": "이동",
+    "title": "IC카드(스이카·이코카)",
+    "description": "모바일 스이카나 실물 IC카드로 버스·전철 탑승."
+   },
+   {
+    "tag": "면세",
+    "title": "5,000엔 이상 면세",
+    "description": "여권 지참 시 드럭스토어·백화점 5,000엔 이상 구매 면세."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-hokkaido-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "Visit Japan Web 등록",
+    "description": "입국·세관 QR을 미리 만들어 두면 공항 대기가 크게 줄어듭니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-hokkaido-c1",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "110V 돼지코 어댑터",
+    "description": "일본은 A타입 110V. 멀티 어댑터를 챙기세요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-hokkaido-c2",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "트래블카드 엔화 충전",
+    "description": "환율 좋을 때 미리 충전하면 수수료 없이 결제됩니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-hokkaido-c3",
+    "tier": "IGNORE",
+    "category": "data",
+    "title": "포켓 와이파이 대여 고민하지 않기",
+    "description": "eSIM 하나로 충분합니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 삿포로",
+    "theme": "삿포로 도착",
+    "dayHighlights": [
+     "신치토세 공항",
+     "오도리 공원 · TV타워",
+     "징기스칸 저녁"
+    ],
+    "stops": [
+     {
+      "id": "pkg-hokkaido-1-0",
+      "time": "09:00",
+      "title": "인천 출발",
+      "description": "약 2시간 50분",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-hokkaido-1-1",
+      "time": "12:00",
+      "title": "신치토세 공항 도착",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-hokkaido-1-2",
+      "time": "15:00",
+      "title": "오도리 공원 · 시계탑",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-hokkaido-1-3",
+      "time": "18:00",
+      "title": "징기스칸(양고기 구이)",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "비에이 · 후라노",
+    "theme": "청의 호수 · 패치워크 언덕",
+    "dayHighlights": [
+     "청의 호수",
+     "흰수염 폭포",
+     "패치워크 로드"
+    ],
+    "stops": [
+     {
+      "id": "pkg-hokkaido-2-0",
+      "time": "08:00",
+      "title": "비에이 이동",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-hokkaido-2-1",
+      "time": "10:30",
+      "title": "청의 호수(아오이이케)",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-hokkaido-2-2",
+      "time": "12:00",
+      "title": "비에이 카레 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-hokkaido-2-3",
+      "time": "13:30",
+      "title": "패치워크 로드 · 켄과 메리 나무",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-hokkaido-2-4",
+      "time": "18:00",
+      "title": "온천 호텔",
+      "description": "노천온천 · 뷔페",
+      "category": "hotel"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "오타루",
+    "theme": "오타루 운하 · 오르골당",
+    "dayHighlights": [
+     "오타루 운하",
+     "사카이마치 거리"
+    ],
+    "stops": [
+     {
+      "id": "pkg-hokkaido-3-0",
+      "time": "10:00",
+      "title": "오타루 운하",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "오타루 운하",
+       "summary": "1923년 완공된 운하와 석조 창고가 남은 항구 도시",
+       "historyAndStory": "청어잡이와 무역으로 번성하던 시절 짐을 나르던 운하입니다. 창고들은 레스토랑·유리공방으로 바뀌었고, 저녁 가스등이 켜질 때가 가장 아름답습니다.",
+       "mustSeePoints": [
+        "아사쿠사바시에서 운하 야경",
+        "기타이치 유리공방",
+        "르타오 치즈케이크 · 오르골당"
+       ],
+       "recommendedDuration": "3시간"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-hokkaido-3-1",
+      "time": "12:00",
+      "title": "해산물 덮밥(카이센동)",
+      "category": "food"
+     },
+     {
+      "id": "pkg-hokkaido-3-2",
+      "time": "13:30",
+      "title": "오르골당 · 르타오",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-hokkaido-3-3",
+      "time": "18:00",
+      "title": "삿포로 스스키노 · 삿포로 라멘",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 4,
+    "date": "4일차",
+    "dayOfWeek": "",
+    "city": "삿포로 → 인천",
+    "theme": "귀국",
+    "dayHighlights": [
+     "공항 쇼핑"
+    ],
+    "stops": [
+     {
+      "id": "pkg-hokkaido-4-0",
+      "time": "10:00",
+      "title": "신치토세 공항 쇼핑",
+      "description": "로이스 초콜릿",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-hokkaido-4-1",
+      "time": "13:00",
+      "title": "삿포로 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-hokkaido-4-2",
+      "time": "16:00",
+      "title": "인천 도착",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Otaru_Canal_HDR1.jpg/1280px-Otaru_Canal_HDR1.jpg"
+ },
+ {
+  "id": "pkg-zhangjiajie",
+  "title": "장가계·원가계 4박 5일",
+  "subtitle": "천문산 · 원가계 · 천자산 · 대협곡 유리다리 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "4박 5일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "CN",
+  "heroImage": "packages/pkg-zhangjiajie.jpg",
+  "defaultBudgetKrw": 500000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "결제",
+    "title": "알리페이 200위안 룰",
+    "description": "알리페이에 해외카드 연결 시 200위안 초과 결제는 3% 수수료. 큰 금액은 나눠서."
+   },
+   {
+    "tag": "통신",
+    "title": "로밍형 eSIM",
+    "description": "카카오톡·구글은 현지 망에서 막힙니다. 로밍형 eSIM을 쓰세요."
+   },
+   {
+    "tag": "입국",
+    "title": "무비자 30일",
+    "description": "한국인 무비자 입국 가능 기간을 출발 전 재확인하세요."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-zhangjiajie-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "무비자 요건 · 여권 6개월 확인",
+    "description": "중국 무비자 정책 기간과 여권 잔여기간을 확인하세요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-zhangjiajie-c1",
+    "tier": "MUST",
+    "category": "payment",
+    "title": "알리페이 설치 · 실명인증",
+    "description": "출발 3일 전까지 여권 인증과 카드 연결을 끝내세요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-zhangjiajie-c2",
+    "tier": "SAVINGS",
+    "category": "data",
+    "title": "로밍형 eSIM 구매",
+    "description": "현지 유심은 카톡·구글이 막혀 불편합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-zhangjiajie-c3",
+    "tier": "IGNORE",
+    "category": "payment",
+    "title": "현금 많이 환전하지 않기",
+    "description": "비상금 200~300위안이면 충분합니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 장가계",
+    "theme": "장가계 도착",
+    "dayHighlights": [
+     "직항 약 3시간 30분"
+    ],
+    "stops": [
+     {
+      "id": "pkg-zhangjiajie-1-0",
+      "time": "13:00",
+      "title": "인천 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-zhangjiajie-1-1",
+      "time": "16:00",
+      "title": "장가계 허화 공항 도착",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-zhangjiajie-1-2",
+      "time": "18:30",
+      "title": "호텔 · 저녁",
+      "category": "hotel"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "장가계",
+    "theme": "천문산",
+    "dayHighlights": [
+     "세계 최장 케이블카",
+     "귀곡잔도 · 유리잔도",
+     "천문동 999계단"
+    ],
+    "stops": [
+     {
+      "id": "pkg-zhangjiajie-2-0",
+      "time": "08:30",
+      "title": "천문산 케이블카",
+      "description": "약 7.5km 30분",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-zhangjiajie-2-1",
+      "time": "10:30",
+      "title": "귀곡잔도 · 유리잔도",
+      "description": "절벽 유리길",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-zhangjiajie-2-2",
+      "time": "13:00",
+      "title": "점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-zhangjiajie-2-3",
+      "time": "14:30",
+      "title": "천문동",
+      "description": "하늘로 뚫린 거대한 동굴 문",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-zhangjiajie-2-4",
+      "time": "19:30",
+      "title": "천문호선 쇼(선택)",
+      "description": "야외 대형 공연",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "무릉원",
+    "theme": "원가계 · 천자산",
+    "dayHighlights": [
+     "백룡 엘리베이터",
+     "원가계",
+     "천자산 어필봉"
+    ],
+    "stops": [
+     {
+      "id": "pkg-zhangjiajie-3-0",
+      "time": "08:30",
+      "title": "백룡 엘리베이터",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-zhangjiajie-3-1",
+      "time": "09:30",
+      "title": "원가계 · 천하제일교",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "원가계 (袁家界)",
+       "summary": "영화 '아바타' 할렐루야 산의 모티브가 된 사암 봉우리 숲",
+       "historyAndStory": "3억 8천만 년 전 바다 밑 사암이 융기하고 비바람에 깎여 3,000여 개의 돌기둥이 생겼습니다. 1992년 유네스코 세계자연유산으로 지정되었습니다.",
+       "mustSeePoints": [
+        "백룡 엘리베이터(326m 절벽 엘리베이터)",
+        "천하제일교(자연 돌다리)",
+        "미혼대 전망"
+       ],
+       "recommendedDuration": "반나절"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-zhangjiajie-3-2",
+      "time": "13:00",
+      "title": "점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-zhangjiajie-3-3",
+      "time": "14:30",
+      "title": "천자산 · 하룡공원",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-zhangjiajie-3-4",
+      "time": "18:00",
+      "title": "발마사지",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 4,
+    "date": "4일차",
+    "dayOfWeek": "",
+    "city": "장가계",
+    "theme": "대협곡 유리다리 · 황룡동굴",
+    "dayHighlights": [
+     "대협곡 유리다리",
+     "황룡동굴"
+    ],
+    "stops": [
+     {
+      "id": "pkg-zhangjiajie-4-0",
+      "time": "09:00",
+      "title": "대협곡 유리다리",
+      "description": "높이 300m 유리 바닥 다리",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-zhangjiajie-4-1",
+      "time": "13:00",
+      "title": "점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-zhangjiajie-4-2",
+      "time": "15:00",
+      "title": "황룡동굴",
+      "description": "대형 석회 동굴 보트",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 5,
+    "date": "5일차",
+    "dayOfWeek": "",
+    "city": "장가계 → 인천",
+    "theme": "귀국",
+    "dayHighlights": [
+     "아침 출발"
+    ],
+    "stops": [
+     {
+      "id": "pkg-zhangjiajie-5-0",
+      "time": "09:00",
+      "title": "장가계 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-zhangjiajie-5-1",
+      "time": "13:30",
+      "title": "인천 도착",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Zhangjiajie_National_Forest_Park.jpg/1280px-Zhangjiajie_National_Forest_Park.jpg"
+ },
+ {
+  "id": "pkg-shanghai",
+  "title": "상하이·항저우·쑤저우 3박 4일",
+  "subtitle": "와이탄 야경 · 서호 · 수향마을 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "3박 4일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "CN",
+  "heroImage": "packages/pkg-shanghai.jpg",
+  "defaultBudgetKrw": 500000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "결제",
+    "title": "알리페이 200위안 룰",
+    "description": "알리페이에 해외카드 연결 시 200위안 초과 결제는 3% 수수료. 큰 금액은 나눠서."
+   },
+   {
+    "tag": "통신",
+    "title": "로밍형 eSIM",
+    "description": "카카오톡·구글은 현지 망에서 막힙니다. 로밍형 eSIM을 쓰세요."
+   },
+   {
+    "tag": "입국",
+    "title": "무비자 30일",
+    "description": "한국인 무비자 입국 가능 기간을 출발 전 재확인하세요."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-shanghai-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "무비자 요건 · 여권 6개월 확인",
+    "description": "중국 무비자 정책 기간과 여권 잔여기간을 확인하세요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-shanghai-c1",
+    "tier": "MUST",
+    "category": "payment",
+    "title": "알리페이 설치 · 실명인증",
+    "description": "출발 3일 전까지 여권 인증과 카드 연결을 끝내세요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-shanghai-c2",
+    "tier": "SAVINGS",
+    "category": "data",
+    "title": "로밍형 eSIM 구매",
+    "description": "현지 유심은 카톡·구글이 막혀 불편합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-shanghai-c3",
+    "tier": "IGNORE",
+    "category": "payment",
+    "title": "현금 많이 환전하지 않기",
+    "description": "비상금 200~300위안이면 충분합니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 상하이",
+    "theme": "상하이 도착 · 와이탄",
+    "dayHighlights": [
+     "푸둥 공항",
+     "예원",
+     "와이탄 야경"
+    ],
+    "stops": [
+     {
+      "id": "pkg-shanghai-1-0",
+      "time": "09:00",
+      "title": "인천 출발",
+      "description": "약 2시간",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-shanghai-1-1",
+      "time": "10:00",
+      "title": "상하이 푸둥 공항 도착",
+      "description": "현지시간",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-shanghai-1-2",
+      "time": "13:00",
+      "title": "예원 · 예원상가",
+      "description": "명나라 정원",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-shanghai-1-3",
+      "time": "15:30",
+      "title": "신천지",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-shanghai-1-4",
+      "time": "19:00",
+      "title": "와이탄 야경 · 황푸강 유람선",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "항저우",
+    "theme": "서호 · 송성가무쇼",
+    "dayHighlights": [
+     "서호 유람선",
+     "용정차 마을",
+     "송성가무쇼"
+    ],
+    "stops": [
+     {
+      "id": "pkg-shanghai-2-0",
+      "time": "08:00",
+      "title": "항저우 이동",
+      "description": "고속열차·버스 약 1시간",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-shanghai-2-1",
+      "time": "10:00",
+      "title": "서호 유람선",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "항저우 서호 (西湖)",
+       "summary": "'하늘에 천당이 있다면 땅에는 쑤저우와 항저우가 있다'의 그 호수",
+       "historyAndStory": "둘레 약 15km의 호수로 당·송 시대 시인 백거이와 소동파가 둑(백제·소제)을 쌓으며 가꾼 정원 같은 풍경입니다. 2011년 유네스코 세계문화유산.",
+       "mustSeePoints": [
+        "유람선으로 삼담인월 감상",
+        "소제 둑길 산책",
+        "용정차 마을 시음"
+       ],
+       "recommendedDuration": "3시간"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-shanghai-2-2",
+      "time": "12:30",
+      "title": "동파육 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-shanghai-2-3",
+      "time": "14:00",
+      "title": "용정차 마을",
+      "description": "차 시음",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-shanghai-2-4",
+      "time": "19:00",
+      "title": "송성가무쇼",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "쑤저우",
+    "theme": "졸정원 · 수향마을",
+    "dayHighlights": [
+     "졸정원",
+     "산당가 수로"
+    ],
+    "stops": [
+     {
+      "id": "pkg-shanghai-3-0",
+      "time": "09:00",
+      "title": "쑤저우 이동",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-shanghai-3-1",
+      "time": "10:30",
+      "title": "졸정원",
+      "description": "중국 4대 정원",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-shanghai-3-2",
+      "time": "13:00",
+      "title": "점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-shanghai-3-3",
+      "time": "15:00",
+      "title": "산당가 수로 · 나룻배",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-shanghai-3-4",
+      "time": "19:00",
+      "title": "상하이 복귀 · 동방명주 야경",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 4,
+    "date": "4일차",
+    "dayOfWeek": "",
+    "city": "상하이 → 인천",
+    "theme": "귀국",
+    "dayHighlights": [
+     "오전 출발"
+    ],
+    "stops": [
+     {
+      "id": "pkg-shanghai-4-0",
+      "time": "11:00",
+      "title": "상하이 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-shanghai-4-1",
+      "time": "14:00",
+      "title": "인천 도착",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Blue_hour_view_of_the_Bund_from_the_Shanghai_World_Financial_Center_dllu.jpg/1280px-Blue_hour_view_of_the_Bund_from_the_Shanghai_World_Financial_Center_dllu.jpg"
+ },
+ {
+  "id": "pkg-taipei",
+  "title": "타이베이·예류·지우펀 3박 4일",
+  "subtitle": "예스진지 · 101타워 · 야시장 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "3박 4일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "GLOBAL",
+  "heroImage": "packages/pkg-taipei.jpg",
+  "defaultBudgetKrw": 400000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "결제",
+    "title": "대만달러 현금",
+    "description": "야시장·택시는 현금. 1대만달러 ≈ 43원."
+   },
+   {
+    "tag": "이동",
+    "title": "이지카드(悠遊卡)",
+    "description": "MRT·버스·편의점 결제까지 한 장으로."
+   },
+   {
+    "tag": "입국",
+    "title": "온라인 입국신고",
+    "description": "대만 온라인 입국신고서를 미리 작성하세요."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-taipei-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "여권 6개월 · 무비자 90일",
+    "description": "대만은 한국인 90일 무비자입니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-taipei-c1",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "시내 은행 환전",
+    "description": "공항 은행도 괜찮지만 시내가 조금 더 유리합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-taipei-c2",
+    "tier": "SAVINGS",
+    "category": "transit",
+    "title": "이지카드 구매·충전",
+    "description": "편의점에서 바로 구매·충전 가능합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-taipei-c3",
+    "tier": "IGNORE",
+    "category": "prep",
+    "title": "돼지코 걱정하지 않기",
+    "description": "대만은 110V지만 A타입 어댑터 하나면 됩니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 타이베이",
+    "theme": "타이베이 도착",
+    "dayHighlights": [
+     "타오위안 공항",
+     "중정기념당",
+     "스린 야시장"
+    ],
+    "stops": [
+     {
+      "id": "pkg-taipei-1-0",
+      "time": "09:00",
+      "title": "인천 출발",
+      "description": "약 2시간 30분",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-taipei-1-1",
+      "time": "10:30",
+      "title": "타오위안 공항 도착",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-taipei-1-2",
+      "time": "14:00",
+      "title": "중정기념당 · 근위병 교대식",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-taipei-1-3",
+      "time": "19:00",
+      "title": "스린 야시장",
+      "description": "지파이 · 버블티",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "신베이",
+    "theme": "예스진지 투어",
+    "dayHighlights": [
+     "예류 지질공원",
+     "스펀 천등",
+     "진과스",
+     "지우펀"
+    ],
+    "stops": [
+     {
+      "id": "pkg-taipei-2-0",
+      "time": "09:00",
+      "title": "예류 지질공원",
+      "description": "여왕머리 바위",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-taipei-2-1",
+      "time": "11:30",
+      "title": "스펀 천등 날리기",
+      "description": "소원 적어 하늘로",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-taipei-2-2",
+      "time": "13:00",
+      "title": "진과스 광부 도시락",
+      "category": "food"
+     },
+     {
+      "id": "pkg-taipei-2-3",
+      "time": "16:00",
+      "title": "지우펀",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "지우펀 (九份)",
+       "summary": "금광 마을이었던 산비탈 골목, 홍등이 켜지는 찻집 거리",
+       "historyAndStory": "19세기 말 금광이 발견되며 번성했다가 폐광 후 쇠락했던 마을입니다. 영화 '비정성시'로 다시 알려졌고, 홍등이 켜진 아메이차루 찻집 풍경으로 유명해졌습니다.",
+       "mustSeePoints": [
+        "수치루 계단 홍등 거리",
+        "아메이차루 찻집",
+        "땅콩 아이스크림 롤"
+       ],
+       "photoSpotTip": "해 질 무렵 계단 위쪽에서 찻집을 내려다보세요.",
+       "recommendedDuration": "2시간"
+      },
+      "isRecommended": true
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "타이베이",
+    "theme": "고궁박물원 · 101타워",
+    "dayHighlights": [
+     "국립고궁박물원",
+     "타이베이 101",
+     "딘타이펑"
+    ],
+    "stops": [
+     {
+      "id": "pkg-taipei-3-0",
+      "time": "09:30",
+      "title": "국립고궁박물원",
+      "description": "취옥백채 · 육형석",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-taipei-3-1",
+      "time": "12:30",
+      "title": "딘타이펑 샤오롱바오",
+      "category": "food"
+     },
+     {
+      "id": "pkg-taipei-3-2",
+      "time": "15:00",
+      "title": "타이베이 101 전망대",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-taipei-3-3",
+      "time": "18:00",
+      "title": "용산사 · 발마사지",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 4,
+    "date": "4일차",
+    "dayOfWeek": "",
+    "city": "타이베이 → 인천",
+    "theme": "귀국",
+    "dayHighlights": [
+     "펑리수 쇼핑"
+    ],
+    "stops": [
+     {
+      "id": "pkg-taipei-4-0",
+      "time": "10:00",
+      "title": "펑리수 · 누가크래커 쇼핑",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-taipei-4-1",
+      "time": "13:00",
+      "title": "타이베이 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-taipei-4-2",
+      "time": "16:30",
+      "title": "인천 도착",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Jiufen%2C_November_27%2C_2024_-_181.jpg/1280px-Jiufen%2C_November_27%2C_2024_-_181.jpg"
+ },
+ {
+  "id": "pkg-guam",
+  "title": "괌 3박 5일",
+  "subtitle": "투몬비치 · 사랑의 절벽 · 쇼핑 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "3박 5일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "GLOBAL",
+  "heroImage": "packages/pkg-guam.jpg",
+  "defaultBudgetKrw": 600000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "입국",
+    "title": "ESTA 또는 괌·사이판 무비자 프로그램",
+    "description": "출발 전 ESTA 승인 또는 G-CNMI ETA를 받아 두세요."
+   },
+   {
+    "tag": "결제",
+    "title": "달러 · 카드 사용 편리",
+    "description": "대부분 카드 결제. 팁 문화(10~15%)가 있습니다."
+   },
+   {
+    "tag": "쇼핑",
+    "title": "면세 쇼핑",
+    "description": "괌은 판매세가 없어 아울렛·DFS 쇼핑이 저렴합니다."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-guam-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "ESTA 또는 ETA 승인",
+    "description": "미국령이라 사전 전자여행허가가 필요합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-guam-c1",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "선크림 · 래시가드",
+    "description": "자외선이 매우 강합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-guam-c2",
+    "tier": "SAVINGS",
+    "category": "transit",
+    "title": "렌터카 또는 셔틀 미리 확인",
+    "description": "호텔-쇼핑몰 셔틀 노선을 알아두면 택시비 절약.",
+    "completed": false
+   },
+   {
+    "id": "pkg-guam-c3",
+    "tier": "IGNORE",
+    "category": "payment",
+    "title": "달러 현금 많이 챙기지 않기",
+    "description": "팁용 소액권만 있으면 됩니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 괌",
+    "theme": "괌 도착",
+    "dayHighlights": [
+     "심야 도착"
+    ],
+    "stops": [
+     {
+      "id": "pkg-guam-1-0",
+      "time": "20:00",
+      "title": "인천 출발",
+      "description": "약 4시간 20분",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-guam-1-1",
+      "time": "01:20",
+      "title": "괌 공항 도착 · 호텔",
+      "category": "hotel"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "괌",
+    "theme": "섬 남부 투어",
+    "dayHighlights": [
+     "사랑의 절벽",
+     "스페인 광장",
+     "우마탁 마을"
+    ],
+    "stops": [
+     {
+      "id": "pkg-guam-2-0",
+      "time": "10:00",
+      "title": "사랑의 절벽",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "사랑의 절벽 (Two Lovers Point)",
+       "summary": "해발 120m 절벽 전망대, 차모로 연인의 전설",
+       "historyAndStory": "스페인 통치 시절 강제 결혼을 피하려던 차모로족 연인이 머리카락을 묶고 함께 뛰어내렸다는 전설이 전해집니다. 투몬만 전경이 한눈에 보입니다.",
+       "mustSeePoints": [
+        "전망대에서 투몬만 조망",
+        "하트 자물쇠 벽",
+        "종 울리기"
+       ],
+       "recommendedDuration": "40분"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-guam-2-1",
+      "time": "11:30",
+      "title": "아가냐 스페인 광장 · 성당",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-guam-2-2",
+      "time": "13:00",
+      "title": "차모로 BBQ 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-guam-2-3",
+      "time": "15:00",
+      "title": "남부 해안 드라이브 · 솔레다드 요새",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "괌",
+    "theme": "투몬비치 자유 · 쇼핑",
+    "dayHighlights": [
+     "투몬비치 스노클링",
+     "T 갤러리아 · 마이크로네시아 몰"
+    ],
+    "stops": [
+     {
+      "id": "pkg-guam-3-0",
+      "time": "09:00",
+      "title": "투몬비치 · 이파오 비치 스노클링",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-guam-3-1",
+      "time": "13:00",
+      "title": "햄버거 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-guam-3-2",
+      "time": "15:00",
+      "title": "마이크로네시아 몰 · 프리미어 아울렛",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-guam-3-3",
+      "time": "19:00",
+      "title": "선셋 디너쇼(선택)",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 4,
+    "date": "4일차",
+    "dayOfWeek": "",
+    "city": "괌 → 인천",
+    "theme": "자유시간",
+    "dayHighlights": [
+     "체크아웃 후 자유"
+    ],
+    "stops": [
+     {
+      "id": "pkg-guam-4-0",
+      "time": "11:00",
+      "title": "체크아웃",
+      "category": "hotel"
+     },
+     {
+      "id": "pkg-guam-4-1",
+      "time": "15:00",
+      "title": "K마트 기념품",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-guam-4-2",
+      "time": "02:30",
+      "title": "괌 출발(새벽)",
+      "category": "flight"
+     }
+    ]
+   },
+   {
+    "dayNumber": 5,
+    "date": "5일차",
+    "dayOfWeek": "",
+    "city": "인천",
+    "theme": "인천 도착",
+    "dayHighlights": [
+     "새벽 도착"
+    ],
+    "stops": [
+     {
+      "id": "pkg-guam-5-0",
+      "time": "06:00",
+      "title": "인천 도착",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Corals_and_fish_of_Tumon_Bay%2C_Guam_in_2012.jpg/1280px-Corals_and_fish_of_Tumon_Bay%2C_Guam_in_2012.jpg"
+ },
+ {
+  "id": "pkg-kotakinabalu",
+  "title": "코타키나발루 3박 5일",
+  "subtitle": "반딧불 투어 · 섬 호핑 · 선셋 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "3박 5일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "MY",
+  "heroImage": "packages/pkg-kotakinabalu.jpg",
+  "defaultBudgetKrw": 500000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "결제",
+    "title": "링깃(MYR) 현금 + 카드",
+    "description": "야시장·팁은 현금. 1링깃 ≈ 310원."
+   },
+   {
+    "tag": "이동",
+    "title": "그랩 앱",
+    "description": "택시보다 그랩이 저렴하고 안전합니다."
+   },
+   {
+    "tag": "입국",
+    "title": "MDAC 디지털 입국카드",
+    "description": "입국 3일 이내 말레이시아 MDAC 온라인 작성."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-kotakinabalu-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "MDAC 작성 · 여권 6개월",
+    "description": "말레이시아 디지털 입국카드를 미리 작성하세요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-kotakinabalu-c1",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "영국식 G타입 어댑터",
+    "description": "3핀 플러그라 어댑터가 필요합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-kotakinabalu-c2",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "트래블카드 링깃 충전",
+    "description": "현지 ATM 인출 수수료 무료 카드가 유리합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-kotakinabalu-c3",
+    "tier": "IGNORE",
+    "category": "prep",
+    "title": "우비 따로 사지 않기",
+    "description": "스콜은 잠깐이면 그칩니다. 작은 우산이면 충분.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 코타키나발루",
+    "theme": "도착",
+    "dayHighlights": [
+     "직항 약 5시간"
+    ],
+    "stops": [
+     {
+      "id": "pkg-kotakinabalu-1-0",
+      "time": "18:00",
+      "title": "인천 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-kotakinabalu-1-1",
+      "time": "22:30",
+      "title": "코타키나발루 공항 도착 · 리조트",
+      "category": "hotel"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "코타키나발루",
+    "theme": "섬 호핑",
+    "dayHighlights": [
+     "툰구 압둘 라만 해상공원",
+     "마누칸섬 스노클링"
+    ],
+    "stops": [
+     {
+      "id": "pkg-kotakinabalu-2-0",
+      "time": "09:00",
+      "title": "섬 호핑투어",
+      "description": "마누칸 · 사피섬",
+      "category": "sightseeing",
+      "smartTip": "패러세일링은 옵션"
+     },
+     {
+      "id": "pkg-kotakinabalu-2-1",
+      "time": "13:00",
+      "title": "섬 BBQ 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-kotakinabalu-2-2",
+      "time": "17:30",
+      "title": "탄중아루 선셋",
+      "description": "세계 3대 석양",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-kotakinabalu-2-3",
+      "time": "19:00",
+      "title": "필리피노 야시장 해산물",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "클리아스",
+    "theme": "반딧불 투어",
+    "dayHighlights": [
+     "코주부원숭이",
+     "반딧불"
+    ],
+    "stops": [
+     {
+      "id": "pkg-kotakinabalu-3-0",
+      "time": "10:00",
+      "title": "리조트 자유시간",
+      "category": "hotel"
+     },
+     {
+      "id": "pkg-kotakinabalu-3-1",
+      "time": "14:00",
+      "title": "클리아스 이동",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-kotakinabalu-3-2",
+      "time": "16:00",
+      "title": "맹그로브 리버 크루즈",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-kotakinabalu-3-3",
+      "time": "19:00",
+      "title": "반딧불 감상 · 현지식 저녁",
+      "category": "food",
+      "docent": {
+       "spotName": "클리아스 반딧불 · 맹그로브 투어",
+       "summary": "맹그로브 강에서 코주부원숭이와 크리스마스트리 같은 반딧불을 만나는 투어",
+       "historyAndStory": "보르네오섬 클리아스 습지는 보르네오에만 사는 코주부원숭이의 서식지입니다. 해가 지면 맹그로브 나무에 반딧불이 모여 반짝입니다.",
+       "mustSeePoints": [
+        "오후 보트에서 코주부원숭이 관찰",
+        "강변 선셋",
+        "밤 반딧불 감상(손전등·플래시 금지)"
+       ],
+       "recommendedDuration": "반나절"
+      },
+      "isRecommended": true
+     }
+    ]
+   },
+   {
+    "dayNumber": 4,
+    "date": "4일차",
+    "dayOfWeek": "",
+    "city": "코타키나발루 → 인천",
+    "theme": "시내 관광",
+    "dayHighlights": [
+     "시티 모스크",
+     "이마고 몰"
+    ],
+    "stops": [
+     {
+      "id": "pkg-kotakinabalu-4-0",
+      "time": "10:00",
+      "title": "시티 모스크(물 위 사원)",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-kotakinabalu-4-1",
+      "time": "14:00",
+      "title": "이마고 몰 쇼핑",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-kotakinabalu-4-2",
+      "time": "23:30",
+      "title": "공항 출발",
+      "category": "flight"
+     }
+    ]
+   },
+   {
+    "dayNumber": 5,
+    "date": "5일차",
+    "dayOfWeek": "",
+    "city": "인천",
+    "theme": "인천 도착",
+    "dayHighlights": [
+     "아침 도착"
+    ],
+    "stops": [
+     {
+      "id": "pkg-kotakinabalu-5-0",
+      "time": "06:30",
+      "title": "인천 도착",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/View_of_the_sunset_from_Le_M%C3%A9ridien_Hotel%2C_Kota_Kinabalu_%2831%29.jpg/1280px-View_of_the_sunset_from_Le_M%C3%A9ridien_Hotel%2C_Kota_Kinabalu_%2831%29.jpg"
+ },
+ {
+  "id": "pkg-bali",
+  "title": "발리 3박 5일",
+  "subtitle": "우붓 · 따나롯 사원 · 울루와뚜 선셋 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "3박 5일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "GLOBAL",
+  "heroImage": "packages/pkg-bali.jpg",
+  "defaultBudgetKrw": 500000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "입국",
+    "title": "도착비자(VOA) · 관광세",
+    "description": "발리 입국 시 도착비자(e-VOA)와 발리 관광세(15만 루피아)를 냅니다."
+   },
+   {
+    "tag": "결제",
+    "title": "루피아 현금",
+    "description": "0이 많습니다. 10만 루피아 ≈ 8,500원."
+   },
+   {
+    "tag": "예절",
+    "title": "사원 사롱 착용",
+    "description": "힌두 사원은 사롱(허리 천)을 두르고 들어갑니다."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-bali-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "e-VOA 온라인 발급 · 관광세 납부",
+    "description": "출발 전 온라인으로 발급하면 공항 줄이 짧습니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-bali-c1",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "모기 기피제 · 상비약",
+    "description": "물갈이 대비 지사제도 챙기세요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-bali-c2",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "공항 환전 소액만",
+    "description": "시내 공식 환전소(PT 표기)가 유리합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-bali-c3",
+    "tier": "IGNORE",
+    "category": "prep",
+    "title": "옷 많이 챙기지 않기",
+    "description": "리조트 세탁 서비스가 저렴합니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 발리",
+    "theme": "발리 도착",
+    "dayHighlights": [
+     "직항 약 7시간"
+    ],
+    "stops": [
+     {
+      "id": "pkg-bali-1-0",
+      "time": "11:00",
+      "title": "인천 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-bali-1-1",
+      "time": "17:00",
+      "title": "응우라라이 공항 도착 · e-VOA",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-bali-1-2",
+      "time": "19:00",
+      "title": "리조트 체크인",
+      "category": "hotel"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "우붓",
+    "theme": "우붓 문화 마을",
+    "dayHighlights": [
+     "뜨갈랄랑 계단식 논",
+     "몽키 포레스트",
+     "우붓 왕궁"
+    ],
+    "stops": [
+     {
+      "id": "pkg-bali-2-0",
+      "time": "09:00",
+      "title": "뜨갈랄랑 라이스테라스",
+      "description": "발리 스윙(선택)",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-bali-2-1",
+      "time": "12:00",
+      "title": "발리 더티덕 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-bali-2-2",
+      "time": "14:00",
+      "title": "몽키 포레스트 · 우붓 시장",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-bali-2-3",
+      "time": "17:00",
+      "title": "우붓 왕궁",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "남부",
+    "theme": "따나롯 · 울루와뚜",
+    "dayHighlights": [
+     "따나롯 해상 사원",
+     "울루와뚜 께짝 댄스",
+     "짐바란 씨푸드"
+    ],
+    "stops": [
+     {
+      "id": "pkg-bali-3-0",
+      "time": "10:00",
+      "title": "리조트 자유",
+      "category": "hotel"
+     },
+     {
+      "id": "pkg-bali-3-1",
+      "time": "14:00",
+      "title": "따나롯 사원",
+      "description": "바다 위 바위 사원",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-bali-3-2",
+      "time": "17:00",
+      "title": "울루와뚜 사원 · 께짝 댄스",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "울루와뚜 사원 · 께짝 댄스",
+       "summary": "70m 절벽 위 힌두 사원과 석양 아래 펼쳐지는 께짝 댄스",
+       "historyAndStory": "11세기에 세워진 발리 6대 사원 중 하나로 바다의 신을 모십니다. 해 질 녘 원숭이 신 하누만이 등장하는 '라마야나' 이야기를 남성 합창 '께짝'으로 공연합니다.",
+       "mustSeePoints": [
+        "절벽 위 석양",
+        "께짝 댄스(18시경)",
+        "원숭이에게 안경·모자 뺏기지 않기"
+       ],
+       "recommendedDuration": "2시간"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-bali-3-3",
+      "time": "19:30",
+      "title": "짐바란 해변 씨푸드 디너",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 4,
+    "date": "4일차",
+    "dayOfWeek": "",
+    "city": "발리 → 인천",
+    "theme": "스파 · 쇼핑",
+    "dayHighlights": [
+     "발리니즈 스파"
+    ],
+    "stops": [
+     {
+      "id": "pkg-bali-4-0",
+      "time": "11:00",
+      "title": "체크아웃",
+      "category": "hotel"
+     },
+     {
+      "id": "pkg-bali-4-1",
+      "time": "14:00",
+      "title": "발리니즈 스파 2시간",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-bali-4-2",
+      "time": "17:00",
+      "title": "쇼핑(커피 루왁 등)",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-bali-4-3",
+      "time": "23:50",
+      "title": "발리 출발",
+      "category": "flight"
+     }
+    ]
+   },
+   {
+    "dayNumber": 5,
+    "date": "5일차",
+    "dayOfWeek": "",
+    "city": "인천",
+    "theme": "인천 도착",
+    "dayHighlights": [
+     "아침 도착"
+    ],
+    "stops": [
+     {
+      "id": "pkg-bali-5-0",
+      "time": "08:30",
+      "title": "인천 도착",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Tanah_Lot%2C_Bali%2C_Indonesia%2C_20220827_1008_1159.jpg/1280px-Tanah_Lot%2C_Bali%2C_Indonesia%2C_20220827_1008_1159.jpg"
+ },
+ {
+  "id": "pkg-west-europe",
+  "title": "서유럽 3국 8박 10일",
+  "subtitle": "프랑스 · 스위스 · 이탈리아 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "8박 10일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "GLOBAL",
+  "heroImage": "packages/pkg-west-europe.jpg",
+  "defaultBudgetKrw": 1200000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "안전",
+    "title": "소매치기 주의",
+    "description": "관광지·지하철에서는 가방을 앞으로. 휴대폰은 테이블에 두지 마세요."
+   },
+   {
+    "tag": "결제",
+    "title": "유로 · 카드 결제",
+    "description": "대부분 카드 가능. 화장실·팁용 동전 준비."
+   },
+   {
+    "tag": "입국",
+    "title": "ETIAS 확인",
+    "description": "유럽 전자여행허가(ETIAS) 시행 여부를 출발 전 확인하세요."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-west-europe-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "여권 유효기간 · ETIAS",
+    "description": "솅겐 지역 출국일 기준 3개월 이상 잔여 필요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-west-europe-c1",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "편한 운동화 · 멀티 어댑터",
+    "description": "하루 1~2만 보를 걷습니다. 유럽은 C타입 220V.",
+    "completed": false
+   },
+   {
+    "id": "pkg-west-europe-c2",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "트래블카드 유로 충전",
+    "description": "현지 결제 시 해외 수수료가 없습니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-west-europe-c3",
+    "tier": "IGNORE",
+    "category": "prep",
+    "title": "물 사 먹는 비용 걱정 안 하기",
+    "description": "호텔 조식 때 물병 채우면 충분합니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 파리",
+    "theme": "파리 도착",
+    "dayHighlights": [
+     "직항 약 14시간"
+    ],
+    "stops": [
+     {
+      "id": "pkg-west-europe-1-0",
+      "time": "10:00",
+      "title": "인천 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-west-europe-1-1",
+      "time": "17:00",
+      "title": "파리 샤를드골 공항 도착",
+      "description": "현지시간",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-west-europe-1-2",
+      "time": "19:00",
+      "title": "호텔",
+      "category": "hotel"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "파리",
+    "theme": "루브르 · 에펠탑 · 세느강",
+    "dayHighlights": [
+     "루브르 박물관",
+     "에펠탑",
+     "세느강 유람선"
+    ],
+    "stops": [
+     {
+      "id": "pkg-west-europe-2-0",
+      "time": "09:00",
+      "title": "루브르 박물관",
+      "description": "모나리자 · 밀로의 비너스",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-west-europe-2-1",
+      "time": "13:00",
+      "title": "프랑스식 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-west-europe-2-2",
+      "time": "15:00",
+      "title": "개선문 · 샹젤리제",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-west-europe-2-3",
+      "time": "18:00",
+      "title": "에펠탑 · 세느강 유람선",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "파리",
+    "theme": "베르사유 궁전",
+    "dayHighlights": [
+     "베르사유 궁전 거울의 방",
+     "몽마르뜨"
+    ],
+    "stops": [
+     {
+      "id": "pkg-west-europe-3-0",
+      "time": "09:00",
+      "title": "베르사유 궁전",
+      "description": "거울의 방 · 정원",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-west-europe-3-1",
+      "time": "14:00",
+      "title": "몽마르뜨 · 사크레쾨르",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-west-europe-3-2",
+      "time": "18:00",
+      "title": "에스까르고 저녁",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 4,
+    "date": "4일차",
+    "dayOfWeek": "",
+    "city": "인터라켄",
+    "theme": "TGV · 스위스 이동",
+    "dayHighlights": [
+     "TGV 고속열차",
+     "인터라켄"
+    ],
+    "stops": [
+     {
+      "id": "pkg-west-europe-4-0",
+      "time": "08:00",
+      "title": "TGV로 스위스 이동",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-west-europe-4-1",
+      "time": "14:00",
+      "title": "인터라켄 도착",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-west-europe-4-2",
+      "time": "18:00",
+      "title": "퐁듀 저녁",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 5,
+    "date": "5일차",
+    "dayOfWeek": "",
+    "city": "융프라우",
+    "theme": "융프라우요흐",
+    "dayHighlights": [
+     "산악열차",
+     "알레치 빙하"
+    ],
+    "stops": [
+     {
+      "id": "pkg-west-europe-5-0",
+      "time": "08:00",
+      "title": "융프라우 산악열차",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "융프라우요흐 (Jungfraujoch)",
+       "summary": "해발 3,454m '유럽의 지붕', 유럽에서 가장 높은 기차역",
+       "historyAndStory": "1912년 개통한 융프라우 철도는 아이거 산 내부를 뚫어 정상까지 올라갑니다. 알레치 빙하는 알프스 최대 빙하로 유네스코 세계자연유산입니다.",
+       "mustSeePoints": [
+        "스핑크스 전망대 · 알레치 빙하",
+        "얼음 궁전",
+        "정상에서 컵라면(신라면)"
+       ],
+       "recommendedDuration": "반나절 · 고산증 주의"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-west-europe-5-1",
+      "time": "11:00",
+      "title": "스핑크스 전망대",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-west-europe-5-2",
+      "time": "15:00",
+      "title": "루체른 카펠교 · 사자상",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 6,
+    "date": "6일차",
+    "dayOfWeek": "",
+    "city": "밀라노 · 베네치아",
+    "theme": "이탈리아 입국",
+    "dayHighlights": [
+     "밀라노 두오모",
+     "베네치아"
+    ],
+    "stops": [
+     {
+      "id": "pkg-west-europe-6-0",
+      "time": "09:00",
+      "title": "밀라노 두오모",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-west-europe-6-1",
+      "time": "15:00",
+      "title": "베네치아 이동",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-west-europe-6-2",
+      "time": "19:00",
+      "title": "호텔",
+      "category": "hotel"
+     }
+    ]
+   },
+   {
+    "dayNumber": 7,
+    "date": "7일차",
+    "dayOfWeek": "",
+    "city": "베네치아 · 피렌체",
+    "theme": "곤돌라 · 두오모",
+    "dayHighlights": [
+     "산마르코 광장",
+     "곤돌라",
+     "피렌체 두오모"
+    ],
+    "stops": [
+     {
+      "id": "pkg-west-europe-7-0",
+      "time": "09:00",
+      "title": "산마르코 광장 · 탄식의 다리",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-west-europe-7-1",
+      "time": "11:00",
+      "title": "곤돌라(선택)",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-west-europe-7-2",
+      "time": "15:00",
+      "title": "피렌체 두오모 · 미켈란젤로 광장",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-west-europe-7-3",
+      "time": "19:00",
+      "title": "티본 스테이크",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 8,
+    "date": "8일차",
+    "dayOfWeek": "",
+    "city": "로마",
+    "theme": "바티칸 · 콜로세움",
+    "dayHighlights": [
+     "바티칸 박물관 · 시스티나 성당",
+     "콜로세움",
+     "트레비 분수"
+    ],
+    "stops": [
+     {
+      "id": "pkg-west-europe-8-0",
+      "time": "08:30",
+      "title": "바티칸 박물관 · 성 베드로 대성당",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-west-europe-8-1",
+      "time": "14:00",
+      "title": "콜로세움 · 포로 로마노",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-west-europe-8-2",
+      "time": "17:00",
+      "title": "트레비 분수 · 스페인 계단",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 9,
+    "date": "9일차",
+    "dayOfWeek": "",
+    "city": "로마 → 인천",
+    "theme": "귀국",
+    "dayHighlights": [
+     "로마 출발"
+    ],
+    "stops": [
+     {
+      "id": "pkg-west-europe-9-0",
+      "time": "12:00",
+      "title": "로마 피우미치노 출발",
+      "category": "flight"
+     }
+    ]
+   },
+   {
+    "dayNumber": 10,
+    "date": "10일차",
+    "dayOfWeek": "",
+    "city": "인천",
+    "theme": "인천 도착",
+    "dayHighlights": [
+     "아침 도착"
+    ],
+    "stops": [
+     {
+      "id": "pkg-west-europe-10-0",
+      "time": "07:00",
+      "title": "인천 도착",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg/1280px-Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg"
+ },
+ {
+  "id": "pkg-east-europe",
+  "title": "동유럽 4국 7박 9일",
+  "subtitle": "체코 · 오스트리아 · 헝가리 · 슬로바키아 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "7박 9일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "GLOBAL",
+  "heroImage": "packages/pkg-east-europe.jpg",
+  "defaultBudgetKrw": 1200000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "안전",
+    "title": "소매치기 주의",
+    "description": "관광지·지하철에서는 가방을 앞으로. 휴대폰은 테이블에 두지 마세요."
+   },
+   {
+    "tag": "결제",
+    "title": "유로 · 카드 결제",
+    "description": "대부분 카드 가능. 화장실·팁용 동전 준비."
+   },
+   {
+    "tag": "입국",
+    "title": "ETIAS 확인",
+    "description": "유럽 전자여행허가(ETIAS) 시행 여부를 출발 전 확인하세요."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-east-europe-c0",
+    "tier": "MUST",
+    "category": "entry",
+    "title": "여권 유효기간 · ETIAS",
+    "description": "솅겐 지역 출국일 기준 3개월 이상 잔여 필요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-east-europe-c1",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "편한 운동화 · 멀티 어댑터",
+    "description": "하루 1~2만 보를 걷습니다. 유럽은 C타입 220V.",
+    "completed": false
+   },
+   {
+    "id": "pkg-east-europe-c2",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "트래블카드 유로 충전",
+    "description": "현지 결제 시 해외 수수료가 없습니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-east-europe-c3",
+    "tier": "IGNORE",
+    "category": "prep",
+    "title": "물 사 먹는 비용 걱정 안 하기",
+    "description": "호텔 조식 때 물병 채우면 충분합니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "인천 → 프라하",
+    "theme": "프라하 도착",
+    "dayHighlights": [
+     "직항 약 13시간"
+    ],
+    "stops": [
+     {
+      "id": "pkg-east-europe-1-0",
+      "time": "11:00",
+      "title": "인천 출발",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-east-europe-1-1",
+      "time": "17:00",
+      "title": "프라하 도착",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-east-europe-1-2",
+      "time": "19:00",
+      "title": "호텔",
+      "category": "hotel"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "프라하",
+    "theme": "프라하성 · 카를교",
+    "dayHighlights": [
+     "프라하성",
+     "카를교",
+     "천문시계"
+    ],
+    "stops": [
+     {
+      "id": "pkg-east-europe-2-0",
+      "time": "09:00",
+      "title": "프라하성 · 성 비투스 대성당",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-east-europe-2-1",
+      "time": "12:30",
+      "title": "꼴레뇨(족발) 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-east-europe-2-2",
+      "time": "14:00",
+      "title": "카를교 · 구시가 광장 · 천문시계",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-east-europe-2-3",
+      "time": "19:00",
+      "title": "블타바강 야경",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "체스키크룸로프",
+    "theme": "동화 마을",
+    "dayHighlights": [
+     "체스키크룸로프"
+    ],
+    "stops": [
+     {
+      "id": "pkg-east-europe-3-0",
+      "time": "09:00",
+      "title": "체스키크룸로프 이동",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-east-europe-3-1",
+      "time": "12:00",
+      "title": "체스키크룸로프 성 · 마을",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "체스키크룸로프",
+       "summary": "블타바강이 S자로 감아 도는 중세 동화 마을",
+       "historyAndStory": "13세기 로젠베르크 가문이 성을 세우며 번성한 마을로, 중세 건물이 거의 그대로 남아 1992년 유네스코 세계유산이 되었습니다.",
+       "mustSeePoints": [
+        "성 탑 전망 · 붉은 지붕 마을",
+        "망토 다리",
+        "에곤 실레 아트센터"
+       ],
+       "photoSpotTip": "성 정원 쪽 전망대에서 마을 전체가 보입니다.",
+       "recommendedDuration": "3시간"
+      },
+      "isRecommended": true
+     }
+    ]
+   },
+   {
+    "dayNumber": 4,
+    "date": "4일차",
+    "dayOfWeek": "",
+    "city": "잘츠부르크 · 할슈타트",
+    "theme": "사운드 오브 뮤직",
+    "dayHighlights": [
+     "미라벨 정원",
+     "할슈타트 호수 마을"
+    ],
+    "stops": [
+     {
+      "id": "pkg-east-europe-4-0",
+      "time": "09:00",
+      "title": "잘츠부르크 미라벨 정원 · 모차르트 생가",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-east-europe-4-1",
+      "time": "14:00",
+      "title": "할슈타트",
+      "description": "호숫가 마을",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 5,
+    "date": "5일차",
+    "dayOfWeek": "",
+    "city": "빈",
+    "theme": "쇤브룬 궁전 · 벨베데레",
+    "dayHighlights": [
+     "쇤브룬 궁전",
+     "슈테판 성당"
+    ],
+    "stops": [
+     {
+      "id": "pkg-east-europe-5-0",
+      "time": "09:30",
+      "title": "쇤브룬 궁전",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-east-europe-5-1",
+      "time": "13:00",
+      "title": "비너 슈니첼 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-east-europe-5-2",
+      "time": "15:00",
+      "title": "벨베데레 궁전(클림트 '키스')",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-east-europe-5-3",
+      "time": "18:00",
+      "title": "슈테판 성당 · 케른트너 거리",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 6,
+    "date": "6일차",
+    "dayOfWeek": "",
+    "city": "브라티슬라바 → 부다페스트",
+    "theme": "슬로바키아 · 헝가리",
+    "dayHighlights": [
+     "브라티슬라바 구시가",
+     "부다페스트 야경"
+    ],
+    "stops": [
+     {
+      "id": "pkg-east-europe-6-0",
+      "time": "09:00",
+      "title": "브라티슬라바 구시가",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-east-europe-6-1",
+      "time": "14:00",
+      "title": "부다페스트 이동",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-east-europe-6-2",
+      "time": "19:00",
+      "title": "도나우강 야경 유람선",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 7,
+    "date": "7일차",
+    "dayOfWeek": "",
+    "city": "부다페스트",
+    "theme": "어부의 요새 · 국회의사당",
+    "dayHighlights": [
+     "어부의 요새",
+     "마차시 성당",
+     "온천(선택)"
+    ],
+    "stops": [
+     {
+      "id": "pkg-east-europe-7-0",
+      "time": "09:00",
+      "title": "어부의 요새 · 마차시 성당",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-east-europe-7-1",
+      "time": "12:00",
+      "title": "굴라시 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-east-europe-7-2",
+      "time": "14:00",
+      "title": "국회의사당 · 영웅광장",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-east-europe-7-3",
+      "time": "16:00",
+      "title": "세체니 온천(선택)",
+      "category": "sightseeing"
+     }
+    ]
+   },
+   {
+    "dayNumber": 8,
+    "date": "8일차",
+    "dayOfWeek": "",
+    "city": "부다페스트 → 인천",
+    "theme": "귀국",
+    "dayHighlights": [
+     "부다페스트 출발"
+    ],
+    "stops": [
+     {
+      "id": "pkg-east-europe-8-0",
+      "time": "13:00",
+      "title": "부다페스트 출발",
+      "category": "flight"
+     }
+    ]
+   },
+   {
+    "dayNumber": 9,
+    "date": "9일차",
+    "dayOfWeek": "",
+    "city": "인천",
+    "theme": "인천 도착",
+    "dayHighlights": [
+     "아침 도착"
+    ],
+    "stops": [
+     {
+      "id": "pkg-east-europe-9-0",
+      "time": "08:00",
+      "title": "인천 도착",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/North_view_of_Charles_Bridge_from_M%C3%A1nes%C5%AFv_most%2C_Prague_20160808_1.jpg/1280px-North_view_of_Charles_Bridge_from_M%C3%A1nes%C5%AFv_most%2C_Prague_20160808_1.jpg"
+ },
+ {
+  "id": "pkg-jeju",
+  "title": "제주 2박 3일",
+  "subtitle": "성산일출봉 · 우도 · 협재 · 오설록 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "2박 3일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "KR",
+  "heroImage": "packages/pkg-jeju.jpg",
+  "defaultBudgetKrw": 200000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "이동",
+    "title": "전용버스 집결 시간 엄수",
+    "description": "패키지는 버스 한 대로 움직이므로 집결 5분 전 도착."
+   },
+   {
+    "tag": "날씨",
+    "title": "날씨에 따른 일정 변경",
+    "description": "배·케이블카는 기상에 따라 순서가 바뀔 수 있습니다."
+   },
+   {
+    "tag": "결제",
+    "title": "지역 상품권 · 카드",
+    "description": "지역화폐·카드로 결제하면 할인 혜택이 있는 곳이 많습니다."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-jeju-c0",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "신분증 지참",
+    "description": "배·항공 탑승 시 신분증이 필요합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-jeju-c1",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "멀미약 · 편한 신발",
+    "description": "배 이동과 걷기가 많습니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-jeju-c2",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "지역화폐 앱 확인",
+    "description": "지역 상품권 할인 판매를 활용하세요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-jeju-c3",
+    "tier": "IGNORE",
+    "category": "prep",
+    "title": "식사 걱정하지 않기",
+    "description": "패키지에 대부분 식사가 포함됩니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "김포 → 제주 동부",
+    "theme": "동쪽 제주",
+    "dayHighlights": [
+     "성산일출봉",
+     "섭지코지",
+     "흑돼지 저녁"
+    ],
+    "stops": [
+     {
+      "id": "pkg-jeju-1-0",
+      "time": "08:00",
+      "title": "김포 출발",
+      "description": "약 1시간",
+      "category": "flight"
+     },
+     {
+      "id": "pkg-jeju-1-1",
+      "time": "09:30",
+      "title": "제주 공항 · 전용버스 미팅",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-jeju-1-2",
+      "time": "11:00",
+      "title": "성산일출봉",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "성산일출봉",
+       "summary": "약 5천 년 전 바닷속 화산 폭발로 생긴 182m 응회구",
+       "historyAndStory": "뜨거운 마그마가 바닷물과 만나 터지며 쌓인 화산재가 굳어 만들어졌습니다. 정상의 분화구는 지름 약 600m로 2007년 유네스코 세계자연유산에 등재되었습니다.",
+       "mustSeePoints": [
+        "정상 분화구(약 25분 등반)",
+        "우뭇개 해안 해녀 공연",
+        "광치기 해변에서 보는 일출봉"
+       ],
+       "recommendedDuration": "1시간 30분"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-jeju-1-3",
+      "time": "13:00",
+      "title": "해물뚝배기 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-jeju-1-4",
+      "time": "15:00",
+      "title": "섭지코지",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-jeju-1-5",
+      "time": "18:30",
+      "title": "흑돼지 저녁",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "우도 · 동부",
+    "theme": "우도 & 비자림",
+    "dayHighlights": [
+     "우도 배 이동",
+     "우도 땅콩 아이스크림",
+     "비자림"
+    ],
+    "stops": [
+     {
+      "id": "pkg-jeju-2-0",
+      "time": "09:00",
+      "title": "성산포항 → 우도",
+      "description": "배 15분",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-jeju-2-1",
+      "time": "10:00",
+      "title": "우도 해안 일주(전기차)",
+      "description": "서빈백사 · 검멀레",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-jeju-2-2",
+      "time": "13:00",
+      "title": "우도 땅콩 짬뽕 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-jeju-2-3",
+      "time": "15:30",
+      "title": "비자림 숲길",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-jeju-2-4",
+      "time": "18:30",
+      "title": "갈치조림 저녁",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "제주 서부 → 김포",
+    "theme": "서쪽 제주",
+    "dayHighlights": [
+     "오설록 티뮤지엄",
+     "협재해수욕장"
+    ],
+    "stops": [
+     {
+      "id": "pkg-jeju-3-0",
+      "time": "09:30",
+      "title": "오설록 티뮤지엄",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-jeju-3-1",
+      "time": "11:00",
+      "title": "협재 해수욕장",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-jeju-3-2",
+      "time": "12:30",
+      "title": "고기국수 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-jeju-3-3",
+      "time": "15:00",
+      "title": "동문시장",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-jeju-3-4",
+      "time": "18:00",
+      "title": "제주 출발",
+      "category": "flight"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Hydrangea_macrophylla_in_front_of_Seongsan_Ilchulbong_volcano_at_blue_hour_in_Jeju_Island_South_Korea.jpg/1280px-Hydrangea_macrophylla_in_front_of_Seongsan_Ilchulbong_volcano_at_blue_hour_in_Jeju_Island_South_Korea.jpg"
+ },
+ {
+  "id": "pkg-ulleungdo",
+  "title": "울릉도·독도 2박 3일",
+  "subtitle": "독도 입도 · 해안 일주 · 성인봉 전망 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "2박 3일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "KR",
+  "heroImage": "packages/pkg-ulleungdo.jpg",
+  "defaultBudgetKrw": 200000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "이동",
+    "title": "전용버스 집결 시간 엄수",
+    "description": "패키지는 버스 한 대로 움직이므로 집결 5분 전 도착."
+   },
+   {
+    "tag": "날씨",
+    "title": "날씨에 따른 일정 변경",
+    "description": "배·케이블카는 기상에 따라 순서가 바뀔 수 있습니다."
+   },
+   {
+    "tag": "결제",
+    "title": "지역 상품권 · 카드",
+    "description": "지역화폐·카드로 결제하면 할인 혜택이 있는 곳이 많습니다."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-ulleungdo-c0",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "신분증 지참",
+    "description": "배·항공 탑승 시 신분증이 필요합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-ulleungdo-c1",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "멀미약 · 편한 신발",
+    "description": "배 이동과 걷기가 많습니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-ulleungdo-c2",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "지역화폐 앱 확인",
+    "description": "지역 상품권 할인 판매를 활용하세요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-ulleungdo-c3",
+    "tier": "IGNORE",
+    "category": "prep",
+    "title": "식사 걱정하지 않기",
+    "description": "패키지에 대부분 식사가 포함됩니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "포항 → 울릉도",
+    "theme": "울릉도 입도",
+    "dayHighlights": [
+     "포항 크루즈",
+     "도동항",
+     "저동 촛대바위"
+    ],
+    "stops": [
+     {
+      "id": "pkg-ulleungdo-1-0",
+      "time": "07:00",
+      "title": "포항 영일만항 출발",
+      "description": "크루즈 약 3시간 30분",
+      "category": "transit",
+      "smartTip": "멀미약은 탑승 30분 전"
+     },
+     {
+      "id": "pkg-ulleungdo-1-1",
+      "time": "11:00",
+      "title": "도동항 도착",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-ulleungdo-1-2",
+      "time": "12:00",
+      "title": "따개비 칼국수 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-ulleungdo-1-3",
+      "time": "14:00",
+      "title": "육로 관광 A코스",
+      "description": "봉래폭포 · 저동 촛대바위",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-ulleungdo-1-4",
+      "time": "18:30",
+      "title": "오징어 내장탕 저녁",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "독도 · 울릉",
+    "theme": "독도 입도",
+    "dayHighlights": [
+     "독도 왕복",
+     "나리분지"
+    ],
+    "stops": [
+     {
+      "id": "pkg-ulleungdo-2-0",
+      "time": "07:30",
+      "title": "저동항 → 독도",
+      "description": "약 1시간 40분",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-ulleungdo-2-1",
+      "time": "09:30",
+      "title": "독도 입도",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "독도",
+       "summary": "동도·서도와 89개 부속 섬으로 이루어진 대한민국 최동단 섬",
+       "historyAndStory": "약 460만 년 전 해저 화산 활동으로 생겼으며 울릉도보다 먼저 만들어진 섬입니다. 접안 시설이 있는 동도에 날씨가 좋을 때만 약 20~30분 입도할 수 있습니다.",
+       "mustSeePoints": [
+        "동도 선착장 입도(기상 좋을 때)",
+        "독도경비대 · 태극기",
+        "독립문 바위 · 삼형제굴바위"
+       ],
+       "recommendedDuration": "입도 약 20분 (왕복 약 4시간)"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-ulleungdo-2-2",
+      "time": "13:00",
+      "title": "홍합밥 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-ulleungdo-2-3",
+      "time": "14:30",
+      "title": "육로 관광 B코스",
+      "description": "나리분지 · 천부 해중전망대",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-ulleungdo-2-4",
+      "time": "19:00",
+      "title": "약소 불고기 저녁",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 3,
+    "date": "3일차",
+    "dayOfWeek": "",
+    "city": "울릉도 → 포항",
+    "theme": "해안 일주 후 귀가",
+    "dayHighlights": [
+     "독도 전망대 케이블카",
+     "도동 해안산책로"
+    ],
+    "stops": [
+     {
+      "id": "pkg-ulleungdo-3-0",
+      "time": "08:30",
+      "title": "독도 전망대 케이블카",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-ulleungdo-3-1",
+      "time": "10:00",
+      "title": "행남 해안산책로",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-ulleungdo-3-2",
+      "time": "14:00",
+      "title": "도동항 출발",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-ulleungdo-3-3",
+      "time": "17:30",
+      "title": "포항 도착 · 해산",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/KOCIS_Port_Taeha%2C_Ulleungdo_%284925990346%29.jpg/1280px-KOCIS_Port_Taeha%2C_Ulleungdo_%284925990346%29.jpg"
+ },
+ {
+  "id": "pkg-busan-tongyeong",
+  "title": "부산·통영·거제 1박 2일",
+  "subtitle": "케이블카 · 바람의 언덕 · 해운대 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "1박 2일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "KR",
+  "heroImage": "packages/pkg-busan-tongyeong.jpg",
+  "defaultBudgetKrw": 200000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "이동",
+    "title": "전용버스 집결 시간 엄수",
+    "description": "패키지는 버스 한 대로 움직이므로 집결 5분 전 도착."
+   },
+   {
+    "tag": "날씨",
+    "title": "날씨에 따른 일정 변경",
+    "description": "배·케이블카는 기상에 따라 순서가 바뀔 수 있습니다."
+   },
+   {
+    "tag": "결제",
+    "title": "지역 상품권 · 카드",
+    "description": "지역화폐·카드로 결제하면 할인 혜택이 있는 곳이 많습니다."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-busan-tongyeong-c0",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "신분증 지참",
+    "description": "배·항공 탑승 시 신분증이 필요합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-busan-tongyeong-c1",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "멀미약 · 편한 신발",
+    "description": "배 이동과 걷기가 많습니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-busan-tongyeong-c2",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "지역화폐 앱 확인",
+    "description": "지역 상품권 할인 판매를 활용하세요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-busan-tongyeong-c3",
+    "tier": "IGNORE",
+    "category": "prep",
+    "title": "식사 걱정하지 않기",
+    "description": "패키지에 대부분 식사가 포함됩니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "서울 → 통영 · 거제",
+    "theme": "통영 · 거제",
+    "dayHighlights": [
+     "통영 케이블카",
+     "동피랑",
+     "바람의 언덕"
+    ],
+    "stops": [
+     {
+      "id": "pkg-busan-tongyeong-1-0",
+      "time": "07:00",
+      "title": "서울 출발 전용버스",
+      "description": "약 4시간",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-busan-tongyeong-1-1",
+      "time": "11:30",
+      "title": "통영 케이블카(미륵산)",
+      "description": "한려수도 전망",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-busan-tongyeong-1-2",
+      "time": "13:00",
+      "title": "멍게비빔밥 · 충무김밥",
+      "category": "food"
+     },
+     {
+      "id": "pkg-busan-tongyeong-1-3",
+      "time": "14:30",
+      "title": "동피랑 벽화마을 · 중앙시장",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "통영 동피랑 벽화마을",
+       "summary": "철거 예정이던 언덕 마을을 벽화로 되살린 통영 대표 명소",
+       "historyAndStory": "'동쪽 비탈'이라는 뜻의 동피랑은 2007년 철거 대신 벽화 공모전으로 살아난 마을입니다. 꼭대기에서 강구안 항구가 내려다보입니다.",
+       "mustSeePoints": [
+        "언덕 꼭대기 강구안 전망",
+        "천사 날개 벽화",
+        "중앙시장 충무김밥·꿀빵"
+       ],
+       "recommendedDuration": "1시간"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-busan-tongyeong-1-4",
+      "time": "17:00",
+      "title": "거제 바람의 언덕 · 신선대",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-busan-tongyeong-1-5",
+      "time": "19:00",
+      "title": "거제 회 정식",
+      "category": "food"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "부산 → 서울",
+    "theme": "부산 해운대 · 감천",
+    "dayHighlights": [
+     "해운대 · 동백섬",
+     "감천문화마을",
+     "자갈치시장"
+    ],
+    "stops": [
+     {
+      "id": "pkg-busan-tongyeong-2-0",
+      "time": "09:00",
+      "title": "외도 보타니아(선택) 또는 부산 이동",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-busan-tongyeong-2-1",
+      "time": "11:00",
+      "title": "해운대 · 동백섬 누리마루",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-busan-tongyeong-2-2",
+      "time": "13:00",
+      "title": "돼지국밥 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-busan-tongyeong-2-3",
+      "time": "14:30",
+      "title": "감천문화마을",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-busan-tongyeong-2-4",
+      "time": "16:00",
+      "title": "자갈치 · 국제시장 · 씨앗호떡",
+      "category": "food"
+     },
+     {
+      "id": "pkg-busan-tongyeong-2-5",
+      "time": "17:30",
+      "title": "서울 출발",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Korea-Tongyeong-Cityscape-07.jpg/1280px-Korea-Tongyeong-Cityscape-07.jpg"
+ },
+ {
+  "id": "pkg-sokcho",
+  "title": "설악산·속초·강릉 1박 2일",
+  "subtitle": "권금성 케이블카 · 속초 중앙시장 · 경포대 · 베스트셀러 패키지",
+  "dateRange": "상시 출발 · 패키지",
+  "durationText": "1박 2일",
+  "partyText": "패키지 단체 · 가이드 동행",
+  "destinationType": "KR",
+  "heroImage": "packages/pkg-sokcho.jpg",
+  "defaultBudgetKrw": 200000,
+  "sourceUrl": null,
+  "keyRules": [
+   {
+    "tag": "이동",
+    "title": "전용버스 집결 시간 엄수",
+    "description": "패키지는 버스 한 대로 움직이므로 집결 5분 전 도착."
+   },
+   {
+    "tag": "날씨",
+    "title": "날씨에 따른 일정 변경",
+    "description": "배·케이블카는 기상에 따라 순서가 바뀔 수 있습니다."
+   },
+   {
+    "tag": "결제",
+    "title": "지역 상품권 · 카드",
+    "description": "지역화폐·카드로 결제하면 할인 혜택이 있는 곳이 많습니다."
+   }
+  ],
+  "checklist": [
+   {
+    "id": "pkg-sokcho-c0",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "신분증 지참",
+    "description": "배·항공 탑승 시 신분증이 필요합니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-sokcho-c1",
+    "tier": "MUST",
+    "category": "prep",
+    "title": "멀미약 · 편한 신발",
+    "description": "배 이동과 걷기가 많습니다.",
+    "completed": false
+   },
+   {
+    "id": "pkg-sokcho-c2",
+    "tier": "SAVINGS",
+    "category": "payment",
+    "title": "지역화폐 앱 확인",
+    "description": "지역 상품권 할인 판매를 활용하세요.",
+    "completed": false
+   },
+   {
+    "id": "pkg-sokcho-c3",
+    "tier": "IGNORE",
+    "category": "prep",
+    "title": "식사 걱정하지 않기",
+    "description": "패키지에 대부분 식사가 포함됩니다.",
+    "completed": false
+   }
+  ],
+  "days": [
+   {
+    "dayNumber": 1,
+    "date": "1일차",
+    "dayOfWeek": "",
+    "city": "서울 → 설악 · 속초",
+    "theme": "설악산 & 속초",
+    "dayHighlights": [
+     "권금성 케이블카",
+     "신흥사",
+     "속초 중앙시장"
+    ],
+    "stops": [
+     {
+      "id": "pkg-sokcho-1-0",
+      "time": "07:30",
+      "title": "서울 출발 전용버스",
+      "description": "약 3시간",
+      "category": "transit"
+     },
+     {
+      "id": "pkg-sokcho-1-1",
+      "time": "11:00",
+      "title": "설악산 권금성 케이블카",
+      "category": "sightseeing",
+      "docent": {
+       "spotName": "설악산 권금성",
+       "summary": "설악산 케이블카로 오르는 해발 약 800m 바위 봉우리 산성 터",
+       "historyAndStory": "고려 시대 권씨와 김씨 두 장수가 난을 피해 쌓았다는 전설에서 이름이 왔습니다. 정상 바위에서 울산바위와 동해가 함께 보입니다.",
+       "mustSeePoints": [
+        "케이블카 5분 후 정상 바위 전망",
+        "울산바위 · 외설악 능선",
+        "하산 후 신흥사 청동대불"
+       ],
+       "recommendedDuration": "1시간 30분"
+      },
+      "isRecommended": true
+     },
+     {
+      "id": "pkg-sokcho-1-2",
+      "time": "13:00",
+      "title": "산채비빔밥 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-sokcho-1-3",
+      "time": "14:30",
+      "title": "신흥사 · 비선대 산책",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-sokcho-1-4",
+      "time": "17:00",
+      "title": "속초 중앙시장 · 닭강정",
+      "category": "food"
+     },
+     {
+      "id": "pkg-sokcho-1-5",
+      "time": "19:00",
+      "title": "대포항 회 저녁 · 숙소",
+      "category": "hotel"
+     }
+    ]
+   },
+   {
+    "dayNumber": 2,
+    "date": "2일차",
+    "dayOfWeek": "",
+    "city": "강릉 → 서울",
+    "theme": "강릉 바다와 커피",
+    "dayHighlights": [
+     "낙산사 일출(선택)",
+     "경포대",
+     "안목 커피거리"
+    ],
+    "stops": [
+     {
+      "id": "pkg-sokcho-2-0",
+      "time": "06:30",
+      "title": "낙산사 의상대 일출(선택)",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-sokcho-2-1",
+      "time": "10:00",
+      "title": "경포대 · 경포호",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-sokcho-2-2",
+      "time": "12:00",
+      "title": "초당순두부 점심",
+      "category": "food"
+     },
+     {
+      "id": "pkg-sokcho-2-3",
+      "time": "13:30",
+      "title": "안목해변 커피거리",
+      "category": "food"
+     },
+     {
+      "id": "pkg-sokcho-2-4",
+      "time": "15:00",
+      "title": "오죽헌",
+      "description": "신사임당·율곡 생가",
+      "category": "sightseeing"
+     },
+     {
+      "id": "pkg-sokcho-2-5",
+      "time": "16:30",
+      "title": "서울 출발",
+      "category": "transit"
+     }
+    ]
+   }
+  ],
+  "heroSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Seoraksan_National_Park_panorama_3.jpg/1280px-Seoraksan_National_Park_panorama_3.jpg"
+ }
+]
