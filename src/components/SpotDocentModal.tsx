@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { driverPhrase, copyLabel } from '../utils/localLang';
 import { ArrowLeft, Camera, Mic, Car, Copy, Check, ThumbsUp, AlertTriangle, ExternalLink } from 'lucide-react';
 import { ItineraryStop } from '../types/travel';
 import { getSpotGuide, getTaxiAddress, photoUrl } from '../utils/spotGuide';
@@ -177,7 +178,7 @@ export const SpotDocentModal: React.FC<SpotDocentModalProps> = ({ isOpen, onClos
                 {taxi.address && <div className="text-sm text-slate-200 break-words border-t border-white/10 pt-2">{taxi.address}</div>}
                 <button type="button" onClick={copy} className="w-full py-2.5 rounded-xl bg-white text-[#1E2856] font-bold text-xs flex items-center justify-center gap-1.5">
                   {copied ? <Check className="w-4 h-4 text-[#27AE60]" /> : <Copy className="w-4 h-4" />}
-                  {copied ? '복사됨 · 디디/가오더 지도에 붙여넣기' : '중국어 주소 복사'}
+                  {copied ? '복사됨' : copyLabel(taxi.localName, taxi.address)}
                 </button>
               </section>
             )}
@@ -222,7 +223,7 @@ export const SpotDocentModal: React.FC<SpotDocentModalProps> = ({ isOpen, onClos
             className="absolute inset-0 z-10 bg-[#1E2856] text-white flex flex-col items-center justify-center text-center p-6 gap-5"
             aria-label="닫기"
           >
-            <div className="text-base font-bold text-[#EFA03D]">{/[가-힣]/.test(taxi.localName) ? '기사님, 이곳으로 가 주세요' : '师傅，您好！请带我去：'}</div>
+            <div className="text-base font-bold text-[#EFA03D]">{driverPhrase(taxi.localName, taxi.address)}</div>
             <div className="text-4xl sm:text-5xl font-black leading-tight break-words">{taxi.localName}</div>
             {taxi.address && <div className="text-xl font-semibold text-slate-200 break-words">{taxi.address}</div>}
             <div className="text-xs text-white/60 mt-4">화면을 누르면 닫혀요</div>
