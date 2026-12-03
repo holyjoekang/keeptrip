@@ -27,4 +27,5 @@ export const getTaxiAddress = (stop: ItineraryStop | null) => {
 };
 
 export const photoUrl = (src: string) =>
-  ((window as unknown as { __KT_IMG__?: Record<string, string> }).__KT_IMG__?.[src]) || `${import.meta.env.BASE_URL}${src}`;
+  ((window as unknown as { __KT_IMG__?: Record<string, string> }).__KT_IMG__?.[src]) ||
+  (/^https?:\/\//.test(src) ? src : `${import.meta.env.BASE_URL}${src}`);
