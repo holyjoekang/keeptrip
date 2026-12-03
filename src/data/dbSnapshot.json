@@ -92,7 +92,7 @@
    "duration_text": "6박 8일",
    "party_text": "부부 2인 · KL 거주 친구 부부와 함께",
    "destination_type": "MY",
-   "hero_image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1600&q=80",
+   "hero_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Petronas_twin_towers_at_night.jpg/1280px-Petronas_twin_towers_at_night.jpg",
    "default_budget_krw": 1500000,
    "key_rules": [
     {
@@ -161,7 +161,7 @@
    ],
    "source_url": "https://holyjoekang.github.io/my-travel-map/itinerary/t-2026-10-06.html",
    "sort_order": 1,
-   "updated_at": "2026-12-03T00:07:56.181026+00:00"
+   "updated_at": "2026-12-03T00:46:39.215505+00:00"
   },
   {
    "id": "trip-wyd-seoul-2027",
