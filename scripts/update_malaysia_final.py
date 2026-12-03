@@ -6,7 +6,7 @@
 import json
 
 TRIP = "trip-malaysia-2026"
-KL_HOTEL = ("Quill Residence KLCC Suites City Home", "Jalan Pinang, Kuala Lumpur City Centre, 50450 Kuala Lumpur")
+KL_HOTEL = ("Quill Residence KLCC Suites City Home", "Quill Residence KLCC Suites City Home, 1018 Jalan Sultan Ismail, 50250 Kuala Lumpur")
 PG_HOTEL = ("Macalisterz George Town", "Jalan Macalister, George Town, 10400 Pulau Pinang")
 MK_HOTEL = ("Hyatt House Kuala Lumpur, Mont Kiara", "1 Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur")
 KLIA = ("Lapangan Terbang Antarabangsa Kuala Lumpur (KLIA)", "KLIA, 64000 Sepang, Selangor")
