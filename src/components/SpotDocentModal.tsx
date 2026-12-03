@@ -1,7 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { driverPhrase, copyLabel } from '../utils/localLang';
 import { ArrowLeft, Camera, Mic, Car, Copy, Check, ThumbsUp, AlertTriangle, ExternalLink } from 'lucide-react';
 import { ItineraryStop } from '../types/travel';
+import { loadSupplementalPhotos } from '../utils/supplementalGuide';
 import { getSpotGuide, getTaxiAddress, photoUrl } from '../utils/spotGuide';
 
 interface SpotDocentModalProps {
@@ -16,13 +17,27 @@ export const SpotDocentModal: React.FC<SpotDocentModalProps> = ({ isOpen, onClos
   const [bigTaxi, setBigTaxi] = useState(false);
   const [photoIdx, setPhotoIdx] = useState(0);
 
+  const [extraPhotos, setExtraPhotos] = useState<NonNullable<ReturnType<typeof getSpotGuide>>['photos']>([]);
+  const [photoLoading, setPhotoLoading] = useState(false);
+  const [failedPhotos, setFailedPhotos] = useState<string[]>([]);
+  useEffect(() => {
+    let active = true;
+    setExtraPhotos([]); setFailedPhotos([]); setPhotoIdx(0); setPhotoLoading(false);
+    if (isOpen && spot && !spot.guideId) {
+      setPhotoLoading(true);
+      loadSupplementalPhotos(spot).then(p => { if (active) setExtraPhotos(p); })
+        .finally(() => { if (active) setPhotoLoading(false); });
+    }
+    return () => { active = false; };
+  }, [isOpen, spot]);
+
   if (!isOpen || !spot) return null;
 
   const doc = spot.docent;
   const guide = getSpotGuide(spot);
   const taxi = getTaxiAddress(spot);
   const cleanTitle = spot.title.replace(/\(.*?\)/g, ' ').replace(/\s+/g, ' ').trim();
-  const photos = guide?.photos || [];
+  const photos = (guide?.photos?.length ? guide.photos : extraPhotos).filter(p => !failedPhotos.includes(p.src));
   const keyPoints = doc?.mustSeePoints || [];
   const tips = [
     spot.smartTip && { label: '현장 팁', text: spot.smartTip },
@@ -70,8 +85,9 @@ export const SpotDocentModal: React.FC<SpotDocentModalProps> = ({ isOpen, onClos
                   <img
                     key={p.src}
                     src={photoUrl(p.src)}
-                    alt={`${guide?.name || cleanTitle} 사진 ${i + 1}`}
+                    alt={`${guide?.name || cleanTitle} 참고 사진 ${i + 1}`}
                     loading={i === 0 ? 'eager' : 'lazy'}
+                    onError={() => setFailedPhotos(prev => [...prev, p.src])}
                     className="w-full shrink-0 snap-center aspect-[4/3] object-cover"
                   />
                 ))}
@@ -85,6 +101,11 @@ export const SpotDocentModal: React.FC<SpotDocentModalProps> = ({ isOpen, onClos
             </div>
           )}
 
+          {!spot.guideId && photos.length === 0 && (
+            <div className="px-5 py-4 bg-slate-50 border-b border-slate-100 text-xs text-slate-500">
+              {photoLoading ? '공개 라이선스 사진 확인 중…' : '확인된 공개 사진이 없습니다. 일정 설명과 관련 자료를 참고하세요.'}
+            </div>
+          )}
           <div className="p-5 sm:p-6 space-y-5">
             <div>
               <h1 className="text-2xl sm:text-3xl font-black text-[#111827] tracking-tight">{guide?.name || cleanTitle}</h1>
@@ -110,7 +131,7 @@ export const SpotDocentModal: React.FC<SpotDocentModalProps> = ({ isOpen, onClos
             {guide && guide.good.length > 0 && (
               <section>
                 <h2 className="flex items-center gap-1.5 text-sm font-extrabold text-[#111827] mb-2">
-                  <ThumbsUp className="w-4 h-4 text-[#27AE60]" /> 리뷰에서 자주 나온 이야기
+                  <ThumbsUp className="w-4 h-4 text-[#27AE60]" /> {spot.guideId ? '리뷰에서 자주 나온 이야기' : '관람 · 이용 포인트'}
                 </h2>
                 <ul className="space-y-2">
                   {guide.good.map((t, i) => (
