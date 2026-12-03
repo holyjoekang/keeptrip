@@ -87,10 +87,10 @@
   {
    "id": "trip-malaysia-2026",
    "title": "말레이시아 쿠알라룸푸르 & 페낭 힐링",
-   "subtitle": "KL 3박 · 페낭 3박 · KL 1박 (부부 2인 7박 8일)",
+   "subtitle": "KL 3박 · 페낭 2박 · 몽키아라 1박 (부부 2인 · 6박 8일)",
    "date_range": "2026.10.06 (화) – 10.13 (화)",
-   "duration_text": "7박 8일",
-   "party_text": "부부 2인 여정",
+   "duration_text": "6박 8일",
+   "party_text": "부부 2인 · KL 거주 친구 부부와 함께",
    "destination_type": "MY",
    "hero_image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1600&q=80",
    "default_budget_krw": 1500000,
@@ -118,7 +118,7 @@
    ],
    "best_moments": {
     "bestFood": {
-     "desc": "차이나타운 두리치에서 먹은 진한 무상킹 생두리안 빙수와, 몽키아라에서 맛본 깊은 국물의 한약 바쿠테",
+     "desc": "차이나타운 Durich의 진한 두리안 빙수(남편)와, 페낭 Teh-Hiang에서 먹은 기본·양념 바쿠테(아내)",
      "title": "두리안 빙수 & 바쿠테 (나는 두리안 빙수, 아내는 바쿠테)"
     },
     "bestPlace": {
@@ -161,7 +161,7 @@
    ],
    "source_url": "https://holyjoekang.github.io/my-travel-map/itinerary/t-2026-10-06.html",
    "sort_order": 1,
-   "updated_at": "2026-11-17T20:56:30.768431+00:00"
+   "updated_at": "2026-12-03T00:07:56.181026+00:00"
   },
   {
    "id": "trip-wyd-seoul-2027",
@@ -2899,11 +2899,11 @@
    "date": "10월 6일",
    "day_of_week": "화",
    "city": "쿠알라룸푸르",
-   "theme": "KL 도착 · 몽키아라 체크인과 첫 만남",
+   "theme": "KL 도착 · KLCC 체크인과 친구 부부 첫 만남",
    "day_highlights": [
-    "인천 출발 → KLIA 착륙",
-    "하얏트 하우스 몽키아라 체크인",
-    "선웨이 163 몰 마담콴스 저녁"
+    "인천 08:15 출발 → KUL 14:45 도착",
+    "Quill Residence KLCC Suites City Home 체크인",
+    "몽키아라 친구 집 저녁"
    ],
    "day_reflection": null
   },
@@ -2913,11 +2913,11 @@
    "date": "10월 7일",
    "day_of_week": "수",
    "city": "쿠알라룸푸르",
-   "theme": "메르데카에서 부킷빈탕까지 도심 산책",
+   "theme": "메르데카에서 잘란 알로까지 도심 도보 여행",
    "day_highlights": [
-    "메르데카 118 초고층 빌딩 뷰",
-    "차이나타운 콰이차이홍 골목 벽화",
-    "두리치(Durich) 생두리안 빙수"
+    "메르데카 광장 · 센트럴 마켓 · 관디 템플",
+    "Durich 두리안 빙수 · 메르데카 118",
+    "부킷빈탕 야경과 잘란 알로 야시장"
    ],
    "day_reflection": null
   },
@@ -2927,11 +2927,11 @@
    "date": "10월 8일",
    "day_of_week": "목",
    "city": "쿠알라룸푸르",
-   "theme": "바투 동굴의 웅장함과 페트로나스 트윈타워 야경",
+   "theme": "바투 동굴과 이슬람 예술 · 트윈타워 야경",
    "day_highlights": [
-    "바투 동굴 272개 무지개 계단",
+    "힌두 성지 바투 동굴",
     "국립 모스크 & 이슬람 예술 박물관",
-    "KLCC 분수쇼 & 트윈타워 야경"
+    "페트로나스 트윈타워 야경"
    ],
    "day_reflection": null
   },
@@ -2941,11 +2941,11 @@
    "date": "10월 9일",
    "day_of_week": "금",
    "city": "KL → 페낭 (Penang)",
-   "theme": "수방 공항에서 페낭으로 · 조지타운의 유산",
+   "theme": "Firefly로 페낭 · 조지타운 해안과 먹방",
    "day_highlights": [
-    "OD1165 비행기 타고 페낭 도착",
-    "이스턴 앤 오리엔탈 호텔 & 츄 제티",
-    "뇨냐(Nyonya) 전통 요리 저녁"
+    "FY1436 소형기로 SZB → 페낭",
+    "36층 스카이풀 · 해안 산책 · 츄 제티",
+    "Ming Baba 뇨냐 요리 (여행 최고의 식사)"
    ],
    "day_reflection": null
   },
@@ -2955,11 +2955,11 @@
    "date": "10월 10일",
    "day_of_week": "토",
    "city": "페낭 (Penang)",
-   "theme": "극락사(Kek Lok Si)의 압도적 전경과 야시장",
+   "theme": "비 오는 날의 극락사 · 리틀 인디아 · 드론 쇼",
    "day_highlights": [
-    "동남아 최대 불교 사찰 극락사",
-    "리틀 인디아 향신료 거리",
-    "광장 드론 쇼 & 거니 드라이브 야시장"
+    "Fu Er Dai 딤섬",
+    "폭우로 페낭 힐 대신 극락사",
+    "퍼블릭 뱅크 60주년 드론 쇼와 불꽃놀이"
    ],
    "day_reflection": null
   },
@@ -2968,12 +2968,12 @@
    "day_number": 6,
    "date": "10월 11일",
    "day_of_week": "일",
-   "city": "페낭 → KL",
-   "theme": "아순거 복건면의 맛과 KL로의 귀환",
+   "city": "페낭 → KL (몽키아라)",
+   "theme": "페낭 마지막 아침 · 몽키아라로",
    "day_highlights": [
-    "아순거 복건면(Ah Soon Kor Hokkien Mee)",
-    "페낭 공항 → KL 복귀",
-    "몽키아라 청학골 친구 부부 만찬"
+    "아순거 복건면 (페낭 마지막 끼니)",
+    "OD1165 PEN → SZB · 기내에서 페낭대교",
+    "Madam Kwan's 말레이 요리"
    ],
    "day_reflection": null
   },
@@ -2983,12 +2983,11 @@
    "date": "10월 12일",
    "day_of_week": "월",
    "city": "쿠알라룸푸르",
-   "theme": "차이나타운의 마지막 산책과 공항으로",
+   "theme": "KL 마지막 날 · 차이나타운 다시 걷기",
    "day_highlights": [
-    "차이나타운 줄리아 볼치코바 벽화",
-    "벽화루(Pik Wah) 점심",
-    "Huat n Co 난양 아이스커피",
-    "KUL 23:30 출발"
+    "콰이차이홍 「The Goldsmith」 벽화",
+    "벽화루 점심 · Huat n Co. 난양 커피",
+    "청학골 친구 부부 만찬 · KUL 23:30 출발"
    ],
    "day_reflection": null
   },
@@ -2998,10 +2997,10 @@
    "date": "10월 13일",
    "day_of_week": "화",
    "city": "서울",
-   "theme": "서울 도착 · 평온한 일상으로의 복귀",
+   "theme": "서울 도착 · 일상으로",
    "day_highlights": [
-    "인천 공항 07:00 도착",
-    "공항버스로 귀가",
+    "인천 07:00 도착",
+    "공항버스로 약 2시간 귀가",
     "반려견 토리와 한강·성내천 산책"
    ],
    "day_reflection": null
@@ -10768,14 +10767,32 @@
    "guide_id": null
   },
   {
-   "id": 31,
+   "id": 516,
    "trip_id": "trip-malaysia-2026",
    "day_number": 1,
    "position": 0,
    "stop_key": null,
-   "time": "16:00",
-   "title": "쿠알라룸푸르 공항(KLIA) 착륙",
+   "time": "08:15",
+   "title": "인천 출발 (ICN → KUL)",
    "description": null,
+   "category": "flight",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "my-icn"
+  },
+  {
+   "id": 517,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 1,
+   "position": 1,
+   "stop_key": null,
+   "time": "14:45",
+   "title": "쿠알라룸푸르 공항(KUL) 도착",
+   "description": "입국심사와 수하물 찾기",
    "category": "transit",
    "fee_tip": null,
    "smart_tip": null,
@@ -10783,71 +10800,71 @@
    "is_recommended": null,
    "local_name": "Lapangan Terbang Antarabangsa Kuala Lumpur (KLIA)",
    "address": "KLIA, 64000 Sepang, Selangor",
-   "guide_id": null
+   "guide_id": "my-klia"
   },
   {
-   "id": 32,
-   "trip_id": "trip-malaysia-2026",
-   "day_number": 1,
-   "position": 1,
-   "stop_key": null,
-   "time": "17:30",
-   "title": "그랩으로 몽키아라 숙소 이동",
-   "description": null,
-   "category": "transit",
-   "fee_tip": "그랩 지갑 결제 시 3% 절약",
-   "smart_tip": null,
-   "docent": null,
-   "is_recommended": null,
-   "local_name": "Mont Kiara (Grab)",
-   "address": "Mont Kiara, 50480 Kuala Lumpur",
-   "guide_id": null
-  },
-  {
-   "id": 33,
+   "id": 518,
    "trip_id": "trip-malaysia-2026",
    "day_number": 1,
    "position": 2,
    "stop_key": null,
-   "time": "19:00",
-   "title": "하얏트 하우스 몽키아라 체크인",
-   "description": null,
+   "time": "16:30",
+   "title": "Quill Residence KLCC Suites City Home 체크인",
+   "description": "트윈타워 근처 인피니티 풀 호텔 (3박)",
    "category": "hotel",
    "fee_tip": null,
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
-   "local_name": "Hyatt House Kuala Lumpur, Mont Kiara",
-   "address": "1 Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur",
-   "guide_id": null
+   "local_name": "Quill Residence KLCC Suites City Home",
+   "address": "Quill Residence KLCC Suites City Home, 1018 Jalan Sultan Ismail, 50250 Kuala Lumpur",
+   "guide_id": "my-quill"
   },
   {
-   "id": 34,
+   "id": 519,
    "trip_id": "trip-malaysia-2026",
    "day_number": 1,
    "position": 3,
    "stop_key": null,
-   "time": "20:00",
-   "title": "Madam Kwan's 저녁 식사",
-   "description": null,
+   "time": "19:00",
+   "title": "몽키아라 친구 집에서 저녁",
+   "description": "1년째 KL에 교환교수로 머무는 친구 부부와 저녁. 몽키아라는 한국인이 많이 사는 동네",
    "category": "food",
-   "fee_tip": null,
+   "fee_tip": "그랩 지갑 결제 시 3% 절약",
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
-   "local_name": "Madam Kwan's",
-   "address": "Kuala Lumpur",
-   "guide_id": null
+   "local_name": "Mont Kiara",
+   "address": "Mont Kiara, 50480 Kuala Lumpur",
+   "guide_id": "my-montkiara"
   },
   {
-   "id": 35,
+   "id": 520,
    "trip_id": "trip-malaysia-2026",
    "day_number": 2,
    "position": 0,
    "stop_key": null,
-   "time": "10:00",
-   "title": "메르데카 광장 산책",
-   "description": null,
+   "time": "07:00",
+   "title": "호텔 수영장",
+   "description": "25m 풀 왕복 5회로 하루 시작",
+   "category": "hotel",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Quill Residence KLCC Suites City Home",
+   "address": "Quill Residence KLCC Suites City Home, 1018 Jalan Sultan Ismail, 50250 Kuala Lumpur",
+   "guide_id": "my-quill"
+  },
+  {
+   "id": 521,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 2,
+   "position": 1,
+   "stop_key": null,
+   "time": "09:00",
+   "title": "메르데카 광장 · 술탄 압둘 사마드 빌딩",
+   "description": "1957년 독립을 선포한 광장",
    "category": "sightseeing",
    "fee_tip": null,
    "smart_tip": null,
@@ -10855,35 +10872,71 @@
    "is_recommended": null,
    "local_name": "Dataran Merdeka",
    "address": "Jalan Raja, 50050 Kuala Lumpur",
-   "guide_id": null
+   "guide_id": "my-merdeka"
   },
   {
-   "id": 36,
+   "id": 522,
    "trip_id": "trip-malaysia-2026",
    "day_number": 2,
-   "position": 1,
+   "position": 2,
    "stop_key": null,
-   "time": "13:00",
-   "title": "차이나타운 콰이차이홍 & 벽화 투어",
-   "description": null,
+   "time": "10:00",
+   "title": "센트럴 마켓",
+   "description": "아내가 말레이 무늬 가방을 25링깃에 구매",
    "category": "sightseeing",
    "fee_tip": null,
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
-   "local_name": "Kwai Chai Hong 鬼仔巷",
-   "address": "Lorong Panggung, Chinatown, 50000 Kuala Lumpur",
-   "guide_id": null
+   "local_name": "Pasar Seni (Central Market)",
+   "address": "Jalan Hang Kasturi, 50050 Kuala Lumpur",
+   "guide_id": "my-central"
   },
   {
-   "id": 37,
+   "id": 523,
    "trip_id": "trip-malaysia-2026",
    "day_number": 2,
-   "position": 2,
+   "position": 3,
+   "stop_key": null,
+   "time": "11:00",
+   "title": "차이나타운 · 관디 템플",
+   "description": "1888년에 세운 관우 사당",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Kuil Guan Di 关帝庙",
+   "address": "Jalan Tun H S Lee, 50000 Kuala Lumpur",
+   "guide_id": "my-guandi"
+  },
+  {
+   "id": 524,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 2,
+   "position": 4,
+   "stop_key": null,
+   "time": "12:00",
+   "title": "차이나타운 점심 (면과 닭죽)",
+   "description": "Kaw Kaw Malaya(4.3) · Tamu Kopitiam(4.5)",
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Chinatown Kuala Lumpur (Petaling Street)",
+   "address": "Jalan Petaling, 50000 Kuala Lumpur",
+   "guide_id": "my-chinatown"
+  },
+  {
+   "id": 525,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 2,
+   "position": 5,
    "stop_key": "stop-my-1",
-   "time": "15:00",
-   "title": "Durich (榴瑞) 생두리안 빙수",
-   "description": null,
+   "time": "13:30",
+   "title": "Durich (榴瑞) 두리안 빙수",
+   "description": "구글 4.3 · 남편이 꼽은 여행 최고의 음식",
    "category": "food",
    "fee_tip": null,
    "smart_tip": null,
@@ -10899,20 +10952,110 @@
    },
    "is_recommended": true,
    "local_name": "Durich 榴瑞",
-   "address": "Kuala Lumpur",
-   "guide_id": null
+   "address": "Chinatown, 50000 Kuala Lumpur",
+   "guide_id": "my-durian"
   },
   {
-   "id": 38,
+   "id": 526,
    "trip_id": "trip-malaysia-2026",
-   "day_number": 3,
-   "position": 0,
-   "stop_key": "stop-my-2",
-   "time": "08:30",
-   "title": "바투 동굴(Batu Caves) 아침 방문",
+   "day_number": 2,
+   "position": 6,
+   "stop_key": null,
+   "time": "14:30",
+   "title": "메르데카 118 로비 관람",
    "description": null,
    "category": "sightseeing",
    "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Merdeka 118",
+   "address": "Jalan Hang Jebat, 50150 Kuala Lumpur",
+   "guide_id": "my-m118"
+  },
+  {
+   "id": 527,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 2,
+   "position": 7,
+   "stop_key": null,
+   "time": "15:30",
+   "title": "숙소에서 휴식",
+   "description": "더운 한낮엔 쉬어 가기",
+   "category": "hotel",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Quill Residence KLCC Suites City Home",
+   "address": "Quill Residence KLCC Suites City Home, 1018 Jalan Sultan Ismail, 50250 Kuala Lumpur",
+   "guide_id": "my-quill"
+  },
+  {
+   "id": 528,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 2,
+   "position": 8,
+   "stop_key": null,
+   "time": "18:30",
+   "title": "모노레일로 부킷빈탕 · 파빌리온 · 트윈타워 야경 산책",
+   "description": null,
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Bukit Bintang · Pavilion Kuala Lumpur",
+   "address": "Jalan Bukit Bintang, 55100 Kuala Lumpur",
+   "guide_id": "my-bintang"
+  },
+  {
+   "id": 529,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 2,
+   "position": 9,
+   "stop_key": null,
+   "time": "20:00",
+   "title": "잘란 알로 야시장",
+   "description": "잘란 알로 푸드 스트리트(4.4) · Meng Kee Grill Fish(3.9)",
+   "category": "food",
+   "fee_tip": "야시장은 현금 준비",
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Jalan Alor",
+   "address": "Jalan Alor, Bukit Bintang, 50200 Kuala Lumpur",
+   "guide_id": "my-alor"
+  },
+  {
+   "id": 530,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 3,
+   "position": 0,
+   "stop_key": null,
+   "time": "07:00",
+   "title": "호텔 수영장",
+   "description": "왕복 6회로 늘림",
+   "category": "hotel",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Quill Residence KLCC Suites City Home",
+   "address": "Quill Residence KLCC Suites City Home, 1018 Jalan Sultan Ismail, 50250 Kuala Lumpur",
+   "guide_id": "my-quill"
+  },
+  {
+   "id": 531,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 3,
+   "position": 1,
+   "stop_key": "stop-my-2",
+   "time": "09:00",
+   "title": "바투 동굴 (Batu Caves)",
+   "description": "1891년 시작된 힌두교 성지. 일반 택시 요금이 맞지 않아 중간에 내려 그랩으로 이동",
+   "category": "sightseeing",
+   "fee_tip": "택시보다 그랩",
    "smart_tip": null,
    "docent": {
     "summary": "4억 년 된 거대한 석회암 동굴이자 말레이시아 힌두교 최대의 성지",
@@ -10929,17 +11072,53 @@
    "is_recommended": true,
    "local_name": "Batu Caves",
    "address": "Gombak, 68100 Batu Caves, Selangor",
-   "guide_id": null
+   "guide_id": "my-batu"
   },
   {
-   "id": 39,
+   "id": 532,
    "trip_id": "trip-malaysia-2026",
    "day_number": 3,
-   "position": 1,
+   "position": 2,
+   "stop_key": null,
+   "time": "11:00",
+   "title": "Geetha's Souvenirs & Cafe",
+   "description": "동굴 앞 카페 2층에서 커피와 간식 (화장실 1링깃)",
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Geetha's Souvenirs & Cafe",
+   "address": "Batu Caves, 68100 Selangor",
+   "guide_id": "my-geetha"
+  },
+  {
+   "id": 533,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 3,
+   "position": 3,
+   "stop_key": null,
+   "time": "13:00",
+   "title": "지하철 1호선으로 시내 복귀",
+   "description": "차량이 깨끗해 그랩보다 낫다",
+   "category": "transit",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "KTM Komuter Batu Caves",
+   "address": "Batu Caves, 68100 Selangor",
+   "guide_id": "my-komuter"
+  },
+  {
+   "id": 534,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 3,
+   "position": 4,
    "stop_key": null,
    "time": "14:00",
-   "title": "이슬람 예술 박물관 & 국립 모스크",
-   "description": null,
+   "title": "국립 모스크 & 이슬람 예술 박물관",
+   "description": "박물관 입장료 20링깃",
    "category": "sightseeing",
    "fee_tip": null,
    "smart_tip": null,
@@ -10947,17 +11126,53 @@
    "is_recommended": null,
    "local_name": "Muzium Kesenian Islam · Masjid Negara",
    "address": "Jalan Lembah Perdana, 50480 Kuala Lumpur",
-   "guide_id": null
+   "guide_id": "my-iamm"
   },
   {
-   "id": 40,
+   "id": 535,
    "trip_id": "trip-malaysia-2026",
    "day_number": 3,
-   "position": 2,
+   "position": 5,
+   "stop_key": null,
+   "time": "15:30",
+   "title": "MOZA 레스토랑",
+   "description": "박물관 안 중동 요리",
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "MOZA Restaurant (IAMM)",
+   "address": "Jalan Lembah Perdana, 50480 Kuala Lumpur",
+   "guide_id": "my-moza"
+  },
+  {
+   "id": 536,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 3,
+   "position": 6,
+   "stop_key": null,
+   "time": "16:30",
+   "title": "국립 식물원 산책",
+   "description": "천둥이 쳐서 일찍 그랩으로 숙소 복귀",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Taman Botani Perdana",
+   "address": "Jalan Kebun Bunga, 50480 Kuala Lumpur",
+   "guide_id": "my-botani"
+  },
+  {
+   "id": 537,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 3,
+   "position": 7,
    "stop_key": null,
    "time": "19:30",
-   "title": "페트로나스 트윈 타워 야경",
-   "description": null,
+   "title": "페트로나스 트윈타워 야경",
+   "description": "도보 경로가 불편하니 그랩 추천",
    "category": "sightseeing",
    "fee_tip": null,
    "smart_tip": null,
@@ -10965,53 +11180,179 @@
    "is_recommended": true,
    "local_name": "Menara Berkembar Petronas (KLCC)",
    "address": "Kuala Lumpur City Centre, 50088 Kuala Lumpur",
-   "guide_id": null
+   "guide_id": "my-petronas"
   },
   {
-   "id": 41,
+   "id": 538,
    "trip_id": "trip-malaysia-2026",
    "day_number": 4,
    "position": 0,
    "stop_key": null,
-   "time": "10:00",
-   "title": "SZB 수방 공항 이동 및 체크인",
-   "description": null,
+   "time": "07:00",
+   "title": "호텔 수영장",
+   "description": "왕복 10회 달성",
+   "category": "hotel",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Quill Residence KLCC Suites City Home",
+   "address": "Quill Residence KLCC Suites City Home, 1018 Jalan Sultan Ismail, 50250 Kuala Lumpur",
+   "guide_id": "my-quill"
+  },
+  {
+   "id": 539,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 4,
+   "position": 1,
+   "stop_key": null,
+   "time": "07:41",
+   "title": "예약 그랩으로 수방(SZB) 공항 이동",
+   "description": "33분, 약 10링깃. 기사 배정은 출발 40~50분 전",
    "category": "transit",
+   "fee_tip": "그랩 예약은 전날 미리",
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Lapangan Terbang Sultan Abdul Aziz Shah (Subang)",
+   "address": "47200 Subang, Selangor",
+   "guide_id": "my-szb"
+  },
+  {
+   "id": 540,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 4,
+   "position": 2,
+   "stop_key": null,
+   "time": "09:55",
+   "title": "Firefly FY1436 (SZB → PEN)",
+   "description": "활주로까지 걸어가 타는 소형 비행기",
+   "category": "flight",
    "fee_tip": null,
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
    "local_name": "Lapangan Terbang Sultan Abdul Aziz Shah (Subang)",
    "address": "47200 Subang, Selangor",
-   "guide_id": null
+   "guide_id": "my-szb"
   },
   {
-   "id": 42,
+   "id": 541,
    "trip_id": "trip-malaysia-2026",
    "day_number": 4,
-   "position": 1,
+   "position": 3,
    "stop_key": null,
-   "time": "12:30",
-   "title": "페낭 도착 및 조지타운 호텔 체크인",
-   "description": null,
+   "time": "10:50",
+   "title": "페낭 도착 · 그랩 약 40분",
+   "description": "기사가 구황대제 축제 소식을 알려 줌",
+   "category": "transit",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Lapangan Terbang Antarabangsa Pulau Pinang",
+   "address": "11900 Bayan Lepas, Pulau Pinang",
+   "guide_id": "my-pen"
+  },
+  {
+   "id": 542,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 4,
+   "position": 4,
+   "stop_key": null,
+   "time": "12:00",
+   "title": "Teh-Hiang Wen Hua 바쿠테",
+   "description": "기본 바쿠테와 양념 바쿠테. 아내가 꼽은 여행 최고의 음식",
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": true,
+   "local_name": "Teh-Hiang Wen Hua Bak Kut Teh",
+   "address": "George Town, Pulau Pinang",
+   "guide_id": "my-tehhiang"
+  },
+  {
+   "id": 543,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 4,
+   "position": 5,
+   "stop_key": null,
+   "time": "13:30",
+   "title": "이스턴 앤드 오리엔탈 호텔",
+   "description": "애프터눈 티는 단 메뉴뿐이라 예약 취소",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Eastern & Oriental Hotel",
+   "address": "10 Lebuh Farquhar, George Town, 10200 Pulau Pinang",
+   "guide_id": "my-eando"
+  },
+  {
+   "id": 544,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 4,
+   "position": 6,
+   "stop_key": null,
+   "time": "15:00",
+   "title": "Macalisterz George Town 체크인 · 36층 스카이풀",
+   "description": "먼저 와 있던 친구 부부와 수영 (2박)",
    "category": "hotel",
    "fee_tip": null,
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
-   "local_name": "Hotel George Town",
-   "address": "George Town, 10200 Pulau Pinang",
-   "guide_id": null
+   "local_name": "Macalisterz George Town",
+   "address": "Jalan Macalister, George Town, 10400 Pulau Pinang",
+   "guide_id": "my-macalisterz"
   },
   {
-   "id": 43,
+   "id": 545,
    "trip_id": "trip-malaysia-2026",
    "day_number": 4,
-   "position": 2,
+   "position": 7,
    "stop_key": null,
-   "time": "15:00",
-   "title": "츄 제티(Chew Jetty) 목조 수상 가옥",
-   "description": null,
+   "time": "18:00",
+   "title": "시청 광장 · 콘월리스 요새 · 빅토리아 여왕 시계탑",
+   "description": "해안 산책",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Padang Kota Lama · Kota Cornwallis",
+   "address": "Lebuh Light, George Town, 10200 Pulau Pinang",
+   "guide_id": "my-esplanade"
+  },
+  {
+   "id": 546,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 4,
+   "position": 8,
+   "stop_key": null,
+   "time": "19:00",
+   "title": "Amy Seafood Omelette",
+   "description": "굴·새우 오믈렛 (큰 것 26링깃)",
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Amy Seafood Omelette",
+   "address": "George Town, Pulau Pinang",
+   "guide_id": "my-omelette"
+  },
+  {
+   "id": 547,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 4,
+   "position": 9,
+   "stop_key": null,
+   "time": "19:45",
+   "title": "츄 제티 (Chew Jetty)",
+   "description": "수상가옥 골목 기념품 쇼핑 · ‘자전거 탄 남매’ 벽화",
    "category": "sightseeing",
    "fee_tip": null,
    "smart_tip": null,
@@ -11019,35 +11360,161 @@
    "is_recommended": null,
    "local_name": "Chew Jetty 姓周桥",
    "address": "Pengkalan Weld, George Town, 10300 Pulau Pinang",
-   "guide_id": null
+   "guide_id": "my-chew"
   },
   {
-   "id": 44,
+   "id": 548,
    "trip_id": "trip-malaysia-2026",
    "day_number": 4,
-   "position": 3,
+   "position": 10,
    "stop_key": null,
-   "time": "18:30",
-   "title": "뇨냐 전통 가정식 만찬",
-   "description": null,
+   "time": "20:30",
+   "title": "Ming Baba Nyonya 뇨냐 요리",
+   "description": "넷이 뇨냐 요리 네 가지를 나눠 먹음 · 여행 최고의 식사",
    "category": "food",
    "fee_tip": null,
    "smart_tip": null,
    "docent": null,
    "is_recommended": true,
-   "local_name": "Masakan Nyonya",
+   "local_name": "Ming Baba Nyonya Cuisine",
    "address": "George Town, Pulau Pinang",
-   "guide_id": null
+   "guide_id": "my-mingbaba"
   },
   {
-   "id": 45,
+   "id": 549,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 4,
+   "position": 11,
+   "stop_key": null,
+   "time": "22:00",
+   "title": "Cheevit Cheeva 딸기 빙수",
+   "description": "넷이 하나 나눠 먹기",
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Cheevit Cheeva",
+   "address": "George Town, Pulau Pinang",
+   "guide_id": "my-cheevit"
+  },
+  {
+   "id": 550,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 4,
+   "position": 12,
+   "stop_key": null,
+   "time": "23:00",
+   "title": "호텔 복귀",
+   "description": "시청 광장 드론 쇼 리허설은 차가 막혀 못 봄",
+   "category": "hotel",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Macalisterz George Town",
+   "address": "Jalan Macalister, George Town, 10400 Pulau Pinang",
+   "guide_id": "my-macalisterz"
+  },
+  {
+   "id": 551,
    "trip_id": "trip-malaysia-2026",
    "day_number": 5,
    "position": 0,
-   "stop_key": "stop-my-3",
-   "time": "09:30",
-   "title": "극락사(Kek Lok Si) 방문",
+   "stop_key": null,
+   "time": "06:55",
+   "title": "스카이풀 수영",
+   "description": "10턴 · 일출 07:05는 구름에 가림",
+   "category": "hotel",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Macalisterz George Town",
+   "address": "Jalan Macalister, George Town, 10400 Pulau Pinang",
+   "guide_id": "my-macalisterz"
+  },
+  {
+   "id": 552,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 5,
+   "position": 1,
+   "stop_key": null,
+   "time": "09:20",
+   "title": "Fu Er Dai 딤섬",
+   "description": "구글 4.5 · 넷이 열 접시 이상",
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": true,
+   "local_name": "Fu Er Dai Dim Sum",
+   "address": "George Town, Pulau Pinang",
+   "guide_id": "my-fuerdai"
+  },
+  {
+   "id": 553,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 5,
+   "position": 2,
+   "stop_key": null,
+   "time": "10:30",
+   "title": "탄중 붕아 플로팅 모스크",
+   "description": "잠시 관람",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Masjid Terapung Tanjung Bungah",
+   "address": "Tanjung Bungah, 11200 Pulau Pinang",
+   "guide_id": "my-floating"
+  },
+  {
+   "id": 554,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 5,
+   "position": 3,
+   "stop_key": null,
+   "time": "11:00",
+   "title": "샹그릴라 라사 사양 리조트",
+   "description": "정원과 건물 구경",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Shangri-La Rasa Sayang, Penang",
+   "address": "Batu Ferringhi, 11100 Pulau Pinang",
+   "guide_id": "my-rasasayang"
+  },
+  {
+   "id": 555,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 5,
+   "position": 4,
+   "stop_key": null,
+   "time": "12:40",
+   "title": "페낭 힐 입구 (폭우로 등반 포기)",
    "description": null,
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Bukit Bendera (Penang Hill)",
+   "address": "Air Itam, 11500 Pulau Pinang",
+   "guide_id": "my-hill"
+  },
+  {
+   "id": 556,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 5,
+   "position": 5,
+   "stop_key": "stop-my-3",
+   "time": "13:30",
+   "title": "극락사 (Kek Lok Si)",
+   "description": "차로 위쪽까지 이동(주차 3링깃) · 지인 자녀 대학 합격 기원 쪽지",
    "category": "sightseeing",
    "fee_tip": null,
    "smart_tip": null,
@@ -11066,53 +11533,143 @@
    "is_recommended": true,
    "local_name": "Kek Lok Si 极乐寺",
    "address": "Air Itam, 11500 Pulau Pinang",
-   "guide_id": null
+   "guide_id": "my-keklok"
   },
   {
-   "id": 46,
+   "id": 557,
    "trip_id": "trip-malaysia-2026",
    "day_number": 5,
-   "position": 1,
+   "position": 6,
    "stop_key": null,
-   "time": "14:00",
-   "title": "리틀 인디아 산책",
-   "description": null,
-   "category": "sightseeing",
+   "time": "14:30",
+   "title": "바쿠테 점심",
+   "description": "기본과 조림을 각각 두 그릇",
+   "category": "food",
    "fee_tip": null,
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
-   "local_name": "Little India Penang",
-   "address": "Lebuh Queen, George Town, 10200 Pulau Pinang",
-   "guide_id": null
+   "local_name": "Bak Kut Teh",
+   "address": "George Town, Pulau Pinang",
+   "guide_id": "my-bkt2"
   },
   {
-   "id": 47,
+   "id": 558,
    "trip_id": "trip-malaysia-2026",
    "day_number": 5,
-   "position": 2,
+   "position": 7,
    "stop_key": null,
-   "time": "19:00",
-   "title": "광장 드론 쇼 관람 및 야시장 먹거리",
-   "description": null,
+   "time": "15:30",
+   "title": "Four Beans 디저트",
+   "description": "구글 4.8 · 둘이 나눠 먹음",
    "category": "food",
-   "fee_tip": "야시장은 100% 현금만 사용 가능",
+   "fee_tip": null,
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
-   "local_name": "Pertunjukan dron · Pasar malam",
+   "local_name": "Four Beans",
    "address": "George Town, Pulau Pinang",
-   "guide_id": null
+   "guide_id": "my-fourbeans"
   },
   {
-   "id": 48,
+   "id": 559,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 5,
+   "position": 8,
+   "stop_key": null,
+   "time": "16:10",
+   "title": "호텔 복귀 · 오후 수영",
+   "description": null,
+   "category": "hotel",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Macalisterz George Town",
+   "address": "Jalan Macalister, George Town, 10400 Pulau Pinang",
+   "guide_id": "my-macalisterz"
+  },
+  {
+   "id": 560,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 5,
+   "position": 9,
+   "stop_key": null,
+   "time": "19:00",
+   "title": "Sri Ananda Bahwan, 리틀 인디아",
+   "description": "피자집 대기 1시간이라 포기 → 옆자리 인도 손님 추천 채식 요리와 난",
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Sri Ananda Bahwan, Little India",
+   "address": "Lebuh Penang, George Town, 10200 Pulau Pinang",
+   "guide_id": "my-india"
+  },
+  {
+   "id": 561,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 5,
+   "position": 10,
+   "stop_key": null,
+   "time": "20:30",
+   "title": "퍼블릭 뱅크 60주년 드론 쇼 · 불꽃놀이",
+   "description": "붐비지 않아 여유 있게 관람",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": true,
+   "local_name": "Padang Kota Lama",
+   "address": "Lebuh Light, George Town, 10200 Pulau Pinang",
+   "guide_id": "my-drone"
+  },
+  {
+   "id": 562,
    "trip_id": "trip-malaysia-2026",
    "day_number": 6,
    "position": 0,
+   "stop_key": null,
+   "time": "07:00",
+   "title": "스카이풀 수영 · 동네 산책",
+   "description": "공항 그랩은 50링깃으로 미리 예약",
+   "category": "hotel",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Macalisterz George Town",
+   "address": "Jalan Macalister, George Town, 10400 Pulau Pinang",
+   "guide_id": "my-macalisterz"
+  },
+  {
+   "id": 563,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 6,
+   "position": 1,
+   "stop_key": null,
+   "time": "07:40",
+   "title": "ZUS Coffee 라테",
+   "description": null,
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "ZUS Coffee, Macalister",
+   "address": "Jalan Macalister, George Town, 10400 Pulau Pinang",
+   "guide_id": "my-zus"
+  },
+  {
+   "id": 564,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 6,
+   "position": 2,
    "stop_key": "stop-my-4",
    "time": "08:00",
-   "title": "아순거 복건면(Ah Soon Kor Hokkien Mee)",
-   "description": null,
+   "title": "아순거 복건면 (Ah Soon Kor Hokkien Mee)",
+   "description": "새우 볶음면과 복건면",
    "category": "food",
    "fee_tip": null,
    "smart_tip": null,
@@ -11131,106 +11688,214 @@
    "is_recommended": true,
    "local_name": "Ah Soon Kor Hokkien Mee 亚顺哥福建面",
    "address": "George Town, Pulau Pinang",
-   "guide_id": null
+   "guide_id": "my-ahsoon"
   },
   {
-   "id": 49,
+   "id": 565,
    "trip_id": "trip-malaysia-2026",
    "day_number": 6,
-   "position": 1,
+   "position": 3,
+   "stop_key": null,
+   "time": "08:47",
+   "title": "그랩으로 페낭 공항",
+   "description": "25분 · 실제 23링깃 (예약가 50링깃보다 저렴). 기사에게 그랩 생활 이야기",
+   "category": "transit",
+   "fee_tip": "당일 호출이 예약보다 쌌음",
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Lapangan Terbang Antarabangsa Pulau Pinang",
+   "address": "11900 Bayan Lepas, Pulau Pinang",
+   "guide_id": "my-pen"
+  },
+  {
+   "id": 566,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 6,
+   "position": 4,
    "stop_key": null,
    "time": "10:26",
-   "title": "OD1165 PEN → SZB 비행기 이륙",
-   "description": null,
-   "category": "transit",
+   "title": "OD1165 (PEN → SZB) 이륙",
+   "description": "키오스크 고장으로 카운터 수속 · 기내에서 페낭대교",
+   "category": "flight",
    "fee_tip": null,
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
    "local_name": "Lapangan Terbang Antarabangsa Pulau Pinang",
    "address": "11900 Bayan Lepas, Pulau Pinang",
-   "guide_id": null
+   "guide_id": "my-pen"
   },
   {
-   "id": 50,
+   "id": 567,
    "trip_id": "trip-malaysia-2026",
    "day_number": 6,
-   "position": 2,
+   "position": 5,
    "stop_key": null,
-   "time": "18:30",
-   "title": "현지 거주 친구 부부와 저녁 모임",
-   "description": null,
+   "time": "11:00",
+   "title": "KL 도착 · Hyatt House Mont Kiara 체크인",
+   "description": "1박",
+   "category": "hotel",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Hyatt House Kuala Lumpur, Mont Kiara",
+   "address": "1 Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur",
+   "guide_id": "my-hyatt"
+  },
+  {
+   "id": 568,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 6,
+   "position": 6,
+   "stop_key": null,
+   "time": "13:00",
+   "title": "Madam Kwan's (Sunway 163 Mall)",
+   "description": "말레이 요리",
    "category": "food",
    "fee_tip": null,
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
-   "local_name": "Makan malam bersama kawan",
-   "address": "Kuala Lumpur",
-   "guide_id": null
+   "local_name": "Madam Kwan's, Sunway 163 Mall",
+   "address": "163 Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur",
+   "guide_id": "my-madamkwans"
   },
   {
-   "id": 51,
+   "id": 569,
    "trip_id": "trip-malaysia-2026",
    "day_number": 7,
    "position": 0,
    "stop_key": null,
-   "time": "11:00",
-   "title": "체크아웃 후 차이나타운 재방문",
-   "description": null,
+   "time": "06:00",
+   "title": "몽키아라 아침 산책",
+   "description": "조명이 좋은 산책로",
    "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Mont Kiara",
+   "address": "Mont Kiara, 50480 Kuala Lumpur",
+   "guide_id": "my-montkiara"
+  },
+  {
+   "id": 570,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 7,
+   "position": 1,
+   "stop_key": null,
+   "time": "11:00",
+   "title": "체크아웃 · 그랩으로 차이나타운",
+   "description": "흐려서 30도 이하, 걷기 좋은 날씨",
+   "category": "transit",
    "fee_tip": null,
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
    "local_name": "Chinatown Kuala Lumpur (Petaling Street)",
    "address": "Jalan Petaling, 50000 Kuala Lumpur",
-   "guide_id": null
+   "guide_id": "my-chinatown"
   },
   {
-   "id": 52,
+   "id": 571,
    "trip_id": "trip-malaysia-2026",
    "day_number": 7,
-   "position": 1,
+   "position": 2,
+   "stop_key": null,
+   "time": "12:00",
+   "title": "콰이차이홍 벽화 「The Goldsmith」",
+   "description": "줄리아 볼치코바 작품",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Kwai Chai Hong 鬼仔巷",
+   "address": "Lorong Panggung, Chinatown, 50000 Kuala Lumpur",
+   "guide_id": "my-kwaichai"
+  },
+  {
+   "id": 572,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 7,
+   "position": 3,
    "stop_key": null,
    "time": "13:40",
-   "title": "Pik Wah Bar & Cafe 벽화루",
-   "description": "구글 3.9였지만 싸고 만족스러웠던 로컬 중식",
+   "title": "Pik Wah Bar & Cafe 碧华楼",
+   "description": "구글 3.9이지만 저렴하고 만족스러움",
    "category": "food",
    "fee_tip": null,
    "smart_tip": null,
    "docent": null,
    "is_recommended": true,
-   "local_name": "Pik Wah Bar & Cafe 碧华",
+   "local_name": "Pik Wah Bar & Cafe 碧华楼",
    "address": "Chinatown, 50000 Kuala Lumpur",
-   "guide_id": null
+   "guide_id": "my-pikwah"
   },
   {
-   "id": 53,
+   "id": 573,
    "trip_id": "trip-malaysia-2026",
    "day_number": 7,
-   "position": 2,
+   "position": 4,
+   "stop_key": null,
+   "time": "14:20",
+   "title": "Huat n Co.",
+   "description": "강남 카페 분위기 · 난양 아이스 커피 5.9링깃, 코피오 4.5링깃",
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Huat n Co.",
+   "address": "Chinatown, 50000 Kuala Lumpur",
+   "guide_id": "my-huat"
+  },
+  {
+   "id": 574,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 7,
+   "position": 5,
    "stop_key": null,
    "time": "15:30",
-   "title": "Durich 두리안 빙수 앙코르",
-   "description": null,
+   "title": "Durich 두리안 빙수 재방문",
+   "description": "택시 타자마자 소나기",
    "category": "food",
    "fee_tip": null,
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
    "local_name": "Durich 榴瑞",
-   "address": "Kuala Lumpur",
-   "guide_id": null
+   "address": "Chinatown, 50000 Kuala Lumpur",
+   "guide_id": "my-durian"
   },
   {
-   "id": 54,
+   "id": 575,
    "trip_id": "trip-malaysia-2026",
    "day_number": 7,
-   "position": 3,
+   "position": 6,
    "stop_key": null,
-   "time": "20:00",
-   "title": "KLIA 공항 도착 및 출국 수속",
+   "time": "18:30",
+   "title": "163몰 청학골 · 친구 부부와 한식 숯불구이",
+   "description": "저녁 후 커피까지",
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Sunway 163 Mall",
+   "address": "163 Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur",
+   "guide_id": "my-163"
+  },
+  {
+   "id": 576,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 7,
+   "position": 7,
+   "stop_key": null,
+   "time": "22:52",
+   "title": "KUL Q8 게이트",
    "description": null,
    "category": "transit",
    "fee_tip": null,
@@ -11239,17 +11904,35 @@
    "is_recommended": null,
    "local_name": "Lapangan Terbang Antarabangsa Kuala Lumpur (KLIA)",
    "address": "KLIA, 64000 Sepang, Selangor",
-   "guide_id": null
+   "guide_id": "my-klia"
   },
   {
-   "id": 55,
+   "id": 577,
+   "trip_id": "trip-malaysia-2026",
+   "day_number": 7,
+   "position": 8,
+   "stop_key": null,
+   "time": "23:30",
+   "title": "KUL → ICN 출발",
+   "description": null,
+   "category": "flight",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "Lapangan Terbang Antarabangsa Kuala Lumpur (KLIA)",
+   "address": "KLIA, 64000 Sepang, Selangor",
+   "guide_id": "my-klia"
+  },
+  {
+   "id": 578,
    "trip_id": "trip-malaysia-2026",
    "day_number": 8,
    "position": 0,
    "stop_key": null,
    "time": "07:00",
-   "title": "인천 ICN 착륙",
-   "description": null,
+   "title": "인천 도착",
+   "description": "공항버스로 집까지 약 2시간",
    "category": "transit",
    "fee_tip": null,
    "smart_tip": null,
@@ -11257,16 +11940,16 @@
    "is_recommended": null,
    "local_name": null,
    "address": null,
-   "guide_id": null
+   "guide_id": "my-icn"
   },
   {
-   "id": 56,
+   "id": 579,
    "trip_id": "trip-malaysia-2026",
    "day_number": 8,
    "position": 1,
    "stop_key": null,
    "time": "18:00",
-   "title": "한강·성내천 산책",
+   "title": "토리와 한강·성내천 산책",
    "description": null,
    "category": "sightseeing",
    "fee_tip": null,
@@ -11275,7 +11958,7 @@
    "is_recommended": null,
    "local_name": null,
    "address": null,
-   "guide_id": null
+   "guide_id": "my-seoul"
   },
   {
    "id": 159,
@@ -15940,6 +16623,1782 @@
     }
    ],
    "photo_note": "쓰촨요리 참고 사진"
+  },
+  {
+   "id": "my-icn",
+   "name": "인천국제공항",
+   "local_name": "인천국제공항",
+   "address": "인천광역시 중구 공항로 272",
+   "summary": "출국·귀국 공항. 출발 2~3시간 전 도착을 권장하며, 탑승 터미널(T1·T2)은 항공권에서 먼저 확인합니다.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "10/6 08:15 출발 · 10/13 07:00 도착"
+    },
+    {
+     "label": "귀가",
+     "value": "공항버스로 약 2시간"
+    }
+   ],
+   "good": [
+    "공항철도·공항버스 모두 연결"
+   ],
+   "caution": [
+    "보조배터리는 위탁 불가, 기내 휴대만"
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/icn-t1-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_Terminal_1_Departure.jpg",
+     "credit": "Arne Müseler · CC BY-SA 3.0 de"
+    },
+    {
+     "src": "spots/icn-t1-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_Terminal_1_Arrival_3.jpg",
+     "credit": "ノボホショコロトソ · CC BY 4.0"
+    },
+    {
+     "src": "spots/icn-t1-3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Few_people_in_arrival_hall_at_Incheon_International_Airport_Terminal_1_during_the_coronavirus_outbreak_20200306_114257.jpg",
+     "credit": "Bonnielou2013\n\n This photo was taken with Samsung Galaxy Not · CC BY-SA 4.0"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-klia",
+   "name": "쿠알라룸푸르 국제공항 (KLIA · klia2)",
+   "local_name": "Lapangan Terbang Antarabangsa Kuala Lumpur",
+   "address": "KLIA, 64000 Sepang, Selangor",
+   "summary": "말레이시아의 관문 공항으로 제1터미널(KLIA)과 제2터미널(klia2)로 나뉩니다. 시내까지는 KLIA 익스프레스 열차나 그랩으로 이동합니다.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "10/6 14:45 도착 · 10/12 22:52 Q8 게이트 · 23:30 출발"
+    },
+    {
+     "label": "시내 이동",
+     "value": "KLIA 익스프레스(KL Sentral까지 약 30분) · 그랩 약 1시간"
+    }
+   ],
+   "good": [
+    "입국 전 디지털 입국카드(MDAC) 등록 시 심사가 빠름"
+   ],
+   "caution": [
+    "Q 게이트는 klia2(제2터미널) · 터미널을 꼭 확인",
+    "밤 비행기면 출발 3시간 전 도착 권장"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Kuala Lumpur International Airport",
+     "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur_International_Airport"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Kuala_Lumpur_International_Airport_Terminal_2_%28KLIA2%29.jpg/960px-Kuala_Lumpur_International_Airport_Terminal_2_%28KLIA2%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_International_Airport_Terminal_2_%28KLIA2%29.jpg",
+     "credit": "Zhou Guanhuai · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/KLIA2_self-check-in_terminals_2016_September.jpg/960px-KLIA2_self-check-in_terminals_2016_September.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:KLIA2_self-check-in_terminals_2016_September.jpg",
+     "credit": "Morio · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-quill",
+   "name": "Quill Residence KLCC Suites City Home",
+   "local_name": "Quill Residence KLCC Suites City Home",
+   "address": "Quill Residence KLCC Suites City Home, 1018 Jalan Sultan Ismail, 50250 Kuala Lumpur",
+   "summary": "잘란 술탄 이스마일의 서비스 레지던스. 아래층이 Quill City Mall이고 메단 투안쿠 모노레일역과 이어져 이동이 편합니다. 처음 3박 숙소.",
+   "info": [
+    {
+     "label": "숙박",
+     "value": "10/6 – 10/9 (3박)"
+    },
+    {
+     "label": "교통",
+     "value": "메단 투안쿠(Medan Tuanku) 모노레일역 바로 옆"
+    },
+    {
+     "label": "택시 기사에게",
+     "value": "“Quill City Mall 옆 Quill Residence”"
+    }
+   ],
+   "good": [
+    "인피니티 풀에서 매일 아침 수영",
+    "몰 안에 마트·식당"
+   ],
+   "caution": [
+    "그랩 하차 위치는 레지던스 로비 입구로 지정"
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Downtown_Kuala_Lumpur_seen_from_Quill_Residences.jpg/960px-Downtown_Kuala_Lumpur_seen_from_Quill_Residences.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Downtown_Kuala_Lumpur_seen_from_Quill_Residences.jpg",
+     "credit": "Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Quill_City_Mall.jpg/960px-Quill_City_Mall.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Quill_City_Mall.jpg",
+     "credit": "Chongkian · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "숙소에서 본 시내 · 아래층 Quill City Mall"
+  },
+  {
+   "id": "my-montkiara",
+   "name": "몽키아라 (Mont Kiara)",
+   "local_name": "Mont Kiara",
+   "address": "Mont Kiara, 50480 Kuala Lumpur",
+   "summary": "KL 북서쪽 고층 주거지. 외국인과 한국인이 많이 살아 한식당·한국 마트가 모여 있습니다. 친구 부부가 사는 동네.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "10/6 친구 집 저녁 · 10/11–12 Hyatt House 1박 · 아침 산책"
+    },
+    {
+     "label": "주요 몰",
+     "value": "Sunway 163 Mall · Publika"
+    }
+   ],
+   "good": [
+    "밤에도 조명이 밝은 산책로",
+    "163몰에 한식당·카페"
+   ],
+   "caution": [
+    "시내(KLCC)까지 그랩 20~40분, 퇴근 시간 정체"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Mont Kiara",
+     "url": "https://en.wikipedia.org/wiki/Mont_Kiara"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Skyline_of_Mont_Kiara%2C_Kuala_Lumpur.jpg/960px-Skyline_of_Mont_Kiara%2C_Kuala_Lumpur.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Mont_Kiara%2C_Kuala_Lumpur.jpg",
+     "credit": "Azreey · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Skyline_of_Mont%27_Kiara%2C_Feb_2022.jpg/960px-Skyline_of_Mont%27_Kiara%2C_Feb_2022.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Mont%27_Kiara%2C_Feb_2022.jpg",
+     "credit": "LegendaryLim · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-hyatt",
+   "name": "Hyatt House Kuala Lumpur, Mont Kiara",
+   "local_name": "Hyatt House Kuala Lumpur, Mont Kiara",
+   "address": "1 Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur",
+   "summary": "몽키아라 중심의 레지던스형 호텔. 페낭에서 돌아와 마지막 1박을 묵은 곳으로, Sunway 163 Mall과 가깝습니다.",
+   "info": [
+    {
+     "label": "숙박",
+     "value": "10/11 – 10/12 (1박)"
+    }
+   ],
+   "good": [
+    "친구 집·163몰과 가까움"
+   ],
+   "caution": [
+    "다음 날 밤 비행기면 짐 보관 요청"
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Skyline_of_Mont_Kiara%2C_Kuala_Lumpur.jpg/960px-Skyline_of_Mont_Kiara%2C_Kuala_Lumpur.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Mont_Kiara%2C_Kuala_Lumpur.jpg",
+     "credit": "Azreey · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Skyline_of_Mont%27_Kiara%2C_Feb_2022.jpg/960px-Skyline_of_Mont%27_Kiara%2C_Feb_2022.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Mont%27_Kiara%2C_Feb_2022.jpg",
+     "credit": "LegendaryLim · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "몽키아라 풍경"
+  },
+  {
+   "id": "my-merdeka",
+   "name": "메르데카 광장 · 술탄 압둘 사마드 빌딩",
+   "local_name": "Dataran Merdeka",
+   "address": "Jalan Raja, 50050 Kuala Lumpur",
+   "summary": "1957년 8월 31일 영국 국기를 내리고 말레이 국기를 처음 올린 독립의 광장. 맞은편 술탄 압둘 사마드 빌딩(1897)은 무어 양식 시계탑이 상징입니다.",
+   "info": [
+    {
+     "label": "이름 뜻",
+     "value": "Merdeka = 독립 · Dataran = 광장"
+    },
+    {
+     "label": "추천 시간",
+     "value": "햇빛이 약한 오전 또는 조명이 켜지는 저녁"
+    }
+   ],
+   "good": [
+    "세계에서 손꼽히게 높은 국기 게양대",
+    "센트럴 마켓·차이나타운까지 걸어서 이동"
+   ],
+   "caution": [
+    "한낮엔 그늘이 거의 없음 · 물·모자"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Merdeka Square, Kuala Lumpur",
+     "url": "https://en.wikipedia.org/wiki/Merdeka_Square,_Kuala_Lumpur"
+    },
+    {
+     "label": "Wikipedia · Sultan Abdul Samad Building",
+     "url": "https://en.wikipedia.org/wiki/Sultan_Abdul_Samad_Building"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Sultan_Abdul_Samad_Building_and_Merdeka_Square%2C_Kuala_Lumpur.jpg/960px-Sultan_Abdul_Samad_Building_and_Merdeka_Square%2C_Kuala_Lumpur.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sultan_Abdul_Samad_Building_and_Merdeka_Square%2C_Kuala_Lumpur.jpg",
+     "credit": "Khairil Yusof · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Sultan_Abdul_Samad_Building_%2818972189832%29.jpg/960px-Sultan_Abdul_Samad_Building_%2818972189832%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sultan_Abdul_Samad_Building_%2818972189832%29.jpg",
+     "credit": "Jorge Láscar · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-central",
+   "name": "센트럴 마켓 (Pasar Seni)",
+   "local_name": "Pasar Seni (Central Market)",
+   "address": "Jalan Hang Kasturi, 50050 Kuala Lumpur",
+   "summary": "1888년 재래시장으로 시작해 1937년 아르데코 건물로 다시 지은 공예·기념품 시장. 바틱, 말레이 무늬 소품, 간식 가게가 모여 있습니다.",
+   "info": [
+    {
+     "label": "쇼핑",
+     "value": "아내가 말레이 무늬 가방 25링깃에 구매"
+    },
+    {
+     "label": "교통",
+     "value": "LRT·MRT 파사르 세니(Pasar Seni)역"
+    }
+   ],
+   "good": [
+    "에어컨이 나와 더위 피하기 좋음",
+    "바틱 체험 공방"
+   ],
+   "caution": [
+    "가격 흥정 가능 · 카드 안 되는 가게도 있음"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Central Market, Kuala Lumpur",
+     "url": "https://en.wikipedia.org/wiki/Central_Market,_Kuala_Lumpur"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Central_Market_6_June_2014.JPG/960px-Central_Market_6_June_2014.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Central_Market_6_June_2014.JPG",
+     "credit": "Bearsmalaysia · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Pasar_Seni_%28Central_Market%29_interior%2C_Kuala_Lumpur_20231114_104129.jpg/960px-Pasar_Seni_%28Central_Market%29_interior%2C_Kuala_Lumpur_20231114_104129.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Pasar_Seni_%28Central_Market%29_interior%2C_Kuala_Lumpur_20231114_104129.jpg",
+     "credit": "Wiki Farazi · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-guandi",
+   "name": "관디 템플 (关帝庙)",
+   "local_name": "Kuil Guan Di 关帝庙",
+   "address": "Jalan Tun H S Lee, 50000 Kuala Lumpur",
+   "summary": "1888년에 세운 관우(관제) 사당. 주황빛 외관이 눈에 띄며, 관우의 청룡언월도를 들어 보면 복이 온다는 이야기가 있습니다.",
+   "info": [
+    {
+     "label": "이름 뜻",
+     "value": "关帝 = 관우를 높여 부르는 이름 · 庙 = 사당"
+    }
+   ],
+   "good": [
+    "차이나타운 산책 동선 한가운데",
+    "맞은편에 힌두 사원 스리 마하마리아만"
+   ],
+   "caution": [
+    "향 연기가 많음 · 사진 촬영은 예의 있게"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Kuala Lumpur Guan Di Temple",
+     "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur_Guan_Di_Temple"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Guan_Di_Temple_KL_%282022-05%29.jpg/960px-Guan_Di_Temple_KL_%282022-05%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Guan_Di_Temple_KL_%282022-05%29.jpg",
+     "credit": "Chainwit. · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Guan_Di_Temple_-_Kuala_Lumpur_%2817856888783%29_%282%29.jpg/960px-Guan_Di_Temple_-_Kuala_Lumpur_%2817856888783%29_%282%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Guan_Di_Temple_-_Kuala_Lumpur_%2817856888783%29_%282%29.jpg",
+     "credit": "Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-chinatown",
+   "name": "차이나타운 · 페탈링 거리",
+   "local_name": "Chinatown Kuala Lumpur (Petaling Street)",
+   "address": "Jalan Petaling, 50000 Kuala Lumpur",
+   "summary": "지붕 덮인 시장 거리와 오래된 커피숍(꼬삐띠암)이 이어지는 KL 차이나타운. 면 요리·닭죽 같은 가벼운 한 끼가 많습니다.",
+   "info": [
+    {
+     "label": "이날의 식당",
+     "value": "Kaw Kaw Malaya(4.3) · Tamu Kopitiam(4.5)"
+    },
+    {
+     "label": "교통",
+     "value": "파사르 세니역에서 도보"
+    }
+   ],
+   "good": [
+    "관디 템플·콰이차이홍·센트럴 마켓과 도보권"
+   ],
+   "caution": [
+    "노점은 현금 위주"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Petaling Street",
+     "url": "https://en.wikipedia.org/wiki/Petaling_Street"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Petaling_Street%2C_Kuala_Lumpur%2C_24_March_2019.jpg/960px-Petaling_Street%2C_Kuala_Lumpur%2C_24_March_2019.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Petaling_Street%2C_Kuala_Lumpur%2C_24_March_2019.jpg",
+     "credit": "Alexey Komarov · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Petaling_Street%2C_Kuala_Lumpur_01.jpg/960px-Petaling_Street%2C_Kuala_Lumpur_01.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Petaling_Street%2C_Kuala_Lumpur_01.jpg",
+     "credit": "IQRemix · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-durian",
+   "name": "Durich (榴瑞) 두리안 빙수",
+   "local_name": "Durich 榴瑞",
+   "address": "Chinatown, 50000 Kuala Lumpur",
+   "summary": "말레이시아 대표 품종 무상킹(D197) 두리안을 얹은 빙수 카페. 이번 여행에서 남편이 꼽은 최고의 음식이라 마지막 날 다시 찾았습니다.",
+   "info": [
+    {
+     "label": "무상킹",
+     "value": "말레이시아 파항주 등에서 나는 두리안 품종 · 진하고 쌉쌀한 단맛"
+    },
+    {
+     "label": "평점",
+     "value": "구글 4.3"
+    }
+   ],
+   "good": [
+    "두리안이 처음이어도 빙수로 먹으면 부담이 적음"
+   ],
+   "caution": [
+    "호텔에 두리안 반입 금지인 곳이 많음"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Musang King",
+     "url": "https://en.wikipedia.org/wiki/Musang_King"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Durian.jpg/960px-Durian.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Durian.jpg",
+     "credit": "Kalaiarasy · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/D197_-_Durian.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:D197_-_Durian.jpg",
+     "credit": "Royleeyy · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-m118",
+   "name": "메르데카 118",
+   "local_name": "Merdeka 118",
+   "address": "Jalan Hang Jebat, 50150 Kuala Lumpur",
+   "summary": "2023년 완공된 높이 678.9m의 초고층 빌딩으로 세계 두 번째 높이입니다. 차이나타운에서 가까워 로비를 둘러보기 좋습니다.",
+   "info": [
+    {
+     "label": "높이",
+     "value": "678.9m · 118층"
+    }
+   ],
+   "good": [
+    "차이나타운·페탈링 거리에서 올려다보는 풍경"
+   ],
+   "caution": [
+    "전망대 개방 여부는 방문 전 확인"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Merdeka 118",
+     "url": "https://en.wikipedia.org/wiki/Merdeka_118"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/The_Merdeka_118_alongside_the_KL_Tower_on_its_right.jpg/960px-The_Merdeka_118_alongside_the_KL_Tower_on_its_right.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Merdeka_118_alongside_the_KL_Tower_on_its_right.jpg",
+     "credit": "Sam Hidayat · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Merdeka_118_in_May_of_2022.jpg/960px-Merdeka_118_in_May_of_2022.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Merdeka_118_in_May_of_2022.jpg",
+     "credit": "LegendaryLim · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-bintang",
+   "name": "부킷빈탕 · 파빌리온",
+   "local_name": "Bukit Bintang · Pavilion Kuala Lumpur",
+   "address": "Jalan Bukit Bintang, 55100 Kuala Lumpur",
+   "summary": "KL 최대 쇼핑·유흥 거리. 파빌리온 몰에서 KLCC 공원까지 이어지는 지붕 있는 보행로를 따라 트윈타워 야경까지 걸을 수 있습니다.",
+   "info": [
+    {
+     "label": "교통",
+     "value": "모노레일 부킷빈탕역"
+    },
+    {
+     "label": "이동",
+     "value": "파빌리온 → KLCC 보행로 약 15분"
+    }
+   ],
+   "good": [
+    "저녁이 가장 활기참",
+    "잘란 알로 야시장과 바로 옆"
+   ],
+   "caution": [
+    "소매치기 주의"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Bukit Bintang",
+     "url": "https://en.wikipedia.org/wiki/Bukit_Bintang"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Downtown_Kuala_Lumpur_at_Night_%2849125936143%29.jpg/960px-Downtown_Kuala_Lumpur_at_Night_%2849125936143%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Downtown_Kuala_Lumpur_at_Night_%2849125936143%29.jpg",
+     "credit": "Will Simmonds · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-alor",
+   "name": "잘란 알로 야시장",
+   "local_name": "Jalan Alor",
+   "address": "Jalan Alor, Bukit Bintang, 50200 Kuala Lumpur",
+   "summary": "부킷빈탕 옆 먹자골목. 저녁이면 길 양쪽에 테이블이 깔리고 사테, 볶음면, 해산물 노점이 이어집니다.",
+   "info": [
+    {
+     "label": "이날의 식당",
+     "value": "잘란 알로 푸드 스트리트(4.4) · Meng Kee Grill Fish(3.9)"
+    }
+   ],
+   "good": [
+    "여러 가게를 조금씩 맛보기 좋음"
+   ],
+   "caution": [
+    "가격표 확인 후 주문 · 현금 준비",
+    "호객이 적극적"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Jalan Alor",
+     "url": "https://en.wikipedia.org/wiki/Jalan_Alor"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Jalan_Alor_Kuala_Lumpur.jpg/960px-Jalan_Alor_Kuala_Lumpur.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Jalan_Alor_Kuala_Lumpur.jpg",
+     "credit": "Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Jalan_Alor_-_Kuala_Lumpur.jpg/960px-Jalan_Alor_-_Kuala_Lumpur.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Jalan_Alor_-_Kuala_Lumpur.jpg",
+     "credit": "Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/KL-Jalan_Alor.JPG/960px-KL-Jalan_Alor.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:KL-Jalan_Alor.JPG",
+     "credit": "Azreey · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-batu",
+   "name": "바투 동굴 (Batu Caves)",
+   "local_name": "Batu Caves",
+   "address": "Gombak, 68100 Batu Caves, Selangor",
+   "summary": "KL 북쪽 석회암 언덕의 동굴 사원. 1891년 힌두교 성지가 되었고, 입구의 황금빛 무루간 신상과 272개의 무지개 계단이 상징입니다.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "일반 택시 요금이 안 맞아 중간에 내려 그랩으로 이동 · 돌아올 땐 열차"
+    },
+    {
+     "label": "복장",
+     "value": "무릎 가리는 옷 (입구에서 천 대여)"
+    }
+   ],
+   "good": [
+    "아침 일찍 가면 덜 덥고 한적함"
+   ],
+   "caution": [
+    "원숭이가 음식·비닐봉지를 낚아챔",
+    "계단이 가팔라 물 필수"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Batu Caves",
+     "url": "https://en.wikipedia.org/wiki/Batu_Caves"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Batu_Caves_-_entr%C3%A9e_de_la_grotte_principale.jpg/960px-Batu_Caves_-_entr%C3%A9e_de_la_grotte_principale.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Batu_Caves_-_entr%C3%A9e_de_la_grotte_principale.jpg",
+     "credit": "Patrice78500 · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Batu_Caves._Kuala_Lumpur%2C_Malaysia._%2820876168172%29.jpg/960px-Batu_Caves._Kuala_Lumpur%2C_Malaysia._%2820876168172%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Batu_Caves._Kuala_Lumpur%2C_Malaysia._%2820876168172%29.jpg",
+     "credit": "Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/INSIDE_OF_BATU_CAVES.jpg/960px-INSIDE_OF_BATU_CAVES.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:INSIDE_OF_BATU_CAVES.jpg",
+     "credit": "Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-geetha",
+   "name": "Geetha's Souvenirs & Cafe",
+   "local_name": "Geetha's Souvenirs & Cafe",
+   "address": "Batu Caves, 68100 Selangor",
+   "summary": "바투 동굴 앞 기념품 가게 2층 카페. 계단을 오르내린 뒤 커피와 간식으로 쉬어 가기 좋습니다.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "커피와 간식 · 화장실 1링깃"
+    }
+   ],
+   "good": [
+    "동굴 입구 바로 앞"
+   ],
+   "caution": [
+    "화장실 이용료 잔돈 준비"
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Batu_Caves_-_entr%C3%A9e_de_la_grotte_principale.jpg/960px-Batu_Caves_-_entr%C3%A9e_de_la_grotte_principale.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Batu_Caves_-_entr%C3%A9e_de_la_grotte_principale.jpg",
+     "credit": "Patrice78500 · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Batu_Caves._Kuala_Lumpur%2C_Malaysia._%2820876168172%29.jpg/960px-Batu_Caves._Kuala_Lumpur%2C_Malaysia._%2820876168172%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Batu_Caves._Kuala_Lumpur%2C_Malaysia._%2820876168172%29.jpg",
+     "credit": "Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/INSIDE_OF_BATU_CAVES.jpg/960px-INSIDE_OF_BATU_CAVES.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:INSIDE_OF_BATU_CAVES.jpg",
+     "credit": "Wikimedia Commons"
+    }
+   ],
+   "photo_note": "바투 동굴 풍경"
+  },
+  {
+   "id": "my-komuter",
+   "name": "KTM 코뮤터 바투 동굴역",
+   "local_name": "KTM Komuter Batu Caves",
+   "address": "Batu Caves, 68100 Selangor",
+   "summary": "바투 동굴 바로 앞 종착역에서 KL 센트럴 방향으로 가는 근교 열차. 차량이 깨끗하고 요금이 저렴합니다.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "13:00 열차로 시내 복귀 · 그랩보다 낫다는 평"
+    },
+    {
+     "label": "소요",
+     "value": "KL 센트럴까지 약 30~40분"
+    }
+   ],
+   "good": [
+    "막히는 도로를 피할 수 있음"
+   ],
+   "caution": [
+    "배차 간격이 길 수 있어 시간표 확인"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Batu Caves Komuter station",
+     "url": "https://en.wikipedia.org/wiki/Batu_Caves_Komuter_station"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Batu_Caves_-_entr%C3%A9e_de_la_grotte_principale.jpg/960px-Batu_Caves_-_entr%C3%A9e_de_la_grotte_principale.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Batu_Caves_-_entr%C3%A9e_de_la_grotte_principale.jpg",
+     "credit": "Patrice78500 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-iamm",
+   "name": "이슬람 예술 박물관 · 국립 모스크",
+   "local_name": "Muzium Kesenian Islam · Masjid Negara",
+   "address": "Jalan Lembah Perdana, 50480 Kuala Lumpur",
+   "summary": "동남아 최대 규모의 이슬람 예술 박물관과, 1965년 문을 연 말레이시아 국립 모스크가 걸어서 몇 분 거리에 있습니다.",
+   "info": [
+    {
+     "label": "입장료",
+     "value": "박물관 20링깃"
+    },
+    {
+     "label": "모스크",
+     "value": "예배 시간 외 관광객 입장 · 입구에서 가운 대여"
+    }
+   ],
+   "good": [
+    "박물관의 돔 천장과 타일 장식",
+    "국립 식물원과 이어지는 동선"
+   ],
+   "caution": [
+    "금요일 낮 예배 시간에는 모스크 관람 제한"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Islamic Arts Museum Malaysia",
+     "url": "https://en.wikipedia.org/wiki/Islamic_Arts_Museum_Malaysia"
+    },
+    {
+     "label": "Wikipedia · National Mosque of Malaysia",
+     "url": "https://en.wikipedia.org/wiki/National_Mosque_of_Malaysia"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Islamic_Arts_Museum_Malaysia_%2818979403491%29.jpg/960px-Islamic_Arts_Museum_Malaysia_%2818979403491%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Islamic_Arts_Museum_Malaysia_%2818979403491%29.jpg",
+     "credit": "Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Islamic_Arts_Museum_Malaysia.JPG/960px-Islamic_Arts_Museum_Malaysia.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Islamic_Arts_Museum_Malaysia.JPG",
+     "credit": "Chongkian · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Kuala_Lumpur_Malaysia_National-Mosque-03.jpg/960px-Kuala_Lumpur_Malaysia_National-Mosque-03.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_National-Mosque-03.jpg",
+     "credit": "CEphoto, Uwe Aranas · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Malaysia_-_Kuala_Lumpur_National_Mosque_1.JPG/960px-Malaysia_-_Kuala_Lumpur_National_Mosque_1.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Malaysia_-_Kuala_Lumpur_National_Mosque_1.JPG",
+     "credit": "Khalzuri · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-moza",
+   "name": "MOZA 레스토랑",
+   "local_name": "MOZA Restaurant (IAMM)",
+   "address": "Jalan Lembah Perdana, 50480 Kuala Lumpur",
+   "summary": "이슬람 예술 박물관 안에 있는 중동 요리 식당. 관람 중간에 점심을 해결하기 좋습니다.",
+   "info": [
+    {
+     "label": "메뉴",
+     "value": "중동식 그릴·쌀 요리"
+    }
+   ],
+   "good": [
+    "박물관 안이라 시원함"
+   ],
+   "caution": [
+    "박물관 운영 시간에 맞춰 영업"
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Islamic_Arts_Museum_Malaysia_%2818979403491%29.jpg/960px-Islamic_Arts_Museum_Malaysia_%2818979403491%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Islamic_Arts_Museum_Malaysia_%2818979403491%29.jpg",
+     "credit": "Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Islamic_Arts_Museum_Malaysia.JPG/960px-Islamic_Arts_Museum_Malaysia.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Islamic_Arts_Museum_Malaysia.JPG",
+     "credit": "Chongkian · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "이슬람 예술 박물관"
+  },
+  {
+   "id": "my-botani",
+   "name": "국립 식물원 (페르다나 보타니컬 가든)",
+   "local_name": "Taman Botani Perdana",
+   "address": "Jalan Kebun Bunga, 50480 Kuala Lumpur",
+   "summary": "KL 도심 속 넓은 공원. 호수와 산책로, 새 공원·나비 공원이 이어져 있습니다.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "천둥이 쳐서 일찍 그랩으로 숙소 복귀"
+    }
+   ],
+   "good": [
+    "모스크·박물관과 도보권"
+   ],
+   "caution": [
+    "오후엔 소나기가 잦음 · 우산 필수"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Perdana Botanical Garden",
+     "url": "https://en.wikipedia.org/wiki/Perdana_Botanical_Garden"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/KL_Perdana_Botanical_Garden_2.jpg/960px-KL_Perdana_Botanical_Garden_2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:KL_Perdana_Botanical_Garden_2.jpg",
+     "credit": "RivieraBarnes · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Taman_Botani_Perdana_Kuala_Lumpur_1.jpg/960px-Taman_Botani_Perdana_Kuala_Lumpur_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Taman_Botani_Perdana_Kuala_Lumpur_1.jpg",
+     "credit": "Renek78 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-petronas",
+   "name": "페트로나스 트윈타워 야경",
+   "local_name": "Menara Berkembar Petronas (KLCC)",
+   "address": "Kuala Lumpur City Centre, 50088 Kuala Lumpur",
+   "summary": "높이 452m의 쌍둥이 빌딩. 1998~2004년 세계에서 가장 높은 건물이었고, 지금도 세계에서 가장 높은 쌍둥이 빌딩입니다.",
+   "info": [
+    {
+     "label": "추천",
+     "value": "KLCC 공원 분수 쪽에서 올려다보는 야경"
+    },
+    {
+     "label": "이동",
+     "value": "도보 경로가 불편해 그랩 추천"
+    }
+   ],
+   "good": [
+    "여행에서 가장 기억에 남는 곳으로 꼽힘"
+   ],
+   "caution": [
+    "전망대(스카이브리지)는 미리 예약"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Petronas Towers",
+     "url": "https://en.wikipedia.org/wiki/Petronas_Towers"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Petronas_twin_towers_at_night.jpg/960px-Petronas_twin_towers_at_night.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Petronas_twin_towers_at_night.jpg",
+     "credit": "Bruce Poon · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Petronas_Towers_at_Night_-_from_the_base_upwards.jpg/960px-Petronas_Towers_at_Night_-_from_the_base_upwards.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Petronas_Towers_at_Night_-_from_the_base_upwards.jpg",
+     "credit": "Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Petronas_Towers_at_night_from_Roofino_Sky_Dining.jpg/960px-Petronas_Towers_at_night_from_Roofino_Sky_Dining.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Petronas_Towers_at_night_from_Roofino_Sky_Dining.jpg",
+     "credit": "Slyronit · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-szb",
+   "name": "수방 공항 (술탄 압둘 아지즈 샤 공항)",
+   "local_name": "Lapangan Terbang Sultan Abdul Aziz Shah (Subang)",
+   "address": "47200 Subang, Selangor",
+   "summary": "KL 시내에서 가까운 옛 국제공항. 지금은 Firefly 등 프로펠러기 국내선·근거리 노선이 뜨고 내립니다.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "10/9 09:55 Firefly FY1436 → 페낭 · 10/11 OD1165로 도착"
+    },
+    {
+     "label": "시내에서",
+     "value": "그랩 약 30분 · 10링깃 안팎"
+    }
+   ],
+   "good": [
+    "KLIA보다 훨씬 가깝고 작아 수속이 빠름",
+    "활주로까지 걸어가 소형기에 탑승"
+   ],
+   "caution": [
+    "예약 그랩은 기사 배정이 출발 40~50분 전에야 됨"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Sultan Abdul Aziz Shah Airport",
+     "url": "https://en.wikipedia.org/wiki/Sultan_Abdul_Aziz_Shah_Airport"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Cmglee_Subang_airport_Skypark_terminal.jpg/960px-Cmglee_Subang_airport_Skypark_terminal.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cmglee_Subang_airport_Skypark_terminal.jpg",
+     "credit": "Cmglee · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Sultan_Abdul_Aziz_Shah_Airport.jpg/960px-Sultan_Abdul_Aziz_Shah_Airport.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sultan_Abdul_Aziz_Shah_Airport.jpg",
+     "credit": "Amy00 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-pen",
+   "name": "페낭 국제공항",
+   "local_name": "Lapangan Terbang Antarabangsa Pulau Pinang",
+   "address": "11900 Bayan Lepas, Pulau Pinang",
+   "summary": "페낭섬 남쪽 바얀 레파스에 있는 공항. 조지타운까지 그랩으로 25~40분 걸립니다.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "10/9 10:50 도착 · 10/11 10:26 OD1165 출발"
+    },
+    {
+     "label": "그랩",
+     "value": "조지타운 ↔ 공항 약 23~50링깃"
+    }
+   ],
+   "good": [
+    "이륙 후 창밖으로 페낭대교가 보임"
+   ],
+   "caution": [
+    "키오스크가 안 될 때가 있어 카운터 수속 시간 여유"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Penang International Airport",
+     "url": "https://en.wikipedia.org/wiki/Penang_International_Airport"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Cmglee_Penang_airport_and_second_bridge_%28cropped%29.jpg/960px-Cmglee_Penang_airport_and_second_bridge_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cmglee_Penang_airport_and_second_bridge_%28cropped%29.jpg",
+     "credit": "Cmglee · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Penang_Bridge_%2827277914403%29.jpg/960px-Penang_Bridge_%2827277914403%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Penang_Bridge_%2827277914403%29.jpg",
+     "credit": "Christopher Harriot · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-tehhiang",
+   "name": "Teh-Hiang Wen Hua 바쿠테",
+   "local_name": "Teh-Hiang Wen Hua Bak Kut Teh",
+   "address": "George Town, Pulau Pinang",
+   "summary": "돼지갈비를 약재 국물에 끓인 바쿠테(肉骨茶) 식당. 맑은 기본 바쿠테와 진한 양념(드라이) 바쿠테를 함께 먹었습니다. 아내가 꼽은 여행 최고의 음식.",
+   "info": [
+    {
+     "label": "이름 뜻",
+     "value": "肉骨茶 = 고기·뼈·차 (차와 함께 먹는 갈비탕)"
+    }
+   ],
+   "good": [
+    "밥·유탸오(튀긴 빵)를 국물에 적셔 먹기"
+   ],
+   "caution": [
+    "점심 이후 재료 소진되는 집이 많음"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Bak kut teh",
+     "url": "https://en.wikipedia.org/wiki/Bak_kut_teh"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Restoran_Seng_Huat_Bak_Kut_Teh_%28211027%29.jpg/960px-Restoran_Seng_Huat_Bak_Kut_Teh_%28211027%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Restoran_Seng_Huat_Bak_Kut_Teh_%28211027%29.jpg",
+     "credit": "*angys* · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Klang_BakKutTeh.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Klang_BakKutTeh.JPG",
+     "credit": "Jpatokal · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-bkt2",
+   "name": "바쿠테 점심",
+   "local_name": "Bak Kut Teh",
+   "address": "George Town, Pulau Pinang",
+   "summary": "극락사 다녀온 뒤 바쿠테를 한 번 더. 기본 바쿠테와 간장 조림을 두 그릇씩 나눠 먹었습니다.",
+   "info": [
+    {
+     "label": "이름 뜻",
+     "value": "肉骨茶 = 고기·뼈·차"
+    }
+   ],
+   "good": [
+    "비 오는 날 따뜻한 국물"
+   ],
+   "caution": [],
+   "sources": [
+    {
+     "label": "Wikipedia · Bak kut teh",
+     "url": "https://en.wikipedia.org/wiki/Bak_kut_teh"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Restoran_Seng_Huat_Bak_Kut_Teh_%28211027%29.jpg/960px-Restoran_Seng_Huat_Bak_Kut_Teh_%28211027%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Restoran_Seng_Huat_Bak_Kut_Teh_%28211027%29.jpg",
+     "credit": "*angys* · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Klang_BakKutTeh.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Klang_BakKutTeh.JPG",
+     "credit": "Jpatokal · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-eando",
+   "name": "이스턴 앤드 오리엔탈 호텔 (E&O)",
+   "local_name": "Eastern & Oriental Hotel",
+   "address": "10 Lebuh Farquhar, George Town, 10200 Pulau Pinang",
+   "summary": "1885년 문을 연 조지타운의 대표 콜로니얼 호텔. 바닷가 잔디 정원과 흰 건물이 아름답습니다.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "애프터눈 티는 단 메뉴뿐이라 예약 취소"
+    }
+   ],
+   "good": [
+    "로비·정원은 둘러보기 좋음"
+   ],
+   "caution": [
+    "애프터눈 티는 예약 필수"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Eastern & Oriental Hotel",
+     "url": "https://en.wikipedia.org/wiki/Eastern_&_Oriental_Hotel"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Eastern_%26_Oriental_Hotel_-_Penang.jpg/960px-Eastern_%26_Oriental_Hotel_-_Penang.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Eastern_%26_Oriental_Hotel_-_Penang.jpg",
+     "credit": "Graystravels · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-macalisterz",
+   "name": "Macalisterz George Town · 36층 스카이풀",
+   "local_name": "Macalisterz George Town",
+   "address": "Jalan Macalister, George Town, 10400 Pulau Pinang",
+   "summary": "조지타운 마칼리스터 거리의 고층 숙소. 36층 스카이풀에서 시내와 바다를 내려다보며 아침저녁으로 수영했습니다.",
+   "info": [
+    {
+     "label": "숙박",
+     "value": "10/9 – 10/11 (2박)"
+    }
+   ],
+   "good": [
+    "여행에서 가장 기억에 남는 곳으로 꼽힘",
+    "구시가 식당가까지 그랩 10분"
+   ],
+   "caution": [
+    "스카이풀 운영 시간 확인"
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/George_Town%2C_Penang_city_centre.jpg/960px-George_Town%2C_Penang_city_centre.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:George_Town%2C_Penang_city_centre.jpg",
+     "credit": "Wikimedia Commons"
+    }
+   ],
+   "photo_note": "조지타운 시내"
+  },
+  {
+   "id": "my-zus",
+   "name": "ZUS Coffee (Macalister)",
+   "local_name": "ZUS Coffee, Macalister",
+   "address": "Jalan Macalister, George Town, 10400 Pulau Pinang",
+   "summary": "말레이시아 커피 체인. 숙소 근처에서 아침 라테를 마셨습니다.",
+   "info": [],
+   "good": [
+    "앱 주문·카드 결제 가능"
+   ],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/George_Town%2C_Penang_city_centre.jpg/960px-George_Town%2C_Penang_city_centre.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:George_Town%2C_Penang_city_centre.jpg",
+     "credit": "Wikimedia Commons"
+    }
+   ],
+   "photo_note": "조지타운 시내"
+  },
+  {
+   "id": "my-esplanade",
+   "name": "시청 광장 · 콘월리스 요새 · 빅토리아 시계탑",
+   "local_name": "Padang Kota Lama · Kota Cornwallis",
+   "address": "Lebuh Light, George Town, 10200 Pulau Pinang",
+   "summary": "조지타운 해안 산책 코스. 영국 동인도회사가 18세기 말 세운 콘월리스 요새, 시청 앞 잔디 광장(파당), 빅토리아 여왕 즉위 60주년 기념 시계탑이 모여 있습니다.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "18:00 해안 산책 · 다음 날 이 광장에서 드론 쇼"
+    }
+   ],
+   "good": [
+    "해 질 녘 바닷바람이 시원함"
+   ],
+   "caution": [
+    "저녁엔 모기 대비"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Fort Cornwallis",
+     "url": "https://en.wikipedia.org/wiki/Fort_Cornwallis"
+    },
+    {
+     "label": "Wikipedia · Queen Victoria Memorial Clock Tower",
+     "url": "https://en.wikipedia.org/wiki/Queen_Victoria_Memorial_Clock_Tower"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Fort_Cornwallis%2C_Penang_%28I%29.jpg/960px-Fort_Cornwallis%2C_Penang_%28I%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fort_Cornwallis%2C_Penang_%28I%29.jpg",
+     "credit": "Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Penang_Fort_Cornwallis_%281%29.jpg/960px-Penang_Fort_Cornwallis_%281%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Penang_Fort_Cornwallis_%281%29.jpg",
+     "credit": "Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-drone",
+   "name": "퍼블릭 뱅크 60주년 드론 쇼 · 불꽃놀이",
+   "local_name": "Padang Kota Lama",
+   "address": "Lebuh Light, George Town, 10200 Pulau Pinang",
+   "summary": "시청 앞 광장(파당 코타 라마)에서 열린 드론 쇼와 불꽃놀이. 붐비지 않아 여유 있게 봤습니다.",
+   "info": [
+    {
+     "label": "장소",
+     "value": "파당 코타 라마 · 콘월리스 요새 옆"
+    }
+   ],
+   "good": [
+    "여행에서 기억에 남는 곳으로 꼽힘"
+   ],
+   "caution": [
+    "행사 날은 주변 도로가 막힘 · 일찍 도착"
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Fort_Cornwallis%2C_Penang_%28I%29.jpg/960px-Fort_Cornwallis%2C_Penang_%28I%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fort_Cornwallis%2C_Penang_%28I%29.jpg",
+     "credit": "Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Penang_Fort_Cornwallis_%281%29.jpg/960px-Penang_Fort_Cornwallis_%281%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Penang_Fort_Cornwallis_%281%29.jpg",
+     "credit": "Wikimedia Commons"
+    }
+   ],
+   "photo_note": "행사가 열린 광장 일대"
+  },
+  {
+   "id": "my-omelette",
+   "name": "Amy Seafood Omelette",
+   "local_name": "Amy Seafood Omelette",
+   "address": "George Town, Pulau Pinang",
+   "summary": "굴·새우를 넣어 바삭하게 부친 오믈렛(오첸·오루악) 노점. 페낭 호커 음식의 단골 메뉴입니다.",
+   "info": [
+    {
+     "label": "가격",
+     "value": "큰 것 26링깃"
+    },
+    {
+     "label": "이름",
+     "value": "蚝煎 오첸 = 굴전"
+    }
+   ],
+   "good": [
+    "칠리소스를 곁들이면 감칠맛"
+   ],
+   "caution": [
+    "현금 준비"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Oyster omelette",
+     "url": "https://en.wikipedia.org/wiki/Oyster_omelette"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Oyster_omelette.jpg/960px-Oyster_omelette.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Oyster_omelette.jpg",
+     "credit": "Chensiyuan · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-chew",
+   "name": "츄 제티 (姓周桥)",
+   "local_name": "Chew Jetty 姓周桥",
+   "address": "Pengkalan Weld, George Town, 10300 Pulau Pinang",
+   "summary": "19세기 중국 복건성에서 온 주(周)씨 집안이 바다 위에 지은 수상 가옥 마을. 나무 다리를 따라 집과 기념품 가게가 이어지며 유네스코 세계유산 구역에 속합니다.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "기념품 쇼핑 · ‘자전거 탄 남매’ 벽화 발견"
+    }
+   ],
+   "good": [
+    "해 질 녘 바다 풍경"
+   ],
+   "caution": [
+    "주민이 사는 집이니 조용히 · 저녁엔 일찍 닫음"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Clan Jetties",
+     "url": "https://en.wikipedia.org/wiki/Clan_Jetties"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Chew_Jetty%2C_Georgetown%2C_Penang%2C_Malaysia_%285257794500%29.jpg/960px-Chew_Jetty%2C_Georgetown%2C_Penang%2C_Malaysia_%285257794500%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Chew_Jetty%2C_Georgetown%2C_Penang%2C_Malaysia_%285257794500%29.jpg",
+     "credit": "yeowatzup · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Buildings_and_walkway_on_Chew_Jetty_at_George_Town%2C_Penang_-_53830275719.jpg/960px-Buildings_and_walkway_on_Chew_Jetty_at_George_Town%2C_Penang_-_53830275719.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Buildings_and_walkway_on_Chew_Jetty_at_George_Town%2C_Penang_-_53830275719.jpg",
+     "credit": "philip.mallis · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-mingbaba",
+   "name": "Ming Baba Nyonya 뇨냐 요리",
+   "local_name": "Ming Baba Nyonya Cuisine",
+   "address": "George Town, Pulau Pinang",
+   "summary": "중국계 이주민과 말레이 문화가 섞여 생긴 페라나칸(뇨냐) 요리. 향신료와 코코넛, 새콤한 타마린드를 쓴 요리를 넷이 네 가지 나눠 먹었고, 여행 최고의 식사로 꼽혔습니다.",
+   "info": [
+    {
+     "label": "이름 뜻",
+     "value": "Baba = 페라나칸 남성 · Nyonya = 여성"
+    }
+   ],
+   "good": [
+    "여럿이 여러 접시를 나눠 먹기 좋음"
+   ],
+   "caution": [
+    "인기 집은 예약 권장"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Peranakan cuisine",
+     "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Restaurant_serving_Baba-Nyonya_cuisine_%28Penang%29.jpg/960px-Restaurant_serving_Baba-Nyonya_cuisine_%28Penang%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Restaurant_serving_Baba-Nyonya_cuisine_%28Penang%29.jpg",
+     "credit": "Htgoon · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Nyonya_Kuih_in_Different_Colour.jpg/960px-Nyonya_Kuih_in_Different_Colour.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nyonya_Kuih_in_Different_Colour.jpg",
+     "credit": "Yun Huang Yong · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-cheevit",
+   "name": "Cheevit Cheeva 딸기 빙수",
+   "local_name": "Cheevit Cheeva",
+   "address": "George Town, Pulau Pinang",
+   "summary": "태국식 빙수 디저트 카페. 저녁 식사 뒤 넷이 딸기 빙수 하나를 나눠 먹었습니다.",
+   "info": [],
+   "good": [
+    "양이 많아 나눠 먹기 좋음"
+   ],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Ais_kacang.jpg/960px-Ais_kacang.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ais_kacang.jpg",
+     "credit": "Wikimedia Commons"
+    }
+   ],
+   "photo_note": "말레이시아식 빙수 (참고 사진)"
+  },
+  {
+   "id": "my-fourbeans",
+   "name": "Four Beans 디저트",
+   "local_name": "Four Beans",
+   "address": "George Town, Pulau Pinang",
+   "summary": "콩·떡을 올린 빙수와 단팥 디저트 카페. 구글 4.8.",
+   "info": [
+    {
+     "label": "평점",
+     "value": "구글 4.8"
+    }
+   ],
+   "good": [
+    "둘이 하나 나눠 먹기"
+   ],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Ais_kacang.jpg/960px-Ais_kacang.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ais_kacang.jpg",
+     "credit": "Wikimedia Commons"
+    }
+   ],
+   "photo_note": "빙수 디저트 (참고 사진)"
+  },
+  {
+   "id": "my-fuerdai",
+   "name": "Fu Er Dai 딤섬",
+   "local_name": "Fu Er Dai Dim Sum",
+   "address": "George Town, Pulau Pinang",
+   "summary": "아침 딤섬 집. 넷이 열 접시 넘게 시켜 먹었습니다. 구글 4.5.",
+   "info": [
+    {
+     "label": "평점",
+     "value": "구글 4.5"
+    }
+   ],
+   "good": [
+    "아침 일찍 가야 종류가 많음"
+   ],
+   "caution": [
+    "주말 오전 대기"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Dim sum",
+     "url": "https://en.wikipedia.org/wiki/Dim_sum"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Dim_Sum_Trang.jpg/960px-Dim_Sum_Trang.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Dim_Sum_Trang.jpg",
+     "credit": "Ahoerstemeier · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Dim_sum.jpg/960px-Dim_sum.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Dim_sum.jpg",
+     "credit": "ProjectManhattan · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "딤섬 (참고 사진)"
+  },
+  {
+   "id": "my-floating",
+   "name": "탄중 붕아 플로팅 모스크",
+   "local_name": "Masjid Terapung Tanjung Bungah",
+   "address": "Tanjung Bungah, 11200 Pulau Pinang",
+   "summary": "바다 위 기둥에 세워 밀물 때 물에 떠 있는 것처럼 보이는 모스크. 페낭 북쪽 해안 길에 있습니다.",
+   "info": [
+    {
+     "label": "추천",
+     "value": "만조 때 방문"
+    }
+   ],
+   "good": [
+    "바투 페링기 가는 길에 잠시 들르기 좋음"
+   ],
+   "caution": [
+    "예배 시간 피하기 · 단정한 복장"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Tanjung Bungah Floating Mosque",
+     "url": "https://en.wikipedia.org/wiki/Tanjung_Bungah_Floating_Mosque"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Low_tide_at_Tanjong_Bungah_Mosque-1_%2824240940836%29.jpg/960px-Low_tide_at_Tanjong_Bungah_Mosque-1_%2824240940836%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Low_tide_at_Tanjong_Bungah_Mosque-1_%2824240940836%29.jpg",
+     "credit": "Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Tanjong_Bungah_Floating_Mosque-1_%2831978943185%29.jpg/960px-Tanjong_Bungah_Floating_Mosque-1_%2831978943185%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Tanjong_Bungah_Floating_Mosque-1_%2831978943185%29.jpg",
+     "credit": "Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-rasasayang",
+   "name": "샹그릴라 라사 사양 리조트",
+   "local_name": "Shangri-La Rasa Sayang, Penang",
+   "address": "Batu Ferringhi, 11100 Pulau Pinang",
+   "summary": "바투 페링기 해변의 리조트. 넓은 정원과 해변을 둘러봤습니다.",
+   "info": [
+    {
+     "label": "지역",
+     "value": "바투 페링기 해변"
+    }
+   ],
+   "good": [
+    "해변 산책 · 일몰"
+   ],
+   "caution": [
+    "투숙객 전용 구역 주의"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Batu Ferringhi",
+     "url": "https://en.wikipedia.org/wiki/Batu_Ferringhi"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/33_Batu_Ferringhi_beach%2C_Penang%2C_Malaysia.jpg/960px-33_Batu_Ferringhi_beach%2C_Penang%2C_Malaysia.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:33_Batu_Ferringhi_beach%2C_Penang%2C_Malaysia.jpg",
+     "credit": "Marek Ślusarczyk (Tupungato) · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Sunset_over_the_beach_at_Batu_Ferringhi%2C_Penang_-_53830370139.jpg/960px-Sunset_over_the_beach_at_Batu_Ferringhi%2C_Penang_-_53830370139.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sunset_over_the_beach_at_Batu_Ferringhi%2C_Penang_-_53830370139.jpg",
+     "credit": "philip.mallis · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "바투 페링기 해변"
+  },
+  {
+   "id": "my-hill",
+   "name": "페낭 힐 (Bukit Bendera)",
+   "local_name": "Bukit Bendera (Penang Hill)",
+   "address": "Air Itam, 11500 Pulau Pinang",
+   "summary": "해발 약 830m의 언덕. 1923년 개통한 등산 열차(푸니쿨라)로 정상에 오르면 조지타운과 페낭대교가 내려다보입니다.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "12:40 입구 도착 · 폭우로 등반 포기"
+    }
+   ],
+   "good": [
+    "맑은 날 해 질 녘 전망"
+   ],
+   "caution": [
+    "비·구름 낀 날은 전망이 없음 · 날씨 확인 후 출발"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Penang Hill",
+     "url": "https://en.wikipedia.org/wiki/Penang_Hill"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Penang_Hill_Bukit_Bendera.JPG/960px-Penang_Hill_Bukit_Bendera.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Penang_Hill_Bukit_Bendera.JPG",
+     "credit": "Midori · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Penang_Hill_Funicular_Railway_-_panoramio.jpg/960px-Penang_Hill_Funicular_Railway_-_panoramio.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Penang_Hill_Funicular_Railway_-_panoramio.jpg",
+     "credit": "Richard Horvath · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-keklok",
+   "name": "극락사 (Kek Lok Si · 极乐寺)",
+   "local_name": "Kek Lok Si 极乐寺",
+   "address": "Air Itam, 11500 Pulau Pinang",
+   "summary": "1890년대에 짓기 시작한 동남아 최대급 불교 사찰. 중국·태국·미얀마 양식을 합친 7층 만불탑과 거대한 관음상이 있습니다.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "차로 위쪽까지 이동(주차 3링깃) · 지인 자녀 대학 합격 기원 쪽지 작성"
+    },
+    {
+     "label": "경사 엘리베이터",
+     "value": "관음상 쪽으로 오르는 유료 엘리베이터"
+    }
+   ],
+   "good": [
+    "기와·쪽지에 소원을 적어 올리기",
+    "언덕 위에서 보는 조지타운"
+   ],
+   "caution": [
+    "계단이 많아 편한 신발"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Kek Lok Si",
+     "url": "https://en.wikipedia.org/wiki/Kek_Lok_Si"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Kek_Lok_Si%2C_A_Grand_Temple_located_Penang.jpg/960px-Kek_Lok_Si%2C_A_Grand_Temple_located_Penang.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kek_Lok_Si%2C_A_Grand_Temple_located_Penang.jpg",
+     "credit": "Natalie.Thoo · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Penang_Malaysia_Kek-Lok-Si-Temple-18.jpg/960px-Penang_Malaysia_Kek-Lok-Si-Temple-18.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Penang_Malaysia_Kek-Lok-Si-Temple-18.jpg",
+     "credit": "CEphoto, Uwe Aranas · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Penang_Malaysia_Kek-Lok-Si-Temple-21.jpg/960px-Penang_Malaysia_Kek-Lok-Si-Temple-21.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Penang_Malaysia_Kek-Lok-Si-Temple-21.jpg",
+     "credit": "CEphoto, Uwe Aranas · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-india",
+   "name": "Sri Ananda Bahwan · 리틀 인디아",
+   "local_name": "Sri Ananda Bahwan, Little India",
+   "address": "Lebuh Penang, George Town, 10200 Pulau Pinang",
+   "summary": "조지타운 리틀 인디아의 남인도 식당. 옆자리 인도 손님이 추천한 채식 요리와 난을 먹었습니다. 거리에는 인도 음악과 향신료 가게가 가득합니다.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "피자집 대기 1시간이라 포기하고 들어감"
+    }
+   ],
+   "good": [
+    "채식 메뉴가 다양하고 저렴"
+   ],
+   "caution": [
+    "손으로 먹는 문화 · 오른손 사용"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Little India, Penang",
+     "url": "https://en.wikipedia.org/wiki/Little_India,_Penang"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Little_India%2C_Penang_1.jpg/960px-Little_India%2C_Penang_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Little_India%2C_Penang_1.jpg",
+     "credit": "Renek78 · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Little_India%2C_Penang_-_Malaysia_%284835026366%29.jpg/960px-Little_India%2C_Penang_-_Malaysia_%284835026366%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Little_India%2C_Penang_-_Malaysia_%284835026366%29.jpg",
+     "credit": "Khalzuri Yazid · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-ahsoon",
+   "name": "아순거 복건면 (Ah Soon Kor Hokkien Mee)",
+   "local_name": "Ah Soon Kor Hokkien Mee 亚顺哥福建面",
+   "address": "George Town, Pulau Pinang",
+   "summary": "새우 머리와 돼지뼈로 낸 붉은 국물의 페낭식 복건면(새우국수) 노점. 볶음면과 함께 페낭 마지막 끼니로 먹었습니다.",
+   "info": [
+    {
+     "label": "페낭 복건면",
+     "value": "국물 있는 새우국수 · KL의 볶은 복건면과 다름"
+    }
+   ],
+   "good": [
+    "매운 삼발은 조금씩 풀기"
+   ],
+   "caution": [
+    "현금만 받는 곳이 많음"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Hokkien mee",
+     "url": "https://en.wikipedia.org/wiki/Hokkien_mee"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Hokkienmee.JPG/960px-Hokkienmee.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Hokkienmee.JPG",
+     "credit": "Chensiyuan · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Hae_mee_prawn_noodle_sg.JPG/960px-Hae_mee_prawn_noodle_sg.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Hae_mee_prawn_noodle_sg.JPG",
+     "credit": "Chensiyuan · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-madamkwans",
+   "name": "Madam Kwan's (Sunway 163 Mall)",
+   "local_name": "Madam Kwan's, Sunway 163 Mall",
+   "address": "163 Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur",
+   "summary": "나시 르막(코코넛 밥) 등 말레이 가정식을 깔끔하게 내는 말레이시아 체인 식당.",
+   "info": [
+    {
+     "label": "대표 메뉴",
+     "value": "나시 르막 · 나시 볼라잉 · 첸돌"
+    }
+   ],
+   "good": [
+    "맵기가 적당해 처음 먹기 좋음"
+   ],
+   "caution": [],
+   "sources": [
+    {
+     "label": "Wikipedia · Nasi lemak",
+     "url": "https://en.wikipedia.org/wiki/Nasi_lemak"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Nasi_lemak.jpg/960px-Nasi_lemak.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nasi_lemak.jpg",
+     "credit": "Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/NasiLemak.JPG/960px-NasiLemak.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:NasiLemak.JPG",
+     "credit": "David (Kcdtsg) · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "나시 르막 (참고 사진)"
+  },
+  {
+   "id": "my-kwaichai",
+   "name": "콰이차이홍 (鬼仔巷) 벽화 골목",
+   "local_name": "Kwai Chai Hong 鬼仔巷",
+   "address": "Lorong Panggung, Chinatown, 50000 Kuala Lumpur",
+   "summary": "옛 차이나타운 생활을 그린 벽화로 되살린 뒷골목. 근처에서 러시아 화가 줄리아 볼치코바의 「The Goldsmith(금세공인)」 벽화도 볼 수 있습니다.",
+   "info": [
+    {
+     "label": "이름 뜻",
+     "value": "鬼仔巷 = ‘꼬마 도깨비 골목’ (옛날 골목을 뛰놀던 아이들)"
+    }
+   ],
+   "good": [
+    "낮에도 밤 조명도 사진 명소"
+   ],
+   "caution": [
+    "좁은 골목이라 붐비는 시간 피하기"
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Kwai_Chai_Hong_4.jpg/960px-Kwai_Chai_Hong_4.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kwai_Chai_Hong_4.jpg",
+     "credit": "Slleong · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Kwai_Chai_Hong%2C_Kuala_Lumpur_in_May_2020_01.jpg/960px-Kwai_Chai_Hong%2C_Kuala_Lumpur_in_May_2020_01.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kwai_Chai_Hong%2C_Kuala_Lumpur_in_May_2020_01.jpg",
+     "credit": "Renek78 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "my-pikwah",
+   "name": "Pik Wah Bar & Cafe 碧华楼",
+   "local_name": "Pik Wah Bar & Cafe 碧华楼",
+   "address": "Chinatown, 50000 Kuala Lumpur",
+   "summary": "콰이차이홍 근처 로컬 중식당. 구글 3.9였지만 저렴하고 만족스러웠던 곳 — ‘별점은 참고만’이라는 이번 여행의 교훈.",
+   "info": [
+    {
+     "label": "평점",
+     "value": "구글 3.9"
+    }
+   ],
+   "good": [
+    "가성비 좋은 한 끼"
+   ],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Petaling_Street%2C_Kuala_Lumpur%2C_24_March_2019.jpg/960px-Petaling_Street%2C_Kuala_Lumpur%2C_24_March_2019.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Petaling_Street%2C_Kuala_Lumpur%2C_24_March_2019.jpg",
+     "credit": "Alexey Komarov · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Petaling_Street%2C_Kuala_Lumpur_01.jpg/960px-Petaling_Street%2C_Kuala_Lumpur_01.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Petaling_Street%2C_Kuala_Lumpur_01.jpg",
+     "credit": "IQRemix · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "차이나타운"
+  },
+  {
+   "id": "my-huat",
+   "name": "Huat n Co.",
+   "local_name": "Huat n Co.",
+   "address": "Chinatown, 50000 Kuala Lumpur",
+   "summary": "차이나타운의 감성 카페. 난양식 아이스 커피와 코피오(블랙커피)를 마셨습니다.",
+   "info": [
+    {
+     "label": "가격",
+     "value": "난양 아이스 커피 5.9링깃 · 코피오 4.5링깃"
+    },
+    {
+     "label": "용어",
+     "value": "Kopi = 연유 커피 · Kopi-O = 블랙"
+    }
+   ],
+   "good": [
+    "더운 오후 쉬어 가기"
+   ],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Kwai_Chai_Hong_4.jpg/960px-Kwai_Chai_Hong_4.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kwai_Chai_Hong_4.jpg",
+     "credit": "Slleong · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Petaling_Street%2C_Kuala_Lumpur%2C_24_March_2019.jpg/960px-Petaling_Street%2C_Kuala_Lumpur%2C_24_March_2019.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Petaling_Street%2C_Kuala_Lumpur%2C_24_March_2019.jpg",
+     "credit": "Alexey Komarov · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "차이나타운"
+  },
+  {
+   "id": "my-163",
+   "name": "Sunway 163 Mall · 청학골",
+   "local_name": "Sunway 163 Mall",
+   "address": "163 Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur",
+   "summary": "몽키아라의 쇼핑몰. 한식 숯불구이 집 청학골에서 친구 부부와 마지막 저녁을 먹었습니다.",
+   "info": [
+    {
+     "label": "이번 여행",
+     "value": "10/11 점심(Madam Kwan's) · 10/12 저녁(청학골)"
+    }
+   ],
+   "good": [
+    "한식당·카페가 많음"
+   ],
+   "caution": [
+    "공항(KLIA)까지 그랩 약 1시간"
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Skyline_of_Mont%27_Kiara%2C_Feb_2022.jpg/960px-Skyline_of_Mont%27_Kiara%2C_Feb_2022.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Mont%27_Kiara%2C_Feb_2022.jpg",
+     "credit": "LegendaryLim · Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Skyline_of_Mont_Kiara%2C_Kuala_Lumpur.jpg/960px-Skyline_of_Mont_Kiara%2C_Kuala_Lumpur.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Mont_Kiara%2C_Kuala_Lumpur.jpg",
+     "credit": "Azreey · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "몽키아라"
+  },
+  {
+   "id": "my-seoul",
+   "name": "한강 · 성내천 산책",
+   "local_name": null,
+   "address": null,
+   "summary": "귀국한 날 저녁, 반려견 토리와 한강과 성내천을 걸었습니다.",
+   "info": [],
+   "good": [
+    "여행 후 일상으로 돌아오는 산책"
+   ],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Songpagu_from_South_end_of_Jamsil_Bridge.jpg/960px-Songpagu_from_South_end_of_Jamsil_Bridge.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Songpagu_from_South_end_of_Jamsil_Bridge.jpg",
+     "credit": "Wikimedia Commons"
+    }
+   ],
+   "photo_note": "잠실 한강"
   }
  ],
  "packingGroups": [
