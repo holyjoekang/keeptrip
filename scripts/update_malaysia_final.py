@@ -6,7 +6,7 @@
 import json
 
 TRIP = "trip-malaysia-2026"
-KL_HOTEL = ("Quill Residence KLCC", "Jalan Pinang, Kuala Lumpur City Centre, 50450 Kuala Lumpur")
+KL_HOTEL = ("Quill Residence KLCC Suites City Home", "Jalan Pinang, Kuala Lumpur City Centre, 50450 Kuala Lumpur")
 PG_HOTEL = ("Macalisterz George Town", "Jalan Macalister, George Town, 10400 Pulau Pinang")
 MK_HOTEL = ("Hyatt House Kuala Lumpur, Mont Kiara", "1 Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur")
 KLIA = ("Lapangan Terbang Antarabangsa Kuala Lumpur (KLIA)", "KLIA, 64000 Sepang, Selangor")
@@ -22,11 +22,11 @@ def st(time, title, cat, desc=None, local=None, addr=None, fee=None, rec=None, k
 
 DAYS = [
     dict(date="10월 6일", dow="화", city="쿠알라룸푸르", theme="KL 도착 · KLCC 체크인과 친구 부부 첫 만남",
-         hi=["인천 08:15 출발 → KUL 14:45 도착", "Quill Residence KLCC 체크인", "몽키아라 친구 집 저녁"],
+         hi=["인천 08:15 출발 → KUL 14:45 도착", "Quill Residence KLCC Suites City Home 체크인", "몽키아라 친구 집 저녁"],
          stops=[
              st("08:15", "인천 출발 (ICN → KUL)", "flight"),
              st("14:45", "쿠알라룸푸르 공항(KUL) 도착", "transit", "입국심사와 수하물 찾기", *KLIA),
-             st("16:30", "Quill Residence KLCC 체크인", "hotel", "트윈타워 근처 인피니티 풀 호텔 (3박)", *KL_HOTEL),
+             st("16:30", "Quill Residence KLCC Suites City Home 체크인", "hotel", "트윈타워 근처 인피니티 풀 호텔 (3박)", *KL_HOTEL),
              st("19:00", "몽키아라 친구 집에서 저녁", "food",
                 "1년째 KL에 교환교수로 머무는 친구 부부와 저녁. 몽키아라는 한국인이 많이 사는 동네",
                 "Mont Kiara", "Mont Kiara, 50480 Kuala Lumpur", "그랩 지갑 결제 시 3% 절약"),

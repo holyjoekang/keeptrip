@@ -2902,7 +2902,7 @@
    "theme": "KL 도착 · KLCC 체크인과 친구 부부 첫 만남",
    "day_highlights": [
     "인천 08:15 출발 → KUL 14:45 도착",
-    "Quill Residence KLCC 체크인",
+    "Quill Residence KLCC Suites City Home 체크인",
     "몽키아라 친구 집 저녁"
    ],
    "day_reflection": null
@@ -10809,14 +10809,14 @@
    "position": 2,
    "stop_key": null,
    "time": "16:30",
-   "title": "Quill Residence KLCC 체크인",
+   "title": "Quill Residence KLCC Suites City Home 체크인",
    "description": "트윈타워 근처 인피니티 풀 호텔 (3박)",
    "category": "hotel",
    "fee_tip": null,
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
-   "local_name": "Quill Residence KLCC",
+   "local_name": "Quill Residence KLCC Suites City Home",
    "address": "Jalan Pinang, Kuala Lumpur City Centre, 50450 Kuala Lumpur",
    "guide_id": null
   },
@@ -10852,7 +10852,7 @@
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
-   "local_name": "Quill Residence KLCC",
+   "local_name": "Quill Residence KLCC Suites City Home",
    "address": "Jalan Pinang, Kuala Lumpur City Centre, 50450 Kuala Lumpur",
    "guide_id": null
   },
@@ -10987,7 +10987,7 @@
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
-   "local_name": "Quill Residence KLCC",
+   "local_name": "Quill Residence KLCC Suites City Home",
    "address": "Jalan Pinang, Kuala Lumpur City Centre, 50450 Kuala Lumpur",
    "guide_id": null
   },
@@ -11041,7 +11041,7 @@
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
-   "local_name": "Quill Residence KLCC",
+   "local_name": "Quill Residence KLCC Suites City Home",
    "address": "Jalan Pinang, Kuala Lumpur City Centre, 50450 Kuala Lumpur",
    "guide_id": null
   },
@@ -11196,7 +11196,7 @@
    "smart_tip": null,
    "docent": null,
    "is_recommended": null,
-   "local_name": "Quill Residence KLCC",
+   "local_name": "Quill Residence KLCC Suites City Home",
    "address": "Jalan Pinang, Kuala Lumpur City Centre, 50450 Kuala Lumpur",
    "guide_id": null
   },
