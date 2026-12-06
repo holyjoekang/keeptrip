@@ -1,0 +1,25 @@
+name: Keep family UI QA
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund --legacy-peer-deps
+      - run: npx vite build
+      - name: Test UI and navigation
+        run: |
+          npm install --prefix "$RUNNER_TEMP/keep-ui" --no-save playwright@1.56.1
+          npx vite preview --host 127.0.0.1 --port 4173 >"$RUNNER_TEMP/ui-server.log" 2>&1 &
+          for attempt in {1..30}; do curl -fsS http://127.0.0.1:4173/ -o /dev/null && break; sleep 1; done
+          NODE_PATH="$RUNNER_TEMP/keep-ui/node_modules" node scripts/qa-family-ui.cjs

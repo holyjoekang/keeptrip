@@ -68,7 +68,7 @@ const TripList: React.FC<TripHomeProps & { section?: string }> = ({ trips, lastT
       {/* Header */}
       <div className="flex flex-col md:flex-row items-start md:items-end justify-between gap-3 mb-5 md:mb-7">
         <div>
-          <div className="md:hidden mb-3 flex items-center justify-between gap-2">
+          <div className="mb-3 flex items-center justify-between gap-4">
             <KeepTripLogo size="md" />
             <Keep121Link />
           </div>
@@ -99,6 +99,7 @@ const TripList: React.FC<TripHomeProps & { section?: string }> = ({ trips, lastT
         {trips.map((trip) => (
           <button
             key={trip.id}
+            aria-label={trip.title + " 일정 보기"}
             onClick={() => onEnterTrip(trip.id)}
             className="flex flex-col items-center text-center active:scale-95 transition-transform"
           >
@@ -132,7 +133,8 @@ const TripList: React.FC<TripHomeProps & { section?: string }> = ({ trips, lastT
               key={trip.id}
               role="button"
               tabIndex={0}
-              onClick={() => onEnterTrip(trip.id)}
+              aria-label={trip.title + " 일정 보기"}
+            onClick={() => onEnterTrip(trip.id)}
               onKeyDown={(e) => {
                 if (e.key === 'Enter' || e.key === ' ') {
                   e.preventDefault();

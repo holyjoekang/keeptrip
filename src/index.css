@@ -1,9 +1,8 @@
 @import "tailwindcss";
-@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;700;800&family=IBM+Plex Sans+KR:wght@300;400;500;600;700&display=swap");
 
 @theme {
-  --font-brand: 'Bricolage Grotesque', sans-serif;
-  --font-body: 'IBM Plex Sans KR', 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-brand: var(--keep-ui-font);
+  --font-body: var(--keep-ui-font);
   --color-brand-indigo: #1E2856;
   --color-brand-dawn: #EFA03D;
   --color-brand-pasture: #27AE60;
@@ -12,11 +11,12 @@
 }
 
 :root {
-  font-family: 'IBM Plex Sans KR', 'Pretendard', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --keep-ui-font: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "맑은 고딕", Arial, sans-serif;
+  font-family: var(--keep-ui-font);
 }
 
 body {
-  font-family: 'IBM Plex Sans KR', 'Pretendard', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--keep-ui-font);
   background-color: #F4F6F8;
   color: #111827;
   -webkit-font-smoothing: antialiased;
