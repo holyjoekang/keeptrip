@@ -29,7 +29,7 @@ export const DesktopNav: React.FC<DesktopNavProps> = ({
   return (
     <header className="hidden md:block sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-2xs">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 lg:h-18 gap-2">
+        <div className="flex flex-wrap items-center justify-between gap-2 py-2 xl:h-18 xl:flex-nowrap xl:py-0">
           {/* Left: Brand Logo & Current Trip Switcher */}
           <div className="flex items-center gap-2.5 lg:gap-4 shrink-0">
             <Keep121Link />
@@ -52,7 +52,7 @@ export const DesktopNav: React.FC<DesktopNavProps> = ({
           </div>
 
           {/* Center: 4 Experience Tabs */}
-          <nav className="flex items-center gap-1 bg-slate-100 p-1 lg:p-1.5 rounded-2xl border border-slate-200/80 shrink-0">
+          <nav aria-label="여행 메뉴" className="order-last flex w-full justify-evenly xl:order-none xl:w-auto items-center gap-1 bg-slate-100 p-1 lg:p-1.5 rounded-2xl border border-slate-200/80 shrink-0">
             <button
               onClick={() => onTabChange('overview')}
               className={`px-2.5 lg:px-4 py-1.5 lg:py-2 rounded-xl text-xs font-extrabold flex items-center gap-1.5 lg:gap-2 transition-all whitespace-nowrap ${
