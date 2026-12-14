@@ -52,6 +52,13 @@ async function navigation(page) {
     await page.waitForURL('**/#trip=*');
     await page.locator('.kh-scene').waitFor({ state: 'detached' });
     assert.equal(await page.locator('.kh-scene').count(), 0, 'Scene must unmount when opening an itinerary');
+    const destination = await page.evaluate(() => ({
+      width: document.documentElement.clientWidth,
+      contentWidth: document.documentElement.scrollWidth,
+      overflowing: [...document.querySelectorAll('body *')].filter(element => element.getBoundingClientRect().right > document.documentElement.clientWidth + 2).slice(0, 8).map(element => ({ tag: element.tagName, className: element.className, right: element.getBoundingClientRect().right }))
+    }));
+    await page.screenshot({ path: path.join(output, `trip-itinerary-${page.viewportSize().width}.png`), animations: 'disabled' });
+    assert(destination.contentWidth <= destination.width + 2, 'Itinerary overflow: ' + JSON.stringify(destination));
     await page.goBack();
     await page.getByRole('heading', { name: '나의 여행 일정' }).waitFor();
   }
