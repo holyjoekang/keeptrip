@@ -51,11 +51,11 @@
 .trip-holiday-description { max-width: 340px; margin: 0; color: #586c62; font-size: 15px; line-height: 1.85; word-break: keep-all; }
 .trip-holiday-details { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 21px; }
 .trip-holiday-details span { padding: 6px 10px; border: 1px solid #cbd9cc; border-radius: 7px; background: #ffffff80; color: #52685b; font-size: 11px; font-weight: 650; }
-.trip-holiday .kh-scene { --kh-scene-height: 360px; border-radius: 23px; }
+.trip-holiday .kh-scene { --kh-scene-height: 420px; border-radius: 23px; }
 .trip-holiday-caption { margin: 7px 0 0; text-align: center; color: #728276; font-size: 10px; letter-spacing: .13em; }
 @media (max-width: 900px) {
   .trip-holiday { padding: 14px 14px 14px 24px; }
-  .trip-holiday .kh-scene { --kh-scene-height: 300px; }
+  .trip-holiday .kh-scene { --kh-scene-height: 360px; }
   .trip-holiday h2 { font-size: 33px; }
   .trip-holiday-description { font-size: 14px; }
 }
@@ -67,7 +67,7 @@
   .trip-holiday-description { font-size: 13px; line-height: 1.7; }
   .trip-holiday-details { margin-top: 14px; gap: 6px; }
   .trip-holiday-details span { padding: 4px 8px; font-size: 10px; }
-  .trip-holiday .kh-scene { --kh-scene-height: 265px; border-radius: 18px; }
+  .trip-holiday .kh-scene { --kh-scene-height: 340px; border-radius: 18px; }
 }
 @media print {
   .trip-holiday { display: none; }

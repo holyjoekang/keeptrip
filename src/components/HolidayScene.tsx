@@ -9,7 +9,7 @@ export function HolidayScene() {
     if (!element) return;
     let active = true;
     let dispose: (() => void) | undefined;
-    const moduleUrl = `${import.meta.env.BASE_URL}assets/js/holiday-3d.js?v=20261214`;
+    const moduleUrl = `${import.meta.env.BASE_URL}assets/js/holiday-3d.js?v=snowglobe-20261215`;
 
     import(/* @vite-ignore */ moduleUrl)
       .then((module) => {
@@ -23,7 +23,7 @@ export function HolidayScene() {
   }, []);
 
   return (
-    <div ref={sceneRef} className="kh-scene" data-holiday-scene="trip" role="group" aria-label="크리스마스 트리와 여행 선물로 꾸민 KeepTrip 겨울 마을">
+    <div ref={sceneRef} className="kh-scene" data-holiday-scene="trip" role="group" aria-label="눈 내리는 유리 스노볼과 산타·루돌프 썰매로 꾸민 KeepTrip 크리스마스">
       <div className="kh-fallback" aria-hidden="true">
         <span className="kh-fallback-star">✦</span>
         <span className="kh-fallback-tree" />
