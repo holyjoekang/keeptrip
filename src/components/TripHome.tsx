@@ -4,6 +4,8 @@ import { TripData, DestinationType } from '../types/travel';
 import { KeepTripLogo } from './KeepTripLogo';
 import { Keep121Link } from './Keep121Link';
 import { FontSizeControl } from './FontSizeControl';
+import { HolidayScene } from './HolidayScene';
+import './HolidayLanding.css';
 
 export const DEST_META: Record<DestinationType, { flag: string; label: string; grad: string }> = {
   CN: { flag: '🇨🇳', label: '중국', grad: 'from-red-500 to-amber-500' },
@@ -91,6 +93,19 @@ const TripList: React.FC<TripHomeProps & { section?: string }> = ({ trips, lastT
         </button>
         </div>
       </div>
+
+      <section className="trip-holiday" aria-labelledby="trip-holiday-title">
+        <div className="trip-holiday-copy">
+          <p className="trip-holiday-kicker"><span aria-hidden="true">✦</span> CHRISTMAS EDITION · KEEPTRIP</p>
+          <h2 id="trip-holiday-title">일상의 쉼표,<br /><span>크리스마스의 설렘.</span></h2>
+          <p className="trip-holiday-description">이번 겨울의 여행을 준비하고, 함께한 소중한 순간을 오래 간직하세요.</p>
+          <div className="trip-holiday-details" aria-label="여행을 함께하는 기능"><span>여행 일정</span><span>장소별 해설</span><span>추억 기록</span></div>
+        </div>
+        <div className="trip-holiday-visual">
+          <HolidayScene />
+          <p className="trip-holiday-caption" lang="en">EVERY TRIP, KEPT.</p>
+        </div>
+      </section>
 
       </>)}
 
