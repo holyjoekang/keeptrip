@@ -4,7 +4,7 @@ import { TripData, DestinationType } from '../types/travel';
 import { KeepTripLogo } from './KeepTripLogo';
 import { Keep121Link } from './Keep121Link';
 import { FontSizeControl } from './FontSizeControl';
-import { HolidayScene } from './HolidayScene';
+import { HolidayScene, useSunrise } from './HolidayScene';
 import './HolidayLanding.css';
 
 export const DEST_META: Record<DestinationType, { flag: string; label: string; grad: string }> = {
@@ -59,6 +59,7 @@ interface TripHomeProps {
 }
 
 const TripList: React.FC<TripHomeProps & { section?: string }> = ({ trips, lastTripId, onEnterTrip, onOpenCustomModal, section }) => {
+  const edition = useSunrise();
   return (
     <div className={`w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 ${section ? 'pt-2 pb-16 border-t border-slate-200' : 'pt-5 md:pt-8 pb-10'}`}>
       {section ? (
@@ -94,18 +95,15 @@ const TripList: React.FC<TripHomeProps & { section?: string }> = ({ trips, lastT
         </div>
       </div>
 
-      <section className="trip-holiday" aria-labelledby="trip-holiday-title">
+      {edition && <section data-edition={edition} className="trip-holiday" aria-labelledby="trip-holiday-title">
         <div className="trip-holiday-copy">
-          <p className="trip-holiday-kicker"><span aria-hidden="true">✦</span> CHRISTMAS EDITION · KEEPTRIP</p>
-          <h2 id="trip-holiday-title">일상의 쉼표,<br /><span>크리스마스의 설렘.</span></h2>
-          <p className="trip-holiday-description">이번 겨울의 여행을 준비하고, 함께한 소중한 순간을 오래 간직하세요.</p>
+          <p className="trip-holiday-kicker">{edition}</p>
+          <h2 id="trip-holiday-title">새로운 해,<br /><span>새로운 여행의 시작.</span></h2>
+          <p className="trip-holiday-description">다음 여행을 계획하고, 함께한 순간을 기록하세요.</p>
           <div className="trip-holiday-details" aria-label="여행을 함께하는 기능"><span>여행 일정</span><span>장소별 해설</span><span>추억 기록</span></div>
         </div>
-        <div className="trip-holiday-visual">
-          <HolidayScene />
-          <p className="trip-holiday-caption" lang="en">EVERY TRIP, KEPT.</p>
-        </div>
-      </section>
+        <HolidayScene />
+      </section>}
 
       </>)}
 
