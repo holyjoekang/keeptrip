@@ -37,3 +37,9 @@
 
 ### Keep121 맞춤 제안 일정 (2027)
 `src/data/proposalTrips.ts` — keep121.co.kr 맞춤 제안의 모든 일정을 KeepTrip 일정으로 담았습니다: WYD 서울 2027, 제주(중국인 단체 · 수학여행), 일산동중학교(연간 · 경주 수학여행), 갈릴리여행사 성지순례, SaGA 일터선교 비전트립, SaGA 레거시아카데미(워커톤 · 나가사키 · 강화 · 공주 · 양재천 · 신안 · 안동 · 고성 · 세미나). 확정 전 일정은 '(안)' '(예시)' '(일정 조정 중)'으로 표시합니다. 국내 일정은 목적지 `KR`로 해외결제 수수료 · eSIM 계산을 건너뜁니다.
+
+## 연말연시 첫 화면
+
+한국 시간 2026년 12월 20일부터 연말 인사를, 2027년 1월 1일부터 새해 인사를 보여주며 1월 16일에 기본 화면으로 돌아갑니다. 열린 탭과 복귀한 탭 모두 날짜를 다시 확인합니다. 로컬 서버에서 `node scripts/qa-holiday-ui.cjs`로 전환, 화면 폭과 이동을 검증합니다.
+
+[Sunrise in Diani.jpg](https://commons.wikimedia.org/wiki/File:Sunrise_in_Diani.jpg) · DSH25 · [CC BY-SA 4.0 조건](https://creativecommons.org/licenses/by-sa/4.0/). 원본을 축소해 WebP로 변환했고 화면 비율에 따라 일부만 표시합니다.
