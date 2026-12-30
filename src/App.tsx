@@ -95,12 +95,32 @@ export default function App() {
   const [isMenuOpen, setIsMenuOpen] = useState<boolean>(false);
   const [isAdvisorOpen, setIsAdvisorOpen] = useState<boolean>(false);
   const [isCustomModalOpen, setIsCustomModalOpen] = useState<boolean>(false);
-  const [activeDocentSpot, setActiveDocentSpot] = useState<ItineraryStop | null>(null);
+  const [docentStopIdx, setDocentStopIdx] = useState<number | null>(null);
+  const [lastViewedStopIdx, setLastViewedStopIdx] = useState<number | null>(null);
   const [activeTaxiSpot, setActiveTaxiSpot] = useState<ItineraryStop | null>(null);
   const [currentRecordingSpotTitle, setCurrentRecordingSpotTitle] = useState<string>('');
 
   // Active Trip
   const activeTrip = trips.find((t) => t.id === selectedTripId) || trips[0];
+
+  // 장소 안내: 열 때 방문 기록을 하나 쌓아, 휴대폰 '뒤로'를 눌러도 그 날 일정으로 돌아온다
+  const docentDay = activeTrip.days[Math.max(0, Math.min(dayIndex, activeTrip.days.length - 1))];
+  const showDocent = (i: number) => { setDocentStopIdx(i); setLastViewedStopIdx(i); };
+  const openDocent = (stop: ItineraryStop) => {
+    const i = docentDay?.stops.indexOf(stop) ?? -1;
+    if (i < 0) return;
+    history.pushState({ ktSpot: true }, '');
+    showDocent(i);
+  };
+  const closeDocent = () => {
+    setDocentStopIdx(null);
+    if (history.state?.ktSpot) history.back();
+  };
+  useEffect(() => {
+    const onPop = () => setDocentStopIdx(null);
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
 
   // Checklist state
   const [checklists, setChecklists] = useState<Record<string, ChecklistItem[]>>(() => {
@@ -269,6 +289,7 @@ export default function App() {
             onStartToday={() => setActiveTab('today')}
             onOpenDay={(i) => {
               setDayIndex(i);
+              setLastViewedStopIdx(null);
               setActiveTab('today');
               window.scrollTo(0, 0);
             }}
@@ -281,13 +302,14 @@ export default function App() {
           <TodayScreen
             key={activeTrip.id}
             trip={activeTrip}
-            onOpenDocent={(stop) => setActiveDocentSpot(stop)}
+            onOpenDocent={openDocent}
+            lastViewedStopIdx={docentStopIdx === null ? lastViewedStopIdx : null}
             onOpenTaxiAddress={(stop) => setActiveTaxiSpot(stop)}
             onOpenMenu={() => setIsMenuOpen(true)}
             onOpenAdvisor={() => setIsAdvisorOpen(true)}
             onGoToVoiceRecord={handleGoToVoiceRecordFromDocent}
             dayIndex={dayIndex}
-            onDayChange={setDayIndex}
+            onDayChange={(i) => { setDayIndex(i); setLastViewedStopIdx(null); }}
           />
         )}
 
@@ -330,9 +352,12 @@ export default function App() {
 
         {/* Modals */}
         <SpotDocentModal
-          isOpen={!!activeDocentSpot}
-          spot={activeDocentSpot}
-          onClose={() => setActiveDocentSpot(null)}
+          isOpen={docentStopIdx !== null}
+          spot={docentStopIdx === null ? null : docentDay?.stops[docentStopIdx] ?? null}
+          dayNumber={docentDay?.dayNumber}
+          position={docentStopIdx === null ? undefined : { index: docentStopIdx, total: docentDay?.stops.length ?? 0 }}
+          onMove={showDocent}
+          onClose={closeDocent}
           onGoToVoiceRecord={handleGoToVoiceRecordFromDocent}
         />
 
