@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Menu, Navigation, Car, AlertCircle, CheckCircle, Volume2, Sparkles, MapPin, Star, BookOpen, Camera, Play, Pause } from 'lucide-react';
 import { TripData, ItineraryStop } from '../types/travel';
 import { KeepTripLogo } from './KeepTripLogo';
@@ -14,6 +14,7 @@ interface TodayScreenProps {
   onGoToVoiceRecord?: (spotTitle: string) => void;
   dayIndex: number;
   onDayChange: (i: number) => void;
+  lastViewedStopIdx?: number | null; // 장소 안내에서 막 돌아온 일정
 }
 
 export const TodayScreen: React.FC<TodayScreenProps> = ({
@@ -24,8 +25,14 @@ export const TodayScreen: React.FC<TodayScreenProps> = ({
   onOpenAdvisor,
   onGoToVoiceRecord,
   dayIndex: dayIndexProp,
-  onDayChange
+  onDayChange,
+  lastViewedStopIdx = null
 }) => {
+  const viewedRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (lastViewedStopIdx !== null) viewedRef.current?.scrollIntoView({ block: 'center' });
+  }, [lastViewedStopIdx]);
+
   const dayIndex = Math.max(0, Math.min(dayIndexProp, trip.days.length - 1));
   const setDayIndex = onDayChange;
   const activeDay = trip.days[dayIndex] || trip.days[0];
@@ -223,8 +230,9 @@ export const TodayScreen: React.FC<TodayScreenProps> = ({
                   return (
                     <div
                       key={idx}
+                      ref={idx === lastViewedStopIdx ? viewedRef : undefined}
                       onClick={() => onOpenDocent(stop)}
-                      className="py-3.5 flex items-center justify-between gap-3 cursor-pointer hover:bg-slate-50 rounded-xl px-2.5 transition-colors"
+                      className={`py-3.5 flex items-center justify-between gap-3 cursor-pointer rounded-xl px-2.5 transition-colors ${idx === lastViewedStopIdx ? 'bg-[#EFA03D]/15' : 'hover:bg-slate-50'}`}
                     >
                       <div className="flex items-center gap-3 min-w-0">
                         <span className="text-xs font-bold text-slate-500 w-12 shrink-0">

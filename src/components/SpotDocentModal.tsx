@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { driverPhrase, copyLabel } from '../utils/localLang';
-import { ArrowLeft, Camera, Mic, Car, Copy, Check, ThumbsUp, AlertTriangle, ExternalLink } from 'lucide-react';
+import { ArrowLeft, Camera, Mic, ChevronLeft, ChevronRight, List, Car, Copy, Check, ThumbsUp, AlertTriangle, ExternalLink } from 'lucide-react';
 import { ItineraryStop } from '../types/travel';
 import { loadSupplementalPhotos } from '../utils/supplementalGuide';
 import { getSpotGuide, getTaxiAddress, photoUrl } from '../utils/spotGuide';
@@ -10,18 +10,25 @@ interface SpotDocentModalProps {
   onClose: () => void;
   spot: ItineraryStop | null;
   onGoToVoiceRecord: (spotTitle: string) => void;
+  dayNumber?: number;
+  position?: { index: number; total: number };
+  onMove?: (index: number) => void;
 }
 
-export const SpotDocentModal: React.FC<SpotDocentModalProps> = ({ isOpen, onClose, spot, onGoToVoiceRecord }) => {
+export const SpotDocentModal: React.FC<SpotDocentModalProps> = ({ isOpen, onClose, spot, onGoToVoiceRecord, dayNumber, position, onMove }) => {
   const [copied, setCopied] = useState(false);
   const [bigTaxi, setBigTaxi] = useState(false);
   const [photoIdx, setPhotoIdx] = useState(0);
+  const bodyRef = useRef<HTMLDivElement>(null);
+  const stripRef = useRef<HTMLDivElement>(null);
 
   const [extraPhotos, setExtraPhotos] = useState<NonNullable<ReturnType<typeof getSpotGuide>>['photos']>([]);
   const [photoLoading, setPhotoLoading] = useState(false);
   const [failedPhotos, setFailedPhotos] = useState<string[]>([]);
   useEffect(() => {
     let active = true;
+    setBigTaxi(false); setCopied(false);
+    bodyRef.current?.scrollTo(0, 0); stripRef.current?.scrollTo(0, 0);
     setExtraPhotos([]); setFailedPhotos([]); setPhotoIdx(0); setPhotoLoading(false);
     if (isOpen && spot && !spot.guideId) {
       setPhotoLoading(true);
@@ -53,27 +60,32 @@ export const SpotDocentModal: React.FC<SpotDocentModalProps> = ({ isOpen, onClos
     setTimeout(() => setCopied(false), 2000);
   };
 
+  const dayLabel = dayNumber ? `DAY ${dayNumber} 일정` : '일정';
+  const move = (d: number) => position && onMove?.(position.index + d);
+
   const close = () => { setPhotoIdx(0); setBigTaxi(false); onClose(); };
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center sm:p-6 bg-black/60 backdrop-blur-xs">
       <div className="w-full max-w-xl lg:max-w-2xl h-full sm:h-[90vh] sm:rounded-3xl bg-white flex flex-col overflow-hidden shadow-2xl relative">
         <div className="shrink-0 h-14 px-2 flex items-center gap-2 border-b border-slate-200 bg-white">
-          <button onClick={close} className="w-10 h-10 rounded-full flex items-center justify-center text-[#1E2856] hover:bg-slate-100" aria-label="뒤로">
-            <ArrowLeft className="w-5 h-5 stroke-[2.5]" />
+          <button onClick={close} className="shrink-0 h-10 pl-2.5 pr-3.5 rounded-full flex items-center gap-1 bg-[#1E2856]/10 text-[#1E2856] text-xs font-extrabold whitespace-nowrap hover:bg-[#1E2856]/15" aria-label={`${dayLabel}으로 돌아가기`}>
+            <ArrowLeft className="w-4 h-4 stroke-[2.5]" />
+            {dayLabel}
           </button>
           <div className="min-w-0 flex-1">
             <div className="text-[11px] font-semibold text-slate-400 leading-none">
-              장소 안내{spot.time && spot.time !== '-' ? ` · ${spot.time}` : ''}
+              장소 안내{spot.time && spot.time !== '-' ? ` · ${spot.time}` : ''}{position ? ` · ${position.index + 1}/${position.total}` : ''}
             </div>
             <div className="text-sm font-extrabold text-[#111827] truncate mt-0.5">{cleanTitle}</div>
           </div>
         </div>
 
-        <div className="flex-1 overflow-y-auto">
+        <div ref={bodyRef} className="flex-1 overflow-y-auto">
           {photos.length > 0 && (
             <div className="relative bg-slate-900">
               <div
+                ref={stripRef}
                 className="flex overflow-x-auto snap-x snap-mandatory"
                 style={{ scrollbarWidth: 'none' }}
                 onScroll={(e) => {
@@ -221,7 +233,21 @@ export const SpotDocentModal: React.FC<SpotDocentModalProps> = ({ isOpen, onClos
           </div>
         </div>
 
-        <div className="p-3 bg-white border-t border-slate-200 grid grid-cols-2 gap-3 shrink-0">
+        <div className="px-3 pt-3 bg-white border-t border-slate-200 flex gap-2 shrink-0">
+          <button type="button" onClick={() => move(-1)} disabled={!position || position.index <= 0}
+            className="shrink-0 h-12 pl-2 pr-3 rounded-xl border border-slate-300 text-[#1E2856] text-xs sm:text-sm font-bold flex items-center gap-0.5 disabled:opacity-35" aria-label="이전 장소">
+            <ChevronLeft className="w-4 h-4" />이전
+          </button>
+          <button type="button" onClick={close}
+            className="flex-1 min-w-0 h-12 rounded-xl bg-[#1E2856] text-white text-sm font-extrabold flex items-center justify-center gap-2 whitespace-nowrap">
+            <List className="w-4 h-4 shrink-0" />{dayLabel} 목록
+          </button>
+          <button type="button" onClick={() => move(1)} disabled={!position || position.index >= position.total - 1}
+            className="shrink-0 h-12 pl-3 pr-2 rounded-xl border border-slate-300 text-[#1E2856] text-xs sm:text-sm font-bold flex items-center gap-0.5 disabled:opacity-35" aria-label="다음 장소">
+            다음<ChevronRight className="w-4 h-4" />
+          </button>
+        </div>
+        <div className="px-3 pt-2 pb-3 bg-white grid grid-cols-2 gap-3 shrink-0">
           <button
             type="button"
             onClick={() => { onGoToVoiceRecord(cleanTitle); close(); }}
