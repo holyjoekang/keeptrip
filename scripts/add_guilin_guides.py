@@ -66,12 +66,13 @@ MAP = {1: "icn out kwl hotelg", 2: "breakfast elephant diecai noodle yushan yaos
 
 
 def src(name):
+    """Commons 원본 썸네일 주소 (내장 사진을 다시 받을 때 사용)."""
     h = hashlib.md5(name.encode()).hexdigest()
     return f"https://upload.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{name}/960px-{name if len(name.encode()) <= 160 else 'thumbnail.jpg'}"
 
 
 def sql():
-    """사진은 [파일 이름, 출처]만 보내고 주소는 DB에서 md5로 조립(src()와 같은 규칙)."""
+    """사진은 앱에 내장한 public/spots/gl-<장소>-<순번>.jpg (중국 현지·오프라인용)."""
     links = [(d, i, k) for d, ks in MAP.items() for i, k in enumerate(ks.split())]
     assert len(links) == 44 and {l[2] for l in links} == set(GUIDES) and all(PH[k] for k in GUIDES)
     rows = [[k, g["name"], g["local_name"], g["address"], g["summary"], [[x["label"], x["value"]] for x in g["info"]],
@@ -83,7 +84,7 @@ up as (insert into spot_guides (id,{','.join(cols)})
 select 'gl-'||(e->>0),e->>1,nullif(e->>2,''),nullif(e->>3,''),e->>4,
  coalesce((select jsonb_agg(jsonb_build_object('label',x->>0,'value',x->>1) order by o) from jsonb_array_elements(e->5) with ordinality t(x,o)),'[]'),
  '[]'::jsonb,e->6,'[]'::jsonb,
- (select jsonb_agg(jsonb_build_object('src','https://upload.wikimedia.org/wikipedia/commons/thumb/'||left(md5(x->>0),1)||'/'||left(md5(x->>0),2)||'/'||(x->>0)||'/960px-'||case when octet_length(x->>0)<=160 then x->>0 else 'thumbnail.jpg' end,
+ (select jsonb_agg(jsonb_build_object('src','spots/gl-'||(e->>0)||'-'||o||'.jpg',
   'page','https://commons.wikimedia.org/wiki/File:'||(x->>0),'credit',(x->>1)||' · Wikimedia Commons') order by o) from jsonb_array_elements(e->8) with ordinality t(x,o)),
  e->>7 from r
 on conflict (id) do update set {','.join(f'{c}=excluded.{c}' for c in cols)} returning id)
@@ -94,7 +95,7 @@ select count(*) stops,count(guide_id) linked,(select md5(string_agg(id||name||su
 
 
 def digest():
-    return hashlib.md5("|".join(f"gl-{k}{g['name']}{g['summary']}{g['local_name']}{src(PH[k][0][0])}"
+    return hashlib.md5("|".join(f"gl-{k}{g['name']}{g['summary']}{g['local_name']}spots/gl-{k}-1.jpg"
                                 for k, g in sorted(GUIDES.items())).encode()).hexdigest()
 
 
