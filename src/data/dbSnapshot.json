@@ -1,6 +1,54 @@
 {
  "trips": [
   {
+   "id": "trip-guilin-2027",
+   "title": "계림·양삭 산수 여행 4박 6일",
+   "subtitle": "계림 2박 · 양삭 2박 · 하나투어 Semi-프리미엄 (쇼핑·옵션·팁 없음)",
+   "date_range": "2027.04.24 (토) – 04.29 (목)",
+   "duration_text": "4박 6일",
+   "party_text": "부모님과 함께 · 하나투어 단체 패키지 (현지 투어매니저)",
+   "destination_type": "CN",
+   "hero_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lijiang_river%2C_Guangxi%2C_China.jpg?width=1600",
+   "default_budget_krw": 1199000,
+   "key_rules": [
+    {
+     "tag": "입국",
+     "title": "온라인 입국신고서 · QR 저장",
+     "description": "하나투어 안내: 중국 입국 시 온라인 입국신고서가 필수이고 입국 90일 전부터 작성할 수 있습니다. 완료 QR을 캡처해 두세요."
+    },
+    {
+     "tag": "입국",
+     "title": "무비자 30일",
+     "description": "하나투어 안내 기준 한국인 무비자 30일 입국. 출발 전 다시 확인하고 여권 6개월 이상 남았는지 보세요."
+    },
+    {
+     "tag": "항공",
+     "title": "밤 비행기 · 기내식 유료",
+     "description": "제주항공 7C8611/7C8612 왕복 야간편. 기내식이 포함되지 않아 간단한 간식을 챙기면 좋습니다."
+    },
+    {
+     "tag": "결제",
+     "title": "알리페이 200위안 룰",
+     "description": "알리페이에 해외카드 연결 시 200위안 초과 결제는 3% 수수료. 큰 금액은 나눠서."
+    },
+    {
+     "tag": "통신",
+     "title": "로밍형 eSIM",
+     "description": "카카오톡·구글은 현지 망에서 막힙니다. 로밍형 eSIM을 쓰세요."
+    },
+    {
+     "tag": "준비물",
+     "title": "야외 공연용 겉옷",
+     "description": "인상유삼저는 강 위 야외 공연이라 밤에 쌀쌀할 수 있습니다. 얇은 겉옷을 챙기세요."
+    }
+   ],
+   "best_moments": null,
+   "initial_voice_notes": null,
+   "source_url": "https://www.hanatour.com/trp/pkg/CHPC0PKG0200M200?pkgCd=CGP1062704247C1",
+   "sort_order": -1,
+   "updated_at": "2026-12-29T22:57:51.985099+00:00"
+  },
+  {
    "id": "trip-china-2026",
    "title": "중국 서부 미식·백주·문화 탐방",
    "subtitle": "충칭 2박 · 청두 2박 (SNU EMBA 4인 여정)",
@@ -2690,6 +2738,94 @@
    "theme": "반납 · 순례 기록집",
    "day_highlights": [
     "기록집"
+   ],
+   "day_reflection": null
+  },
+  {
+   "trip_id": "trip-guilin-2027",
+   "day_number": 1,
+   "date": "4월 24일",
+   "day_of_week": "토",
+   "city": "인천 → 계림 (Guilin)",
+   "theme": "밤 비행기로 계림 도착",
+   "day_highlights": [
+    "18:55 인천공항 T1 3층 14번 출입문 미팅",
+    "7C8611 인천 21:55 → 계림 01:10 (+1)",
+    "현지 투어매니저 공항 미팅",
+    "기내식 불포함 (유료)"
+   ],
+   "day_reflection": null
+  },
+  {
+   "trip_id": "trip-guilin-2027",
+   "day_number": 2,
+   "date": "4월 25일",
+   "day_of_week": "일",
+   "city": "계림 (Guilin)",
+   "theme": "계림 시내 명소와 요산 케이블카",
+   "day_highlights": [
+    "상비산 · 첩채산 · 우산공원",
+    "요산 케이블카 (스페셜 포함)",
+    "전신마사지 약 1시간",
+    "일월쌍탑 야경"
+   ],
+   "day_reflection": null
+  },
+  {
+   "trip_id": "trip-guilin-2027",
+   "day_number": 3,
+   "date": "4월 26일",
+   "day_of_week": "월",
+   "city": "계림 → 양삭 (Yangshuo)",
+   "theme": "정강왕성을 보고 양삭으로",
+   "day_highlights": [
+    "칠성공원 · 정강왕성",
+    "세외도원",
+    "서가 재래시장",
+    "우룡하 야경 뗏목"
+   ],
+   "day_reflection": null
+  },
+  {
+   "trip_id": "trip-guilin-2027",
+   "day_number": 4,
+   "date": "4월 27일",
+   "day_of_week": "화",
+   "city": "양삭 (Yangshuo)",
+   "theme": "이강유람과 인상유삼저 공연",
+   "day_highlights": [
+    "이강유람 양삭 코스 1시간 30분",
+    "대용수 · 십리화랑 · 은자암 동굴",
+    "인상유삼저 VIP석 공연",
+    "특식 맥주어 · 소고기 샤브샤브"
+   ],
+   "day_reflection": null
+  },
+  {
+   "trip_id": "trip-guilin-2027",
+   "day_number": 5,
+   "date": "4월 28일",
+   "day_of_week": "수",
+   "city": "양삭 → 계림 (Guilin)",
+   "theme": "상공산 전망 후 계림 야경, 밤 출국",
+   "day_highlights": [
+    "상공산 전망대",
+    "동서항 · 정양 보행거리",
+    "양강사호 야경 유람선",
+    "계림 공항 이동 (기내숙박)"
+   ],
+   "day_reflection": null
+  },
+  {
+   "trip_id": "trip-guilin-2027",
+   "day_number": 6,
+   "date": "4월 29일",
+   "day_of_week": "목",
+   "city": "계림 → 인천",
+   "theme": "새벽 비행기로 귀국",
+   "day_highlights": [
+    "7C8612 계림 02:10 → 인천 06:40",
+    "조식 기내 불포함"
    ],
    "day_reflection": null
   },
@@ -10245,6 +10381,798 @@
    "guide_id": null
   },
   {
+   "id": 580,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 1,
+   "position": 0,
+   "stop_key": "trip-guilin-2027-1-0",
+   "time": "18:55",
+   "title": "인천공항 T1 하나투어 미팅",
+   "description": "3층 출국장 14번 출입문(N카운터 옆) 하나투어 1~4번 테이블 · 인솔자 없음",
+   "category": "transit",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "仁川国际机场 T1",
+   "address": null,
+   "guide_id": "gl-icn"
+  },
+  {
+   "id": 581,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 1,
+   "position": 1,
+   "stop_key": "trip-guilin-2027-1-1",
+   "time": "21:55",
+   "title": "제주항공 7C8611 인천 출발",
+   "description": "인천 → 계림 양강 국제공항 · 4시간 15분 · 기내식 불포함(유료)",
+   "category": "flight",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-out"
+  },
+  {
+   "id": 582,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 1,
+   "position": 2,
+   "stop_key": "trip-guilin-2027-1-2",
+   "time": "01:10",
+   "title": "계림 양강 국제공항 도착 (4/25 새벽)",
+   "description": "하나투어 피켓을 든 현지 투어매니저 미팅 · 중국은 한국보다 1시간 늦음",
+   "category": "transit",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "桂林两江国际机场",
+   "address": null,
+   "guide_id": "gl-kwl"
+  },
+  {
+   "id": 583,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 1,
+   "position": 3,
+   "stop_key": "trip-guilin-2027-1-3",
+   "time": "02:00",
+   "title": "계림 호텔 체크인",
+   "description": "예정: 머큐어 계림호텔 / 계림 그랜드 링크 호텔 / 계림 캐리 국제 호텔 중 1곳 (확정 전)",
+   "category": "hotel",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-hotelg"
+  },
+  {
+   "id": 584,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 2,
+   "position": 0,
+   "stop_key": "trip-guilin-2027-2-0",
+   "time": "08:00",
+   "title": "호텔 조식",
+   "description": null,
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-breakfast"
+  },
+  {
+   "id": 585,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 2,
+   "position": 1,
+   "stop_key": "trip-guilin-2027-2-1",
+   "time": "09:00",
+   "title": "상비산 (코끼리산)",
+   "description": "계림의 상징 같은 강변 바위산",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "象鼻山",
+   "address": null,
+   "guide_id": "gl-elephant"
+  },
+  {
+   "id": 586,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 2,
+   "position": 2,
+   "stop_key": "trip-guilin-2027-2-2",
+   "time": "10:30",
+   "title": "첩채산",
+   "description": null,
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "叠彩山",
+   "address": null,
+   "guide_id": "gl-diecai"
+  },
+  {
+   "id": 587,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 2,
+   "position": 3,
+   "stop_key": "trip-guilin-2027-2-3",
+   "time": "12:00",
+   "title": "점심 · 계림 쌀국수",
+   "description": "현지식",
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "桂林米粉",
+   "address": null,
+   "guide_id": "gl-noodle"
+  },
+  {
+   "id": 588,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 2,
+   "position": 4,
+   "stop_key": "trip-guilin-2027-2-4",
+   "time": "13:30",
+   "title": "우산공원",
+   "description": null,
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "虞山公园",
+   "address": null,
+   "guide_id": "gl-yushan"
+  },
+  {
+   "id": 589,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 2,
+   "position": 5,
+   "stop_key": "trip-guilin-2027-2-5",
+   "time": "14:30",
+   "title": "요산 케이블카 (리프트 왕복)",
+   "description": "스페셜 포함 · 2024년 11월 리모델링",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": true,
+   "local_name": "尧山",
+   "address": null,
+   "guide_id": "gl-yaoshan"
+  },
+  {
+   "id": 590,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 2,
+   "position": 6,
+   "stop_key": "trip-guilin-2027-2-6",
+   "time": "16:30",
+   "title": "전신마사지",
+   "description": "약 1시간 · 포함",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-massage"
+  },
+  {
+   "id": 591,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 2,
+   "position": 7,
+   "stop_key": "trip-guilin-2027-2-7",
+   "time": "18:30",
+   "title": "저녁 · 특식 제육쌈밥",
+   "description": null,
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-jeyuk"
+  },
+  {
+   "id": 592,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 2,
+   "position": 8,
+   "stop_key": "trip-guilin-2027-2-8",
+   "time": "20:00",
+   "title": "일월쌍탑 (금탑·은탑) 야경",
+   "description": "외관 관람",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "日月双塔",
+   "address": null,
+   "guide_id": "gl-pagoda"
+  },
+  {
+   "id": 593,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 2,
+   "position": 9,
+   "stop_key": "trip-guilin-2027-2-9",
+   "time": "21:00",
+   "title": "계림 호텔",
+   "description": "예정: 머큐어 계림호텔 / 계림 그랜드 링크 호텔 / 계림 캐리 국제 호텔 중 1곳 (확정 전)",
+   "category": "hotel",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-hotelg"
+  },
+  {
+   "id": 594,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 3,
+   "position": 0,
+   "stop_key": "trip-guilin-2027-3-0",
+   "time": "08:00",
+   "title": "호텔 조식",
+   "description": null,
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-breakfast"
+  },
+  {
+   "id": 595,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 3,
+   "position": 1,
+   "stop_key": "trip-guilin-2027-3-1",
+   "time": "09:00",
+   "title": "칠성공원",
+   "description": null,
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "七星公园",
+   "address": null,
+   "guide_id": "gl-seven"
+  },
+  {
+   "id": 596,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 3,
+   "position": 2,
+   "stop_key": "trip-guilin-2027-3-2",
+   "time": "10:30",
+   "title": "정강왕성",
+   "description": null,
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "靖江王城",
+   "address": null,
+   "guide_id": "gl-wang"
+  },
+  {
+   "id": 597,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 3,
+   "position": 3,
+   "stop_key": "trip-guilin-2027-3-3",
+   "time": "12:00",
+   "title": "점심 · 특식 동북요리 (북국촌)",
+   "description": null,
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-dongbei"
+  },
+  {
+   "id": 598,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 3,
+   "position": 4,
+   "stop_key": "trip-guilin-2027-3-4",
+   "time": "13:30",
+   "title": "계림 → 양삭 이동",
+   "description": "버스 약 1시간 20분",
+   "category": "transit",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-road"
+  },
+  {
+   "id": 599,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 3,
+   "position": 5,
+   "stop_key": "trip-guilin-2027-3-5",
+   "time": "15:00",
+   "title": "세외도원",
+   "description": null,
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": true,
+   "local_name": "世外桃源",
+   "address": null,
+   "guide_id": "gl-idyll"
+  },
+  {
+   "id": 600,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 3,
+   "position": 6,
+   "stop_key": "trip-guilin-2027-3-6",
+   "time": "16:30",
+   "title": "서가 재래시장",
+   "description": null,
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-market"
+  },
+  {
+   "id": 601,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 3,
+   "position": 7,
+   "stop_key": "trip-guilin-2027-3-7",
+   "time": "18:00",
+   "title": "저녁 · 특식 누룽지 닭백숙",
+   "description": null,
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-baeksuk"
+  },
+  {
+   "id": 602,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 3,
+   "position": 8,
+   "stop_key": "trip-guilin-2027-3-8",
+   "time": "19:30",
+   "title": "우룡하 야경 뗏목체험",
+   "description": "스페셜 포함 · 40~50분",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": true,
+   "local_name": "遇龙河",
+   "address": null,
+   "guide_id": "gl-yulong"
+  },
+  {
+   "id": 603,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 3,
+   "position": 9,
+   "stop_key": "trip-guilin-2027-3-9",
+   "time": "21:00",
+   "title": "양삭 호텔",
+   "description": "예정: 양삭 페어필드 바이 메리어트 / 라마다 와이남 길린 양수오 리조트 / 양삭 신서가 국제호텔 / 비엔나 국제호텔 중 1곳 (확정 전)",
+   "category": "hotel",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-hotely"
+  },
+  {
+   "id": 604,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 4,
+   "position": 0,
+   "stop_key": "trip-guilin-2027-4-0",
+   "time": "08:00",
+   "title": "호텔 조식",
+   "description": null,
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-breakfast"
+  },
+  {
+   "id": 605,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 4,
+   "position": 1,
+   "stop_key": "trip-guilin-2027-4-1",
+   "time": "09:00",
+   "title": "이강유람 (양삭 코스)",
+   "description": "약 1시간 30분 · 최신 유람선",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": true,
+   "local_name": "漓江",
+   "address": null,
+   "guide_id": "gl-li"
+  },
+  {
+   "id": 606,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 4,
+   "position": 2,
+   "stop_key": "trip-guilin-2027-4-2",
+   "time": "12:00",
+   "title": "점심 · 특식 맥주어",
+   "description": null,
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "啤酒鱼",
+   "address": null,
+   "guide_id": "gl-beerfish"
+  },
+  {
+   "id": 607,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 4,
+   "position": 3,
+   "stop_key": "trip-guilin-2027-4-3",
+   "time": "13:30",
+   "title": "양삭 대용수",
+   "description": "약 1,400년 된 고목",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "大榕树",
+   "address": null,
+   "guide_id": "gl-banyan"
+  },
+  {
+   "id": 608,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 4,
+   "position": 4,
+   "stop_key": "trip-guilin-2027-4-4",
+   "time": "14:30",
+   "title": "십리화랑",
+   "description": null,
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "十里画廊",
+   "address": null,
+   "guide_id": "gl-gallery"
+  },
+  {
+   "id": 609,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 4,
+   "position": 5,
+   "stop_key": "trip-guilin-2027-4-5",
+   "time": "15:30",
+   "title": "은자암 동굴",
+   "description": null,
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "银子岩",
+   "address": null,
+   "guide_id": "gl-silver"
+  },
+  {
+   "id": 610,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 4,
+   "position": 6,
+   "stop_key": "trip-guilin-2027-4-6",
+   "time": "18:00",
+   "title": "저녁 · 특식 소고기 샤브샤브",
+   "description": null,
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-shabu"
+  },
+  {
+   "id": 611,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 4,
+   "position": 7,
+   "stop_key": "trip-guilin-2027-4-7",
+   "time": "20:00",
+   "title": "인상유삼저 공연 (VIP B2석)",
+   "description": "장예모 감독의 강 위 야외 공연 · 겉옷 준비",
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": true,
+   "local_name": "印象·刘三姐",
+   "address": null,
+   "guide_id": "gl-liu"
+  },
+  {
+   "id": 612,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 4,
+   "position": 8,
+   "stop_key": "trip-guilin-2027-4-8",
+   "time": "21:30",
+   "title": "양삭 호텔",
+   "description": "예정: 양삭 페어필드 바이 메리어트 / 라마다 와이남 길린 양수오 리조트 / 양삭 신서가 국제호텔 / 비엔나 국제호텔 중 1곳 (확정 전)",
+   "category": "hotel",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-hotely"
+  },
+  {
+   "id": 613,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 5,
+   "position": 0,
+   "stop_key": "trip-guilin-2027-5-0",
+   "time": "08:00",
+   "title": "호텔 조식 · 체크아웃",
+   "description": null,
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-breakfast"
+  },
+  {
+   "id": 614,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 5,
+   "position": 1,
+   "stop_key": "trip-guilin-2027-5-1",
+   "time": "09:00",
+   "title": "상공산 전망대",
+   "description": null,
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "相公山",
+   "address": null,
+   "guide_id": "gl-xiang"
+  },
+  {
+   "id": 615,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 5,
+   "position": 2,
+   "stop_key": "trip-guilin-2027-5-2",
+   "time": "10:30",
+   "title": "양삭 → 계림 이동",
+   "description": "버스 약 1시간 20분",
+   "category": "transit",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-road"
+  },
+  {
+   "id": 616,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 5,
+   "position": 3,
+   "stop_key": "trip-guilin-2027-5-3",
+   "time": "12:00",
+   "title": "점심 · 특식 해물탕",
+   "description": null,
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-haemul"
+  },
+  {
+   "id": 617,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 5,
+   "position": 4,
+   "stop_key": "trip-guilin-2027-5-4",
+   "time": "13:30",
+   "title": "동서항 거리",
+   "description": null,
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "东西巷",
+   "address": null,
+   "guide_id": "gl-dongxi"
+  },
+  {
+   "id": 618,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 5,
+   "position": 5,
+   "stop_key": "trip-guilin-2027-5-5",
+   "time": "15:00",
+   "title": "정양 보행거리",
+   "description": null,
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "正阳步行街",
+   "address": null,
+   "guide_id": "gl-zheng"
+  },
+  {
+   "id": 619,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 5,
+   "position": 6,
+   "stop_key": "trip-guilin-2027-5-6",
+   "time": "18:00",
+   "title": "저녁 · 특식 무제한 삼겹살",
+   "description": null,
+   "category": "food",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-samgyeop"
+  },
+  {
+   "id": 620,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 5,
+   "position": 7,
+   "stop_key": "trip-guilin-2027-5-7",
+   "time": "19:30",
+   "title": "양강사호 야경 유람선",
+   "description": null,
+   "category": "sightseeing",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": true,
+   "local_name": "两江四湖",
+   "address": null,
+   "guide_id": "gl-rivers"
+  },
+  {
+   "id": 621,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 5,
+   "position": 8,
+   "stop_key": "trip-guilin-2027-5-8",
+   "time": "22:00",
+   "title": "계림 양강 국제공항 이동",
+   "description": "출국 수속 · 기내숙박",
+   "category": "transit",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "桂林两江国际机场",
+   "address": null,
+   "guide_id": "gl-dep"
+  },
+  {
+   "id": 622,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 6,
+   "position": 0,
+   "stop_key": "trip-guilin-2027-6-0",
+   "time": "02:10",
+   "title": "제주항공 7C8612 계림 출발",
+   "description": "계림 → 인천 · 3시간 30분 · 조식 기내 불포함",
+   "category": "flight",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": "桂林两江国际机场",
+   "address": null,
+   "guide_id": "gl-back"
+  },
+  {
+   "id": 623,
+   "trip_id": "trip-guilin-2027",
+   "day_number": 6,
+   "position": 1,
+   "stop_key": "trip-guilin-2027-6-1",
+   "time": "06:40",
+   "title": "인천국제공항 도착 (한국 시각)",
+   "description": null,
+   "category": "transit",
+   "fee_tip": null,
+   "smart_tip": null,
+   "docent": null,
+   "is_recommended": null,
+   "local_name": null,
+   "address": null,
+   "guide_id": "gl-home"
+  },
+  {
    "id": 85,
    "trip_id": "trip-ilsandong-annual-2027",
    "day_number": 1,
@@ -14368,6 +15296,72 @@
    "action_tip": null
   },
   {
+   "trip_id": "trip-guilin-2027",
+   "id": "trip-guilin-2027-c0",
+   "position": 0,
+   "tier": "MUST",
+   "category": "entry",
+   "title": "중국 온라인 입국신고서 작성 · QR 저장",
+   "description": "하나투어 안내: 입국 90일 전부터 작성 가능. 여권 유효기간 6개월 이상인지도 함께 확인하세요.",
+   "estimated_saving_krw": null,
+   "action_tip": "완료 화면 QR을 휴대폰에 캡처"
+  },
+  {
+   "trip_id": "trip-guilin-2027",
+   "id": "trip-guilin-2027-c1",
+   "position": 1,
+   "tier": "MUST",
+   "category": "payment",
+   "title": "알리페이 설치 · 실명인증",
+   "description": "출발 3일 전까지 여권 인증과 카드 연결을 끝내세요.",
+   "estimated_saving_krw": null,
+   "action_tip": null
+  },
+  {
+   "trip_id": "trip-guilin-2027",
+   "id": "trip-guilin-2027-c2",
+   "position": 2,
+   "tier": "MUST",
+   "category": "payment",
+   "title": "계약금 1인 10만원 · 최소 출발 6명",
+   "description": "하나투어 안내: 예약 후 3일 안에 계약금. 지금은 출발·가격·호텔이 모두 예정 상태입니다.",
+   "estimated_saving_krw": null,
+   "action_tip": null
+  },
+  {
+   "trip_id": "trip-guilin-2027",
+   "id": "trip-guilin-2027-c3",
+   "position": 3,
+   "tier": "SAVINGS",
+   "category": "data",
+   "title": "로밍형 eSIM 구매",
+   "description": "현지 유심은 카톡·구글이 막혀 불편합니다.",
+   "estimated_saving_krw": null,
+   "action_tip": null
+  },
+  {
+   "trip_id": "trip-guilin-2027",
+   "id": "trip-guilin-2027-c4",
+   "position": 4,
+   "tier": "SAVINGS",
+   "category": "payment",
+   "title": "369 프로모션 확인",
+   "description": "하나투어 안내: 3/6/9명 예약 시 1인 3/6/9만원 할인.",
+   "estimated_saving_krw": null,
+   "action_tip": null
+  },
+  {
+   "trip_id": "trip-guilin-2027",
+   "id": "trip-guilin-2027-c5",
+   "position": 5,
+   "tier": "IGNORE",
+   "category": "payment",
+   "title": "현금 많이 환전하지 않기",
+   "description": "매너팁과 간식용 소액이면 충분합니다.",
+   "estimated_saving_krw": null,
+   "action_tip": null
+  },
+  {
    "trip_id": "trip-ilsandong-annual-2027",
    "id": "ild-1",
    "position": 0,
@@ -15648,6 +16642,35 @@
    "photo_note": "타이쿠리 사진"
   },
   {
+   "id": "my-macalisterz",
+   "name": "Macalisterz George Town · 36층 스카이풀",
+   "local_name": "Macalisterz George Town",
+   "address": "Jalan Macalister, George Town, 10400 Pulau Pinang",
+   "summary": "조지타운 마칼리스터 거리의 고층 숙소. 36층 스카이풀에서 시내와 바다를 내려다보며 아침저녁으로 수영했습니다.",
+   "info": [
+    {
+     "label": "숙박",
+     "value": "10/9 – 10/11 (2박)"
+    }
+   ],
+   "good": [
+    "여행에서 가장 기억에 남는 곳으로 꼽힘",
+    "구시가 식당가까지 그랩 10분"
+   ],
+   "caution": [
+    "스카이풀 운영 시간 확인"
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/George_Town%2C_Penang_city_centre.jpg/960px-George_Town%2C_Penang_city_centre.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:George_Town%2C_Penang_city_centre.jpg",
+     "credit": "Wikimedia Commons"
+    }
+   ],
+   "photo_note": "조지타운 시내"
+  },
+  {
    "id": "wansan",
    "name": "만산면관 (万三面馆 칭룽정제점)",
    "local_name": "万三面馆(青龙正街)",
@@ -16460,6 +17483,27 @@
    "photo_note": "단단면 참고 사진"
   },
   {
+   "id": "my-zus",
+   "name": "ZUS Coffee (Macalister)",
+   "local_name": "ZUS Coffee, Macalister",
+   "address": "Jalan Macalister, George Town, 10400 Pulau Pinang",
+   "summary": "말레이시아 커피 체인. 숙소 근처에서 아침 라테를 마셨습니다.",
+   "info": [],
+   "good": [
+    "앱 주문·카드 결제 가능"
+   ],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/George_Town%2C_Penang_city_centre.jpg/960px-George_Town%2C_Penang_city_centre.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:George_Town%2C_Penang_city_centre.jpg",
+     "credit": "Wikimedia Commons"
+    }
+   ],
+   "photo_note": "조지타운 시내"
+  },
+  {
    "id": "heming",
    "name": "인민공원 허밍차서 (鹤鸣茶社)",
    "local_name": "人民公园·鹤鸣茶社",
@@ -16661,7 +17705,7 @@
     {
      "src": "spots/icn-t1-3.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Few_people_in_arrival_hall_at_Incheon_International_Airport_Terminal_1_during_the_coronavirus_outbreak_20200306_114257.jpg",
-     "credit": "Bonnielou2013\n\n This photo was taken with Samsung Galaxy Not · CC BY-SA 4.0"
+     "credit": "Bonnielou2013\n\n This photo was taken with Samsung Galaxy Not · CC BY-SA 4.0"
     }
    ],
    "photo_note": null
@@ -16691,8 +17735,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Kuala Lumpur International Airport",
-     "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur_International_Airport"
+     "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur_International_Airport",
+     "label": "Wikipedia · Kuala Lumpur International Airport"
     }
    ],
    "photos": [
@@ -16776,8 +17820,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Mont Kiara",
-     "url": "https://en.wikipedia.org/wiki/Mont_Kiara"
+     "url": "https://en.wikipedia.org/wiki/Mont_Kiara",
+     "label": "Wikipedia · Mont Kiara"
     }
    ],
    "photos": [
@@ -16852,12 +17896,12 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Merdeka Square, Kuala Lumpur",
-     "url": "https://en.wikipedia.org/wiki/Merdeka_Square,_Kuala_Lumpur"
+     "url": "https://en.wikipedia.org/wiki/Merdeka_Square,_Kuala_Lumpur",
+     "label": "Wikipedia · Merdeka Square, Kuala Lumpur"
     },
     {
-     "label": "Wikipedia · Sultan Abdul Samad Building",
-     "url": "https://en.wikipedia.org/wiki/Sultan_Abdul_Samad_Building"
+     "url": "https://en.wikipedia.org/wiki/Sultan_Abdul_Samad_Building",
+     "label": "Wikipedia · Sultan Abdul Samad Building"
     }
    ],
    "photos": [
@@ -16899,8 +17943,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Central Market, Kuala Lumpur",
-     "url": "https://en.wikipedia.org/wiki/Central_Market,_Kuala_Lumpur"
+     "url": "https://en.wikipedia.org/wiki/Central_Market,_Kuala_Lumpur",
+     "label": "Wikipedia · Central Market, Kuala Lumpur"
     }
    ],
    "photos": [
@@ -16916,6 +17960,42 @@
     }
    ],
    "photo_note": null
+  },
+  {
+   "id": "my-madamkwans",
+   "name": "Madam Kwan's (Sunway 163 Mall)",
+   "local_name": "Madam Kwan's, Sunway 163 Mall",
+   "address": "163 Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur",
+   "summary": "나시 르막(코코넛 밥) 등 말레이 가정식을 깔끔하게 내는 말레이시아 체인 식당.",
+   "info": [
+    {
+     "label": "대표 메뉴",
+     "value": "나시 르막 · 나시 볼라잉 · 첸돌"
+    }
+   ],
+   "good": [
+    "맵기가 적당해 처음 먹기 좋음"
+   ],
+   "caution": [],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Nasi_lemak",
+     "label": "Wikipedia · Nasi lemak"
+    }
+   ],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Nasi_lemak.jpg/960px-Nasi_lemak.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nasi_lemak.jpg",
+     "credit": "Wikimedia Commons"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/NasiLemak.JPG/960px-NasiLemak.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:NasiLemak.JPG",
+     "credit": "David (Kcdtsg) · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "나시 르막 (참고 사진)"
   },
   {
    "id": "my-guandi",
@@ -16938,8 +18018,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Kuala Lumpur Guan Di Temple",
-     "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur_Guan_Di_Temple"
+     "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur_Guan_Di_Temple",
+     "label": "Wikipedia · Kuala Lumpur Guan Di Temple"
     }
    ],
    "photos": [
@@ -16980,8 +18060,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Petaling Street",
-     "url": "https://en.wikipedia.org/wiki/Petaling_Street"
+     "url": "https://en.wikipedia.org/wiki/Petaling_Street",
+     "label": "Wikipedia · Petaling Street"
     }
    ],
    "photos": [
@@ -17022,8 +18102,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Musang King",
-     "url": "https://en.wikipedia.org/wiki/Musang_King"
+     "url": "https://en.wikipedia.org/wiki/Musang_King",
+     "label": "Wikipedia · Musang King"
     }
    ],
    "photos": [
@@ -17060,8 +18140,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Merdeka 118",
-     "url": "https://en.wikipedia.org/wiki/Merdeka_118"
+     "url": "https://en.wikipedia.org/wiki/Merdeka_118",
+     "label": "Wikipedia · Merdeka 118"
     }
    ],
    "photos": [
@@ -17103,8 +18183,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Bukit Bintang",
-     "url": "https://en.wikipedia.org/wiki/Bukit_Bintang"
+     "url": "https://en.wikipedia.org/wiki/Bukit_Bintang",
+     "label": "Wikipedia · Bukit Bintang"
     }
    ],
    "photos": [
@@ -17137,8 +18217,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Jalan Alor",
-     "url": "https://en.wikipedia.org/wiki/Jalan_Alor"
+     "url": "https://en.wikipedia.org/wiki/Jalan_Alor",
+     "label": "Wikipedia · Jalan Alor"
     }
    ],
    "photos": [
@@ -17159,6 +18239,25 @@
     }
    ],
    "photo_note": null
+  },
+  {
+   "id": "gl-jeyuk",
+   "name": "제육쌈밥",
+   "local_name": null,
+   "address": null,
+   "summary": "돼지고기 볶음을 쌈 채소에 싸 먹는 한식 특식입니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-jeyuk-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Dwaeji_bulgogi_with_ssamjang_and_kimchi.jpg",
+     "credit": "User:Teemeah · CC BY-SA 3.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "참고 이미지 (실제 제공 메뉴·시설과 다를 수 있음)"
   },
   {
    "id": "my-batu",
@@ -17185,8 +18284,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Batu Caves",
-     "url": "https://en.wikipedia.org/wiki/Batu_Caves"
+     "url": "https://en.wikipedia.org/wiki/Batu_Caves",
+     "label": "Wikipedia · Batu Caves"
     }
    ],
    "photos": [
@@ -17270,8 +18369,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Batu Caves Komuter station",
-     "url": "https://en.wikipedia.org/wiki/Batu_Caves_Komuter_station"
+     "url": "https://en.wikipedia.org/wiki/Batu_Caves_Komuter_station",
+     "label": "Wikipedia · Batu Caves Komuter station"
     }
    ],
    "photos": [
@@ -17308,12 +18407,12 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Islamic Arts Museum Malaysia",
-     "url": "https://en.wikipedia.org/wiki/Islamic_Arts_Museum_Malaysia"
+     "url": "https://en.wikipedia.org/wiki/Islamic_Arts_Museum_Malaysia",
+     "label": "Wikipedia · Islamic Arts Museum Malaysia"
     },
     {
-     "label": "Wikipedia · National Mosque of Malaysia",
-     "url": "https://en.wikipedia.org/wiki/National_Mosque_of_Malaysia"
+     "url": "https://en.wikipedia.org/wiki/National_Mosque_of_Malaysia",
+     "label": "Wikipedia · National Mosque of Malaysia"
     }
    ],
    "photos": [
@@ -17393,8 +18492,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Perdana Botanical Garden",
-     "url": "https://en.wikipedia.org/wiki/Perdana_Botanical_Garden"
+     "url": "https://en.wikipedia.org/wiki/Perdana_Botanical_Garden",
+     "label": "Wikipedia · Perdana Botanical Garden"
     }
    ],
    "photos": [
@@ -17435,8 +18534,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Petronas Towers",
-     "url": "https://en.wikipedia.org/wiki/Petronas_Towers"
+     "url": "https://en.wikipedia.org/wiki/Petronas_Towers",
+     "label": "Wikipedia · Petronas Towers"
     }
    ],
    "photos": [
@@ -17483,8 +18582,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Sultan Abdul Aziz Shah Airport",
-     "url": "https://en.wikipedia.org/wiki/Sultan_Abdul_Aziz_Shah_Airport"
+     "url": "https://en.wikipedia.org/wiki/Sultan_Abdul_Aziz_Shah_Airport",
+     "label": "Wikipedia · Sultan Abdul Aziz Shah Airport"
     }
    ],
    "photos": [
@@ -17525,8 +18624,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Penang International Airport",
-     "url": "https://en.wikipedia.org/wiki/Penang_International_Airport"
+     "url": "https://en.wikipedia.org/wiki/Penang_International_Airport",
+     "label": "Wikipedia · Penang International Airport"
     }
    ],
    "photos": [
@@ -17563,8 +18662,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Bak kut teh",
-     "url": "https://en.wikipedia.org/wiki/Bak_kut_teh"
+     "url": "https://en.wikipedia.org/wiki/Bak_kut_teh",
+     "label": "Wikipedia · Bak kut teh"
     }
    ],
    "photos": [
@@ -17599,8 +18698,8 @@
    "caution": [],
    "sources": [
     {
-     "label": "Wikipedia · Bak kut teh",
-     "url": "https://en.wikipedia.org/wiki/Bak_kut_teh"
+     "url": "https://en.wikipedia.org/wiki/Bak_kut_teh",
+     "label": "Wikipedia · Bak kut teh"
     }
    ],
    "photos": [
@@ -17637,8 +18736,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Eastern & Oriental Hotel",
-     "url": "https://en.wikipedia.org/wiki/Eastern_&_Oriental_Hotel"
+     "url": "https://en.wikipedia.org/wiki/Eastern_&_Oriental_Hotel",
+     "label": "Wikipedia · Eastern & Oriental Hotel"
     }
    ],
    "photos": [
@@ -17651,54 +18750,23 @@
    "photo_note": null
   },
   {
-   "id": "my-macalisterz",
-   "name": "Macalisterz George Town · 36층 스카이풀",
-   "local_name": "Macalisterz George Town",
-   "address": "Jalan Macalister, George Town, 10400 Pulau Pinang",
-   "summary": "조지타운 마칼리스터 거리의 고층 숙소. 36층 스카이풀에서 시내와 바다를 내려다보며 아침저녁으로 수영했습니다.",
-   "info": [
-    {
-     "label": "숙박",
-     "value": "10/9 – 10/11 (2박)"
-    }
-   ],
-   "good": [
-    "여행에서 가장 기억에 남는 곳으로 꼽힘",
-    "구시가 식당가까지 그랩 10분"
-   ],
-   "caution": [
-    "스카이풀 운영 시간 확인"
-   ],
-   "sources": [],
-   "photos": [
-    {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/George_Town%2C_Penang_city_centre.jpg/960px-George_Town%2C_Penang_city_centre.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:George_Town%2C_Penang_city_centre.jpg",
-     "credit": "Wikimedia Commons"
-    }
-   ],
-   "photo_note": "조지타운 시내"
-  },
-  {
-   "id": "my-zus",
-   "name": "ZUS Coffee (Macalister)",
-   "local_name": "ZUS Coffee, Macalister",
-   "address": "Jalan Macalister, George Town, 10400 Pulau Pinang",
-   "summary": "말레이시아 커피 체인. 숙소 근처에서 아침 라테를 마셨습니다.",
+   "id": "gl-baeksuk",
+   "name": "누룽지 닭백숙",
+   "local_name": null,
+   "address": null,
+   "summary": "푹 삶은 닭에 누룽지를 곁들이는 한식 특식입니다.",
    "info": [],
-   "good": [
-    "앱 주문·카드 결제 가능"
-   ],
+   "good": [],
    "caution": [],
    "sources": [],
    "photos": [
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/George_Town%2C_Penang_city_centre.jpg/960px-George_Town%2C_Penang_city_centre.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:George_Town%2C_Penang_city_centre.jpg",
-     "credit": "Wikimedia Commons"
+     "src": "spots/gl-baeksuk-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Baeksuk.jpg",
+     "credit": "hyun chun kim · CC0 · Wikimedia Commons"
     }
    ],
-   "photo_note": "조지타운 시내"
+   "photo_note": "참고 이미지 (실제 제공 메뉴·시설과 다를 수 있음)"
   },
   {
    "id": "my-esplanade",
@@ -17720,12 +18788,12 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Fort Cornwallis",
-     "url": "https://en.wikipedia.org/wiki/Fort_Cornwallis"
+     "url": "https://en.wikipedia.org/wiki/Fort_Cornwallis",
+     "label": "Wikipedia · Fort Cornwallis"
     },
     {
-     "label": "Wikipedia · Queen Victoria Memorial Clock Tower",
-     "url": "https://en.wikipedia.org/wiki/Queen_Victoria_Memorial_Clock_Tower"
+     "url": "https://en.wikipedia.org/wiki/Queen_Victoria_Memorial_Clock_Tower",
+     "label": "Wikipedia · Queen Victoria Memorial Clock Tower"
     }
    ],
    "photos": [
@@ -17799,8 +18867,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Oyster omelette",
-     "url": "https://en.wikipedia.org/wiki/Oyster_omelette"
+     "url": "https://en.wikipedia.org/wiki/Oyster_omelette",
+     "label": "Wikipedia · Oyster omelette"
     }
    ],
    "photos": [
@@ -17832,8 +18900,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Clan Jetties",
-     "url": "https://en.wikipedia.org/wiki/Clan_Jetties"
+     "url": "https://en.wikipedia.org/wiki/Clan_Jetties",
+     "label": "Wikipedia · Clan Jetties"
     }
    ],
    "photos": [
@@ -17870,8 +18938,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Peranakan cuisine",
-     "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+     "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine",
+     "label": "Wikipedia · Peranakan cuisine"
     }
    ],
    "photos": [
@@ -17955,8 +19023,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Dim sum",
-     "url": "https://en.wikipedia.org/wiki/Dim_sum"
+     "url": "https://en.wikipedia.org/wiki/Dim_sum",
+     "label": "Wikipedia · Dim sum"
     }
    ],
    "photos": [
@@ -17993,8 +19061,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Tanjung Bungah Floating Mosque",
-     "url": "https://en.wikipedia.org/wiki/Tanjung_Bungah_Floating_Mosque"
+     "url": "https://en.wikipedia.org/wiki/Tanjung_Bungah_Floating_Mosque",
+     "label": "Wikipedia · Tanjung Bungah Floating Mosque"
     }
    ],
    "photos": [
@@ -18031,8 +19099,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Batu Ferringhi",
-     "url": "https://en.wikipedia.org/wiki/Batu_Ferringhi"
+     "url": "https://en.wikipedia.org/wiki/Batu_Ferringhi",
+     "label": "Wikipedia · Batu Ferringhi"
     }
    ],
    "photos": [
@@ -18069,8 +19137,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Penang Hill",
-     "url": "https://en.wikipedia.org/wiki/Penang_Hill"
+     "url": "https://en.wikipedia.org/wiki/Penang_Hill",
+     "label": "Wikipedia · Penang Hill"
     }
    ],
    "photos": [
@@ -18112,8 +19180,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Kek Lok Si",
-     "url": "https://en.wikipedia.org/wiki/Kek_Lok_Si"
+     "url": "https://en.wikipedia.org/wiki/Kek_Lok_Si",
+     "label": "Wikipedia · Kek Lok Si"
     }
    ],
    "photos": [
@@ -18155,8 +19223,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Little India, Penang",
-     "url": "https://en.wikipedia.org/wiki/Little_India,_Penang"
+     "url": "https://en.wikipedia.org/wiki/Little_India,_Penang",
+     "label": "Wikipedia · Little India, Penang"
     }
    ],
    "photos": [
@@ -18193,8 +19261,8 @@
    ],
    "sources": [
     {
-     "label": "Wikipedia · Hokkien mee",
-     "url": "https://en.wikipedia.org/wiki/Hokkien_mee"
+     "url": "https://en.wikipedia.org/wiki/Hokkien_mee",
+     "label": "Wikipedia · Hokkien mee"
     }
    ],
    "photos": [
@@ -18210,42 +19278,6 @@
     }
    ],
    "photo_note": null
-  },
-  {
-   "id": "my-madamkwans",
-   "name": "Madam Kwan's (Sunway 163 Mall)",
-   "local_name": "Madam Kwan's, Sunway 163 Mall",
-   "address": "163 Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur",
-   "summary": "나시 르막(코코넛 밥) 등 말레이 가정식을 깔끔하게 내는 말레이시아 체인 식당.",
-   "info": [
-    {
-     "label": "대표 메뉴",
-     "value": "나시 르막 · 나시 볼라잉 · 첸돌"
-    }
-   ],
-   "good": [
-    "맵기가 적당해 처음 먹기 좋음"
-   ],
-   "caution": [],
-   "sources": [
-    {
-     "label": "Wikipedia · Nasi lemak",
-     "url": "https://en.wikipedia.org/wiki/Nasi_lemak"
-    }
-   ],
-   "photos": [
-    {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Nasi_lemak.jpg/960px-Nasi_lemak.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nasi_lemak.jpg",
-     "credit": "Wikimedia Commons"
-    },
-    {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/NasiLemak.JPG/960px-NasiLemak.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:NasiLemak.JPG",
-     "credit": "David (Kcdtsg) · Wikimedia Commons"
-    }
-   ],
-   "photo_note": "나시 르막 (참고 사진)"
   },
   {
    "id": "my-kwaichai",
@@ -18399,6 +19431,935 @@
     }
    ],
    "photo_note": "잠실 한강"
+  },
+  {
+   "id": "gl-icn",
+   "name": "인천국제공항 제1터미널",
+   "local_name": null,
+   "address": null,
+   "summary": "3층 출국장 14번 출입문(N카운터 옆) 하나투어 테이블에서 미팅합니다. 인솔자 없이 출발하는 일정입니다.",
+   "info": [
+    {
+     "label": "미팅 장소",
+     "value": "3층 14번 출입문 · 하나투어 1~4번 테이블"
+    }
+   ],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-icn-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:20260909_인천공항_제1터미널.jpg",
+     "credit": "Twotwo2019 · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-icn-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Korea-Incheon-International-Airport-Boarding-lobby-northside-view.JPG",
+     "credit": "Kanchi1979 · CC BY 2.5 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-out",
+   "name": "제주항공 7C8611 인천 → 계림",
+   "local_name": null,
+   "address": null,
+   "summary": "인천에서 계림 양강 국제공항까지 약 4시간 15분 비행합니다.",
+   "info": [
+    {
+     "label": "비행 시간",
+     "value": "약 4시간 15분"
+    },
+    {
+     "label": "기내식",
+     "value": "불포함(유료)"
+    }
+   ],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-out-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Boeing_737-8AS_‘HL8063’_Jeju_Air.jpg",
+     "credit": "Hawkeye UK · CC BY-SA 2.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "같은 항공사 참고 사진"
+  },
+  {
+   "id": "gl-kwl",
+   "name": "계림 양강 국제공항 两江国际机场",
+   "local_name": "桂林两江国际机场",
+   "address": "广西桂林市临桂区两江镇",
+   "summary": "4월 25일 새벽에 도착해 하나투어 피켓을 든 현지 투어매니저를 만납니다.",
+   "info": [
+    {
+     "label": "시차",
+     "value": "한국보다 1시간 늦음"
+    }
+   ],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-kwl-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Guilin_airport_(3816461891).jpg",
+     "credit": "Bernt Rostad from Oslo, Norway · CC BY 2.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-hotelg",
+   "name": "계림 호텔",
+   "local_name": null,
+   "address": null,
+   "summary": "머큐어 계림호텔 / 계림 그랜드 링크 호텔 / 계림 캐리 국제 호텔 중 1곳 예정입니다.",
+   "info": [],
+   "good": [],
+   "caution": [
+    "호텔은 아직 확정 전입니다. 확정 후 현지 주소를 확인하세요."
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-hotelg-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:View_of_Guilin_from_Elephant_Trunk_Hill.jpg",
+     "credit": "Shujianyang · CC0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "숙소 미확정 · 호텔이 아닌 도시 전경 참고 사진"
+  },
+  {
+   "id": "gl-breakfast",
+   "name": "호텔 조식",
+   "local_name": null,
+   "address": null,
+   "summary": "호텔에서 아침 식사를 하고 하루 일정을 시작합니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-breakfast-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Chinese_breakfast_in_hotel.jpg",
+     "credit": "Geoffreyrabbit · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-breakfast-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Chinese_rice_congee.jpg",
+     "credit": "Daiju Azuma · CC BY-SA 2.5 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "참고 이미지 (실제 제공 메뉴·시설과 다를 수 있음)"
+  },
+  {
+   "id": "gl-elephant",
+   "name": "상비산 象鼻山",
+   "local_name": "象鼻山（象山景区）",
+   "address": "广西桂林市象山区",
+   "summary": "코끼리가 강물에 코를 담그고 물을 마시는 듯한 모양의 바위산입니다. 코와 다리 사이의 둥근 구멍 수월동(水月洞)이 볼거리입니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-elephant-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:(CHN-Guangxi)_Elephant_Trunk_Hill_2024-11-25_-_1.jpg",
+     "credit": "S5A-0043 · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-elephant-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Guilin_Elephant_Hill_at_night_(20240217201207).jpg",
+     "credit": "N509FZ · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-elephant-3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:(CHN-Guangxi)_Elephant_Trunk_Hill_2024-11-25_-_5.jpg",
+     "credit": "S5A-0043 · CC BY 4.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-diecai",
+   "name": "첩채산 叠彩山",
+   "local_name": "叠彩山",
+   "address": "广西桂林市叠彩区",
+   "summary": "비단을 겹겹이 쌓은 듯한 암층에서 이름이 붙은 산입니다. 정상에서 이강과 계림 시내가 내려다보이고, 바위에는 옛 석각이 남아 있습니다.",
+   "info": [],
+   "good": [],
+   "caution": [
+    "계단이 이어지니 미끄럽지 않은 신발이 좋습니다."
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-diecai-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:桂林叠彩山远眺伏波山.jpg",
+     "credit": "三猎 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-diecai-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Diecai,_Guilin,_Guangxi,_China_-_panoramio_(4).jpg",
+     "credit": "landagent · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-diecai-3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Diecai,_Guilin,_Guangxi,_China_-_panoramio_(6).jpg",
+     "credit": "landagent · CC BY-SA 3.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-noodle",
+   "name": "계림 쌀국수 桂林米粉",
+   "local_name": null,
+   "address": null,
+   "summary": "둥근 쌀국수에 간장 양념(루수이)과 고기, 볶은 땅콩, 절인 채소를 얹어 비벼 먹고, 나중에 육수를 부어 먹기도 하는 계림 대표 음식입니다.",
+   "info": [],
+   "good": [],
+   "caution": [
+    "땅콩 알레르기가 있으면 미리 빼 달라고 하세요."
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-noodle-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:桂林米粉(Guilin_Rice_Noodle_).jpg",
+     "credit": "Flickr user gigijin · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-noodle-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Guilin_rice_noodles_in_Beijing_(20150915111711).jpg",
+     "credit": "N509FZ · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "참고 이미지 (실제 제공 메뉴·시설과 다를 수 있음)"
+  },
+  {
+   "id": "gl-yushan",
+   "name": "우산공원 虞山公园",
+   "local_name": "虞山公园",
+   "address": "广西桂林市叠彩区",
+   "summary": "순임금(우순)과 관련된 전설이 전해지는 이강 변의 산과 공원입니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-yushan-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Diecai,_Guilin,_Guangxi,_China_-_panoramio_(9).jpg",
+     "credit": "landagent · CC BY-SA 3.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "우산공원 사진이 아닌, 인근 첩채산에서 본 이강 전경"
+  },
+  {
+   "id": "gl-yaoshan",
+   "name": "요산 케이블카 尧山",
+   "local_name": "尧山景区",
+   "address": "广西桂林市七星区",
+   "summary": "계림 시내 동쪽의 산으로, 리프트를 타고 올라 봉우리가 겹쳐지는 풍경을 봅니다. 왕복 탑승이 포함되어 있습니다.",
+   "info": [],
+   "good": [],
+   "caution": [
+    "사진은 리모델링(2024년 11월) 이전 모습일 수 있습니다.",
+    "산 위는 바람이 있으니 겉옷을 챙기세요."
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-yaoshan-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Guilin_Yaoshan_Ropeway_桂林堯山索道_-_panoramio.jpg",
+     "credit": "lienyuan lee · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-yaoshan-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:堯山纜車_Yaoshan_Chairlifts_and_Gondolas_-_panoramio.jpg",
+     "credit": "lienyuan lee · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-yaoshan-3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Yaoshan_Scenic_Area_堯山景區_-_panoramio.jpg",
+     "credit": "lienyuan lee · CC BY 3.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-massage",
+   "name": "전신마사지",
+   "local_name": null,
+   "address": null,
+   "summary": "걷는 일정 뒤에 피로를 푸는 약 1시간 코스로, 상품에 포함되어 있습니다.",
+   "info": [
+    {
+     "label": "소요",
+     "value": "약 1시간"
+    }
+   ],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-massage-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:SZ_深圳_Shenzhen_光明新區_Guangming_鳳凰英薈城_Phoenix_Yinghui_Town_Mall_shop_鶴祥宮影院式足道SPA養生館_HeXiang_Palace_Film_and_SPA_Foot_Massage_November_2025_R12S_01.jpg",
+     "credit": "OPSQ MMSYEEO HAO 528 · CC0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "다른 도시의 마사지숍 참고 사진"
+  },
+  {
+   "id": "gl-pagoda",
+   "name": "일월쌍탑 日月双塔",
+   "local_name": "日月双塔（杉湖）",
+   "address": "广西桂林市象山区",
+   "summary": "삼호(杉湖) 위에 나란히 선 금빛 일탑과 은빛 월탑입니다. 밤에 조명이 켜지면 호수에 비친 모습이 아름답습니다.",
+   "info": [
+    {
+     "label": "관람",
+     "value": "외관 관람"
+    }
+   ],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-pagoda-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sun_and_Moon_Pagodas_Guilin_November_2017_HDR.jpg",
+     "credit": "King of Hearts · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-pagoda-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sun_and_Moon_Pagodas_together_at_night,_Guilin.jpg",
+     "credit": "Deepak-nsk · CC0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-pagoda-3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Golden_Sun_Pagoda_at_night,_Shan_Lake,_Guilin.jpg",
+     "credit": "Deepak-nsk · CC0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-seven",
+   "name": "칠성공원 七星公园",
+   "local_name": "七星公园（七星景区）",
+   "address": "广西桂林市七星区",
+   "summary": "일곱 봉우리가 북두칠성처럼 늘어선 데서 이름이 붙은 공원입니다. 낙타를 닮은 낙타봉이 대표 볼거리입니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-seven-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Qixing_Park,_Guilin.jpg",
+     "credit": "螺钉 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-seven-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:七星公园骆驼峰_-_panoramio.jpg",
+     "credit": "landagent · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-seven-3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Main_Gate_for_SevenStar_Scenic_Area.jpg",
+     "credit": "Flsxx · CC BY-SA 3.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-wang",
+   "name": "정강왕성 靖江王城",
+   "local_name": "靖江王城（独秀峰·王城景区）",
+   "address": "广西桂林市秀峰区",
+   "summary": "명나라 때 계림에 봉해진 정강왕의 왕부입니다. 성벽 안에 독수봉이 솟아 있고, 현재는 광서사범대학 캠퍼스가 함께 있습니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-wang-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Jingjiang_Princes_City_89785-Guilin_(49040802591).jpg",
+     "credit": "xiquinhosilva · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-wang-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Jingjiang_Princes_City_89797-Guilin_(49040298303).jpg",
+     "credit": "xiquinhosilva · CC BY 2.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-dongbei",
+   "name": "동북요리 东北菜 (북국촌)",
+   "local_name": null,
+   "address": null,
+   "summary": "중국 동북 지방식 요리입니다. 찹쌀 옷을 입혀 튀긴 돼지고기 궈바로우(锅包肉)가 널리 알려져 있습니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-dongbei-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Guobaorou_a0.jpg",
+     "credit": "CYAN · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-dongbei-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Guobaorou_at_Zhenbutong,_Changchun_(20220826174428).jpg",
+     "credit": "N509FZ · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "참고 이미지 (실제 제공 메뉴·시설과 다를 수 있음)"
+  },
+  {
+   "id": "gl-road",
+   "name": "계림 ↔ 양삭 이동",
+   "local_name": null,
+   "address": null,
+   "summary": "버스로 약 1시간 20분 이동합니다. 창밖으로 카르스트 봉우리와 논이 이어집니다.",
+   "info": [
+    {
+     "label": "이동",
+     "value": "버스 약 1시간 20분"
+    }
+   ],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-road-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Karst_hills_and_rice_paddy_in_rural_Yangshuo.jpg",
+     "credit": "Deepak-nsk · CC0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-road-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Mountains_of_Yangshuo,_China.jpg",
+     "credit": "Jan Kranendonk · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "양삭 일대 풍경 참고 사진"
+  },
+  {
+   "id": "gl-idyll",
+   "name": "세외도원 世外桃源",
+   "local_name": "世外桃源景区",
+   "address": "广西桂林市阳朔县白沙镇",
+   "summary": "도연명의 「도화원기」를 주제로 꾸민 관광지로, 호수와 봉우리, 소수민족 건축을 둘러봅니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-idyll-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Shiwaitaoyuan.jpg",
+     "credit": "Gisling · CC BY 2.5 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-idyll-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Arcadia_at_Yangshuo_陽朔世外桃源_-_panoramio.jpg",
+     "credit": "lienyuan lee · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-idyll-3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Shangri-La,_Yangshuo_陽朔世外桃源_-_panoramio.jpg",
+     "credit": "lienyuan lee · CC BY 3.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-market",
+   "name": "서가 재래시장 西街",
+   "local_name": "阳朔西街",
+   "address": "广西桂林市阳朔县阳朔镇西街",
+   "summary": "서가(西街)는 양삭의 오래된 중심 거리로, 기념품점과 음식점, 노점이 이어집니다.",
+   "info": [],
+   "good": [],
+   "caution": [
+    "붐비는 곳이니 소지품에 주의하세요."
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-market-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:West_Street_Yangshuo.jpg",
+     "credit": "Imcall · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-market-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Pedestrians_walking_along_West_Street_at_night,_Yangshuo.jpg",
+     "credit": "Deepak-nsk · CC0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-market-3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Market_in_Yangshuo_02.JPG",
+     "credit": "Immanuel Giel · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-yulong",
+   "name": "우룡하 뗏목 遇龙河",
+   "local_name": "遇龙河景区",
+   "address": "广西桂林市阳朔县",
+   "summary": "이강의 지류인 우룡하에서 뗏목을 타고 봉우리와 물 풍경을 즐깁니다. 야경 체험으로 진행됩니다.",
+   "info": [
+    {
+     "label": "소요",
+     "value": "40~50분"
+    }
+   ],
+   "good": [],
+   "caution": [
+    "구명조끼를 착용하고 휴대폰은 방수팩에 넣으세요."
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-yulong-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2014-10-04_Raft_chasing.jpg",
+     "credit": "Scott Edmunds · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-yulong-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:20090502_Yangshuo_Yulong_River_6101.jpg",
+     "credit": "Jakub Hałun · CC BY-SA 3.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "낮 풍경 참고 사진"
+  },
+  {
+   "id": "gl-hotely",
+   "name": "양삭 호텔",
+   "local_name": null,
+   "address": null,
+   "summary": "양삭 페어필드 바이 메리어트 / 라마다 와이남 길린 양수오 리조트 / 양삭 신서가 국제호텔 / 비엔나 국제호텔 중 1곳 예정입니다.",
+   "info": [],
+   "good": [],
+   "caution": [
+    "호텔은 아직 확정 전입니다. 확정 후 현지 주소를 확인하세요."
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-hotely-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Yangshuo_from_TV_tower_hill_01.JPG",
+     "credit": "Immanuel Giel · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "숙소 미확정 · 호텔이 아닌 도시 전경 참고 사진"
+  },
+  {
+   "id": "gl-li",
+   "name": "이강유람 漓江",
+   "local_name": "漓江",
+   "address": "广西桂林市阳朔县",
+   "summary": "계림에서 양삭으로 흐르는 이강을 유람선으로 돌아보는 양삭 코스입니다. 강 양쪽으로 카르스트 봉우리가 이어집니다.",
+   "info": [
+    {
+     "label": "소요",
+     "value": "약 1시간 30분"
+    }
+   ],
+   "good": [],
+   "caution": [
+    "승선 선착장은 현지 안내를 따르세요."
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-li-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:1_li_jiang_guilin_yangshuo_2011.jpg",
+     "credit": "chensiyuan · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-li-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2014-10-03_Yangshuo_Li_River.jpg",
+     "credit": "Scott Edmunds · CC BY 2.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-beerfish",
+   "name": "맥주어 啤酒鱼",
+   "local_name": null,
+   "address": null,
+   "summary": "민물고기를 맥주와 토마토, 고추로 조린 양삭 대표 음식입니다.",
+   "info": [],
+   "good": [],
+   "caution": [
+    "민물고기라 잔가시를 조심하세요."
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-beerfish-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Pijiu_Yu_(Beer_fish)_(253141965).jpg",
+     "credit": "Filipe Fortes from United States · CC BY-SA 2.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "참고 이미지 (실제 제공 메뉴·시설과 다를 수 있음)"
+  },
+  {
+   "id": "gl-banyan",
+   "name": "양삭 대용수 大榕树",
+   "local_name": "大榕树景区",
+   "address": "广西桂林市阳朔县高田镇",
+   "summary": "약 1,400년 된 것으로 전해지는 거대한 용수(반얀나무)로, 한 그루가 숲처럼 넓게 퍼져 있습니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-banyan-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:大榕树景区-大榕树_-_panoramio_(1).jpg",
+     "credit": "landagent · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-banyan-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Main_Gate_for_Big_Banyan_Tree_in_Yangshuo.jpg",
+     "credit": "PQ77wd · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-gallery",
+   "name": "십리화랑 十里画廊",
+   "local_name": "十里画廊",
+   "address": "广西桂林市阳朔县",
+   "summary": "양삭에서 월량산 방면으로 이어지는 길로, 양옆 봉우리가 그림을 늘어놓은 듯해 붙은 이름입니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-gallery-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:1_yangshuo_moon_hill_view_2011.jpg",
+     "credit": "chensiyuan · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-gallery-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Moon_Hill.jpg",
+     "credit": "Eric T Gunther · CC BY 3.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "십리화랑 구간의 월량산 일대"
+  },
+  {
+   "id": "gl-silver",
+   "name": "은자암 동굴 银子岩",
+   "local_name": "银子岩景区",
+   "address": "广西桂林市荔浦市马岭镇",
+   "summary": "종유석이 은가루처럼 반짝여 이름이 붙은 석회암 동굴입니다. 층마다 조명을 받은 종유석과 석순을 볼 수 있습니다.",
+   "info": [],
+   "good": [],
+   "caution": [
+    "동굴 바닥이 젖어 있을 수 있으니 미끄럼에 주의하세요."
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-silver-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2018.08.26_广西荔浦银子岩_音乐石屏.jpg",
+     "credit": "Aokisang · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-silver-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:YinZiYan_-_银子岩_-_Silver_Cave_01.jpg",
+     "credit": "Johannes Böckh · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-silver-3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:YinZiYan_-_银子岩_-_Silver_Cave_05.jpg",
+     "credit": "Johannes Böckh · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-shabu",
+   "name": "소고기 샤브샤브",
+   "local_name": null,
+   "address": null,
+   "summary": "끓는 육수에 소고기와 채소를 데쳐 먹는 특식입니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-shabu-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Chengdu_Hot_Pot_Yuanyangguo_style_2019.jpg",
+     "credit": "Breaknet2025 · CC BY 4.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "참고 이미지 (실제 제공 메뉴·시설과 다를 수 있음)"
+  },
+  {
+   "id": "gl-liu",
+   "name": "인상유삼저 印象·刘三姐",
+   "local_name": "印象·刘三姐（漓江山水剧场）",
+   "address": "广西桂林市阳朔县",
+   "summary": "장예모 감독이 연출한 야외 공연입니다. 이강과 봉우리를 무대로 유삼저 전설과 소수민족의 노래를 빛과 함께 펼칩니다.",
+   "info": [
+    {
+     "label": "좌석",
+     "value": "VIP B2석"
+    }
+   ],
+   "good": [],
+   "caution": [
+    "강가 야외 공연이라 겉옷을 준비하세요."
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-liu-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Yangshuo-Impression_Sanjie_Liu-22-2012-gje.jpg",
+     "credit": "Gerd Eichmann · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-liu-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Yangshuo-Impression_Sanjie_Liu-16-2012-gje.jpg",
+     "credit": "Gerd Eichmann · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-liu-3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Yangshuo-Impression_Sanjie_Liu-10-2012-gje.jpg",
+     "credit": "Gerd Eichmann · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-xiang",
+   "name": "상공산 전망대 相公山",
+   "local_name": "相公山景区",
+   "address": "广西桂林市阳朔县",
+   "summary": "이강이 크게 휘어 도는 물굽이와 봉우리를 내려다보는 전망대입니다.",
+   "info": [],
+   "good": [],
+   "caution": [
+    "전망대까지 계단을 오릅니다."
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-xiang-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Li_River_bend_among_karst_hills_near_Yangshuo.jpg",
+     "credit": "Deepak-nsk · CC0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-xiang-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:River_valley_and_karst_peaks_near_Xingping,_Yangshuo.jpg",
+     "credit": "Deepak-nsk · CC0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "이강 물굽이 일대 전망 (촬영 지점은 다를 수 있음)"
+  },
+  {
+   "id": "gl-haemul",
+   "name": "해물탕",
+   "local_name": null,
+   "address": null,
+   "summary": "조개와 새우 등 해산물을 얼큰하게 끓인 한식 특식입니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-haemul-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Haemultang.jpg",
+     "credit": "Brücke-Osteuropa · CC0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-haemul-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Haemul_jeongol-02.jpg",
+     "credit": "Kai Hendry · CC BY 2.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "참고 이미지 (실제 제공 메뉴·시설과 다를 수 있음)"
+  },
+  {
+   "id": "gl-dongxi",
+   "name": "동서항 거리 东西巷",
+   "local_name": "东西巷",
+   "address": "广西桂林市秀峰区",
+   "summary": "정강왕성 정문 앞의 옛 골목을 되살린 거리로, 벽돌 건물 사이에 상점과 먹거리가 모여 있습니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-dongxi-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:东西巷玻璃地面.jpg",
+     "credit": "西安兵马俑 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-dongxi-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:东西巷.jpg",
+     "credit": "西安兵马俑 · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-zheng",
+   "name": "정양 보행거리 正阳步行街",
+   "local_name": "正阳步行街",
+   "address": "广西桂林市秀峰区",
+   "summary": "계림 시내 중심의 보행자 거리로, 기념품점과 음식점이 모여 있습니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-zheng-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Guilin_at_night-10-Fussgaengerzone-2012-gje.jpg",
+     "credit": "Gerd Eichmann · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "계림 도심 밤거리 참고 사진"
+  },
+  {
+   "id": "gl-samgyeop",
+   "name": "무제한 삼겹살",
+   "local_name": null,
+   "address": null,
+   "summary": "출국 전 마지막 저녁으로 삼겹살을 먹습니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-samgyeop-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Samgyeonpsal-02.jpg",
+     "credit": "by Stephen Hucker (a flickr user) · CC BY 2.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "참고 이미지 (실제 제공 메뉴·시설과 다를 수 있음)"
+  },
+  {
+   "id": "gl-rivers",
+   "name": "양강사호 야경 유람선 两江四湖",
+   "local_name": "两江四湖景区",
+   "address": "广西桂林市",
+   "summary": "이강과 도화강, 그리고 용호·삼호·계호·목룡호를 잇는 물길입니다. 유람선에서 조명을 밝힌 탑과 다리, 정자를 봅니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-rivers-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ronghu_Lake_Guilin_November_2017_HDR.jpg",
+     "credit": "King of Hearts · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "src": "spots/gl-rivers-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Moon_Pagoda_seen_past_a_lantern-lit_dock,_Shan_Lake,_Guilin.jpg",
+     "credit": "Deepak-nsk · CC0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-dep",
+   "name": "계림 양강 국제공항 两江国际机场",
+   "local_name": "桂林两江国际机场",
+   "address": "广西桂林市临桂区两江镇",
+   "summary": "공항으로 이동해 출국 수속을 하고 기내에서 숙박합니다.",
+   "info": [],
+   "good": [],
+   "caution": [
+    "보조배터리는 위탁하지 말고 기내에 휴대하세요."
+   ],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-dep-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Guilin_airport_(3816461891).jpg",
+     "credit": "Bernt Rostad from Oslo, Norway · CC BY 2.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
+  },
+  {
+   "id": "gl-back",
+   "name": "제주항공 7C8612 계림 → 인천",
+   "local_name": null,
+   "address": null,
+   "summary": "계림에서 인천까지 약 3시간 30분 비행합니다.",
+   "info": [
+    {
+     "label": "비행 시간",
+     "value": "약 3시간 30분"
+    },
+    {
+     "label": "조식",
+     "value": "불포함"
+    }
+   ],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-back-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:HL8088_JEJUair_B737.jpg",
+     "credit": "Phil Newson · CC BY 2.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": "같은 항공사 참고 사진"
+  },
+  {
+   "id": "gl-home",
+   "name": "인천국제공항 도착",
+   "local_name": null,
+   "address": null,
+   "summary": "입국 심사와 수하물 수령 후 여행을 마칩니다.",
+   "info": [],
+   "good": [],
+   "caution": [],
+   "sources": [],
+   "photos": [
+    {
+     "src": "spots/gl-home-1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:20260909_인천공항_제1터미널.jpg",
+     "credit": "Twotwo2019 · CC BY 4.0 · Wikimedia Commons"
+    }
+   ],
+   "photo_note": null
   }
  ],
  "packingGroups": [
